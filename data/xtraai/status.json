@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-29T06:00:19Z",
+  "generated_utc": "2026-11-29T10:31:45Z",
   "buffer": {
-    "count": 16,
+    "count": 15,
     "target": 3,
     "deficit": 0,
     "ok": true
@@ -9,8 +9,8 @@
   "counts": {
     "in-progress": 0,
     "drafted": 11,
-    "approved": 5,
-    "posted": 13,
+    "approved": 4,
+    "posted": 14,
     "failed": 0
   },
   "rows": [
@@ -190,7 +190,7 @@
     },
     {
       "id": "xa-0007",
-      "status": "approved",
+      "status": "posted",
       "type": "new-page",
       "query": "/saveti/kakvo-e-izkustven-intelekt/",
       "keywords_or_terms": "какво е изкуствен интелект; как да използваме изкуствен интелект; изкуствен интелект в бизнеса",
@@ -198,7 +198,7 @@
       "kd": "3",
       "source": "backlog",
       "drafted_date": "2026-11-22",
-      "posted_date": "",
+      "posted_date": "2026-11-29",
       "folder": "2026-11-22-kakvo-e-izkustven-intelekt",
       "pr": "#382",
       "gemini": "human 100",
