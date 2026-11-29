@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-11-28T11:53:53Z",
+  "generated_utc": "2026-11-29T06:00:19Z",
   "buffer": {
-    "count": 15,
+    "count": 16,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 10,
+    "drafted": 11,
     "approved": 5,
     "posted": 13,
     "failed": 0
@@ -740,6 +740,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "xa-0029",
+      "status": "drafted",
+      "type": "new-page",
+      "query": "/socialni-mrezhi/",
+      "keywords_or_terms": "маркетинг в социалните мрежи; управление на социални мрежи; поддръжка на социални мрежи; реклама в социалните мрежи; рекламни визии; криейтиви",
+      "volume": "150",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-11-29",
+      "posted_date": "",
+      "folder": "2026-11-29-socialni-mrezhi",
+      "pr": "#418",
+      "gemini": "human 100",
+      "notes": "scheduled run 2026-11-29",
+      "opportunity": {
+        "score": 48,
+        "band": "Good",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -863,8 +886,8 @@
       "intent": "commercial",
       "checked": "ahrefs",
       "ahrefs_note": "2026-11-15",
-      "status": "open",
-      "notes": "Content tool social posts + monthly creatives.",
+      "status": "written",
+      "notes": "Content tool social posts + monthly creatives. Drafted 2026-11-29, PR #418, awaiting porting + owner approval.",
       "opportunity": {
         "score": 48,
         "band": "Good",
