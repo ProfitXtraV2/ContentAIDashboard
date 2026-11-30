@@ -1,18 +1,16 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-11-29T07:15:01Z",
-  "run_finished_utc": "2026-11-29T07:39:29Z",
-  "articles_written": 1,
-  "prs_opened": [
-    419
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFUJbVpABgUKSUYKHtH",
-  "note": "daily run 2026-11-29 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED; local main had stale commits, reset to origin/main). Monthly SEO review NOT due (marker 2026-11 == current). WROTE 1 NEW guide vk-0348 „Интер — история, трофеи, стадион и легенди“ (PR #419) — top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch), интер 8700/kd1 informational WIN, single best distinct topic after dedup+research. Evergreen италиански клубен профил (guides-only: 0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions). Facts EN Wikipedia (Inter Milan/San Siro/History) + footballhistory.org + CL finals 2023/2025. Serie A total anchored on verifiable „втора звезда 2024 = 20 титли“ (sources disagree 18/20/21) -> 0 in-text flag. Dedup vs queue(0 интер)+live sitemap(203 URLs, 0 inter, WebFetch)+bank = clean. GEMINI ONLINE: Step-7 TEXT keep-best HL 25 -> humaniser p1 75 -> humaniser p2 85 (human 85) PASS; gemini=human 85. Step-8 img:2 infographic 100 + hero (clean) review 100/100 PASS 0-integrity first pass. Gate 95 PASS 0-crit. ~889 words, 0 surviving flags. AHREFS ONLINE (~111k units remaining, reset 2026-12-15); light refresh re-pulled 3 candidates (non-zero, kept); DROPPED cannibalizing Pragmatic Play candidate (covered by vk-0019 live); домино/шашки off-brand per standing decision, очко zero-vol -> 0 added, bank 3. Board: queue vk-0348 drafted (PR #419, img:2 100); backlog Интер open->written; research bank refreshed+run-note; dashboard rebuilt buffer 212/10; content refs fetched; FEED REFRESH HELD for vk-0280 elektronna-ruletka (approved source author bio still regresses to non-compliant „тества ... със собствен бюджет“ — MAJOR brand-gate violation; NOT propagated to keep live feed compliant; HUMAN must fix the approved source). Other 7 approved feed entries unchanged. PR #419 open for owner review (subscribed to PR activity). NO flags resolved, nothing posted/merged/fabricated. Clean finish.",
+  "state": "running",
+  "run_started_utc": "2026-11-30T07:16:28Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFTHQHyrj2LYYAEL3vu",
+  "note": "daily run 2026-11-30 — throttled MAX_PER_RUN=1. Starting: entry reconcile clean (0 in-progress/HANDOFF/CLAIMED rows). Monthly SEO review NOT due (marker 2026-11 == current). Selecting topic.",
   "progress": {
-    "phase": "done",
+    "phase": "writing",
     "article_index": 1,
     "article_total": 1,
-    "article_slug": "2026-11-29-inter-istoriya-trofei",
+    "article_slug": null,
     "stages": [
       "Synthesis",
       "Outline",
