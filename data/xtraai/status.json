@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-11-29T10:31:45Z",
+  "generated_utc": "2026-11-30T05:37:47Z",
   "buffer": {
-    "count": 15,
+    "count": 16,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 11,
+    "drafted": 12,
     "approved": 4,
     "posted": 14,
     "failed": 0
@@ -763,6 +763,25 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "xa-0030",
+      "status": "drafted",
+      "type": "new-page",
+      "query": "/ai-asistent/",
+      "keywords_or_terms": "ai асистент; ai чатбот; виртуален асистент; чатбот за бизнес; чатбот messenger; whatsapp чатбот; чатбот за сайт",
+      "volume": "150",
+      "kd": "",
+      "source": "backlog",
+      "drafted_date": "2026-11-30",
+      "posted_date": "",
+      "folder": "2026-11-30-ai-asistent",
+      "pr": "#421",
+      "gemini": "human 95",
+      "notes": "scheduled run 2026-11-30",
+      "opportunity": null,
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -858,8 +877,8 @@
       "intent": "commercial",
       "checked": "ahrefs",
       "ahrefs_note": "2026-11-15",
-      "status": "open",
-      "notes": "AI assistants/chatbots.",
+      "status": "written",
+      "notes": "AI assistants/chatbots. Drafted 2026-11-30, PR #421, awaiting porting + owner approval.",
       "opportunity": null
     },
     {

@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-11-30T05:13:00Z",
-  "run_finished_utc": null,
-  "articles_written": 0,
-  "prs_opened": [],
+  "run_finished_utc": "2026-11-30T06:25:00Z",
+  "articles_written": 1,
+  "prs_opened": [421],
   "run_url": null,
-  "note": "scheduled daily run 2026-11-30: selected /ai-asistent/ (new-page service, ai асистент, vol 150, kd unknown) — highest-volume eligible open backlog row not yet in the queue. Canon-only service page (AI assistants and chatbots in Messenger, Instagram, WhatsApp, on the site).",
+  "note": "scheduled daily run 2026-11-30: drafted /ai-asistent/ (new-page service, ai асистент, vol 150, kd unknown) — Brand Gate PASS 97/100, Gemini check 1 99 / check 2 95 (applied the FAQ-4 punctuation rec, shipped the corrected version, human 95), PR #421 (awaiting porting + owner approval). Canon-only page: 0 new sources, 0 owner items. images: none.",
   "progress": {
-    "phase": "running",
-    "stage": "Brief",
-    "stage_index": 0
+    "phase": "idle",
+    "stage": null,
+    "stage_index": null
   }
 }
