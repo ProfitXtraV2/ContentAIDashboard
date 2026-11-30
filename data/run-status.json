@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFTHQHyrj2LYYAEL3vu",
-  "note": "daily run 2026-11-30 — throttled MAX_PER_RUN=1. Starting: entry reconcile clean (0 in-progress/HANDOFF/CLAIMED rows). Monthly SEO review NOT due (marker 2026-11 == current). Selecting topic.",
+  "note": "daily run 2026-11-30 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review NOT due (marker 2026-11 == current). SELECTED vk-0349 „Байерн Мюнхен — история, трофеи, стадион и легенди на клуба“ — top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch), байерн мюнхен 8300/kd1 informational WIN. Dedup clean (queue+sitemap 205+bank = 0). Writing.",
   "progress": {
     "phase": "writing",
     "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
+    "article_slug": "2026-11-30-bayern-istoriya-trofei",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
