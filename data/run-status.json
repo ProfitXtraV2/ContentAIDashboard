@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-11-30T07:16:28Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-11-30T08:01:37Z",
+  "articles_written": 1,
+  "prs_opened": [
+    422
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFTHQHyrj2LYYAEL3vu",
-  "note": "daily run 2026-11-30 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review NOT due (marker 2026-11 == current). SELECTED vk-0349 „Байерн Мюнхен — история, трофеи, стадион и легенди на клуба“ — top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch), байерн мюнхен 8300/kd1 informational WIN. Dedup clean (queue+sitemap 205+bank = 0). Writing.",
+  "note": "daily run 2026-11-30 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED; local main had stale XtraAI commits, worked off origin/main via vk-run branch, local main untouched). Monthly SEO review NOT due (marker 2026-11 == current). WROTE 1 NEW guide vk-0349 „Байерн Мюнхен — история, трофеи, стадион и легенди“ (PR #422) — top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch), байерн мюнхен 8300/kd1 (live kd4) informational WIN, single best distinct topic after dedup+research. Evergreen немски клубен профил (guides-only: 0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Live trophy totals (титли/ДФБ-Покали) NOT asserted -> anchored „рекорден брой“ + dated „11 поредни титли 2013–2023“; Lewandowski record corrected to 41 goals in 2020/21 (not 2021/22). Facts EN Wikipedia (FC Bayern Munich) + bundesliga.com + Guinness World Records + fcbayern.com. Dedup vs queue(0 байерн)+live sitemap(205 URLs, 0 bayern/байерн/мюнхен, curl)+bank = clean. GEMINI ONLINE: Step-7 TEXT keep-best HL 25 -> humaniser p1 80 (human 80) PASS 1 pass; gemini=human 80. Step-8 img:2 infographic (10 numbers 1:1, flush-align fix) + AI flat-vector stadium hero (gemini-3-pro-image -> WebP 21.5KB; 0 logos/faces/people/text); image review keep-best hero 45->50->AI stadium, final 100/100 PASS 0-integrity. Gate 96 PASS 0-crit. ~715 words, 0 surviving flags. AHREFS ONLINE (used 89,115/200,000, ~111k remaining, reset 2026-12-15); light refresh re-verified bank 3 candidates (дартс 800/kd0, видео покер онлайн 150, реми 250 kd27->0 volatile) — all non-zero/winnable/distinct, 0 dropped, 0 added (32 open P0 backlog rows + heavy discovery deferred to monthly review). Board: queue vk-0349 drafted (PR #422, img:2 100); backlog Байерн open->written; research bank refreshed+dated; dashboard rebuilt buffer 211/10; content refs fetched. FEED REFRESH HELD AGAIN for vk-0280 elektronna-ruletka — the approved source author bio STILL regresses to non-compliant „Георги Тодоров тества ... със собствен бюджет“ (MAJOR brand-gate violation; he проверява и оценява, not тества); reverted published/ to keep the live feed compliant. Other 5 approved feed entries unchanged. HUMAN must fix the approved vk-0280 source bio. PR #422 open for owner review (subscribed to PR activity). NO flags resolved, nothing posted/merged/fabricated. Clean finish.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-11-30-bayern-istoriya-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 6,
-    "stage": "Light re-check"
+    "stage_index": null,
+    "stage": null
   }
 }

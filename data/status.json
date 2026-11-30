@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-11-30T07:16:47Z",
+  "generated_utc": "2026-11-30T08:00:30Z",
   "buffer": {
-    "count": 210,
+    "count": 211,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 204,
+    "drafted": 205,
     "approved": 6,
     "posted": 137,
     "failed": 1
@@ -7185,6 +7185,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0349",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Байерн Мюнхен — история, трофеи, стадион и легенди на клуба",
+      "keywords_or_terms": "байерн мюнхен, байерн история, алианц арена",
+      "volume": "8300",
+      "kd": "1",
+      "source": "backlog",
+      "drafted_date": "2026-11-30",
+      "posted_date": "",
+      "folder": "2026-11-30-bayern-istoriya-trofei",
+      "pr": "#422",
+      "gemini": "human 80",
+      "notes": "daily run 2026-11-30 top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch → Футбол hub); evergreen немски клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 личен живот). Dedup vs queue(0 байерн)+live sitemap(0 bayern/байерн/мюнхен, 205 URLs)+bank clean. Cluster байерн мюнхен 8300/kd1 WIN. OUTCOME drafted → PR #422. Gate 96 PASS 0-crit. Gemini Step-7 keep-best: HL 25 → humaniser pass1 HL 80 = PASS (human 80, 1 pass). img:2 — infographic bayern-v-chisla.svg (10 числа 1:1 vs 05b) + decorative AI flat-vector stadium hero bayern-hero.webp (WebP 21.5KB; gemini-3-pro-image; 0 лога/лица/хора/текст); image review keep-best hero 45→50→AI stadium, final 100/100 PASS 0 integrity. ~715 думи, 0 surviving flags. Facts EN Wikipedia (FC Bayern Munich) + bundesliga.com + Guinness + fcbayern.com; живите сборове титли/ДФБ-Покали НЕ се твърдят (анкор „рекорден брой\" + 11 поредни 2013–2023). NEVER print current standings/results/fixtures.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -7864,8 +7887,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "WIN 8300/kd1 (2026-10-28 clubs sweep). Link the Бундеслига guide.",
-      "status": "open",
-      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
+      "status": "written",
+      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line. · WRITTEN 2026-11-30 (daily run, top open P0 after Интер) → vk-0349, PR #422. Evergreen немски клубен профил: основан 1900 (Франц Йон/MTV 1879), рекордьорът на Германия (11 поредни титли 2013–2023), 6 европейски купи (1974/1975/1976/2001/2013/2020, трите поредни), 2 требъла (2012/13 Хайнкес, 2019/20 Флик), Купа на УЕФА 1996 + КНК 1967, „Алианц Арена\" от 2005/06 (~75 000, преди това 33 г. на Олимпиащадион), Герд Мюлер 365 гола, Левандовски 41 за 2020/21, Томас Мюлер 756 мача, „Дер Класикер\" срещу Дортмунд. Guides-only ✓ (0 operator/НАП/affiliate; 0 класиране/резултати/трансфери/коефициенти/прогнози; живите сборове титли/ДФБ-Покали не се твърдят). Факти EN Wikipedia (FC Bayern Munich) + bundesliga.com + Guinness + fcbayern.com. Gate 96 PASS, Gemini human 80 (keep-best pass 1), img:2 (review 100), ~715 думи, 0 flags. Linked /blog/bundesliga/ + /blog/real-madrid-istoriya-trofei/ (сиблинг) + /blog/futbol/ + money /zakonno-li-e/ /bonus-ruletka/sport/vsichki/ + RG.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -9447,9 +9470,9 @@
       "intent": "informational",
       "trend": "down",
       "checked": "ahrefs",
-      "suggestion": "RE-VERIFY 2026-11-16 (Ahrefs bg): base „дартс\" 800/kd0 (↑ значително от 90 — силен long-tail head, trend ↓ сезонно но стабилен); winnable, остава кандидат, подсилен. NEW candidate (discovery 2026-10-31, Ahrefs bg): „дартс правила\" 90/kd0 (informational, ↓ сезонно). DISTINCT sport/game-rules pillar (darts) — 0 hits in queue+backlog+bank+live sitemap (151 URLs, 2026-10-31; no dart slug). Sibling на sports-rules sweep (снукър vk-0320, тенис vk-0310, формула 1 vk-0318). Winnable (kd0<40), guides-only scope OK (универсални правила: 501, удвояване за финиш, точкуване 20/тройки, bull 50 — публични източници, 0 operator/НАП). Слаб-среден обем (90) → long-tail; write when it tops the writable backlog (sports sweep има приоритет). Refills bank after Казино Холдем skipped (cannibal vs vk-0189). · RE-VERIFY 2026-11-28 (Ahrefs bg, 111k units): base дартс 800/kd0 unchanged, winnable, still candidate.",
+      "suggestion": "RE-VERIFY 2026-11-16 (Ahrefs bg): base „дартс\" 800/kd0 (↑ значително от 90 — силен long-tail head, trend ↓ сезонно но стабилен); winnable, остава кандидат, подсилен. NEW candidate (discovery 2026-10-31, Ahrefs bg): „дартс правила\" 90/kd0 (informational, ↓ сезонно). DISTINCT sport/game-rules pillar (darts) — 0 hits in queue+backlog+bank+live sitemap (151 URLs, 2026-10-31; no dart slug). Sibling на sports-rules sweep (снукър vk-0320, тенис vk-0310, формула 1 vk-0318). Winnable (kd0<40), guides-only scope OK (универсални правила: 501, удвояване за финиш, точкуване 20/тройки, bull 50 — публични източници, 0 operator/НАП). Слаб-среден обем (90) → long-tail; write when it tops the writable backlog (sports sweep има приоритет). Refills bank after Казино Холдем skipped (cannibal vs vk-0189). · RE-VERIFY 2026-11-28 (Ahrefs bg, 111k units): base дартс 800/kd0 unchanged, winnable, still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass, 111k units): дартс 800/kd0 unchanged, winnable, still candidate.",
       "status": "candidate",
-      "date_researched": "2026-11-29",
+      "date_researched": "2026-11-30",
       "opportunity": {
         "score": 80,
         "band": "Strong",
@@ -9465,9 +9488,9 @@
       "intent": "informational",
       "trend": "up",
       "checked": "ahrefs",
-      "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „видео покер онлайн\" 150/мес ↑ (informational); „видео покер\" 30 commercial flat; „video poker\" 40/kd78 → above winnable cap (Pillar, skip head). Game-mechanics explainer for the MACHINE game (теглиш/задържаш карти, покер комбинации на автомат, paytable Jacks or Better, разлика от маса) — DISTINCT from table-poker guide vk-0008 „Как се играе покер в казино\" (only a mention there, no dedicated video-poker page in queue+backlog+live sitemap 2026-10-27). Winnable (low kd on BG terms), guides-only scope OK (public game-DB Wizard of Odds + Wikipedia, 0 operator/НАП facts). Слаб обем (150) → long-tail; write when it tops the writable queue, link poker-kombinacii + kak-se-igrae-poker-kazino. Refills bank after Онлайн машини (vk-0294) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „видео покер\" 30 commercial flat (stored primary „видео покер онлайн\" 150 ↑ kept); measurable, distinct (no video-poker page in queue/sitemap), still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): видео покер онлайн 150 unchanged (informational), still candidate.",
+      "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „видео покер онлайн\" 150/мес ↑ (informational); „видео покер\" 30 commercial flat; „video poker\" 40/kd78 → above winnable cap (Pillar, skip head). Game-mechanics explainer for the MACHINE game (теглиш/задържаш карти, покер комбинации на автомат, paytable Jacks or Better, разлика от маса) — DISTINCT from table-poker guide vk-0008 „Как се играе покер в казино\" (only a mention there, no dedicated video-poker page in queue+backlog+live sitemap 2026-10-27). Winnable (low kd on BG terms), guides-only scope OK (public game-DB Wizard of Odds + Wikipedia, 0 operator/НАП facts). Слаб обем (150) → long-tail; write when it tops the writable queue, link poker-kombinacii + kak-se-igrae-poker-kazino. Refills bank after Онлайн машини (vk-0294) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „видео покер\" 30 commercial flat (stored primary „видео покер онлайн\" 150 ↑ kept); measurable, distinct (no video-poker page in queue/sitemap), still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): видео покер онлайн 150 unchanged (informational), still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass): видео покер онлайн 150 unchanged, winnable, still candidate.",
       "status": "candidate",
-      "date_researched": "2026-11-29",
+      "date_researched": "2026-11-30",
       "opportunity": null
     },
     {
@@ -13279,9 +13302,9 @@
       "intent": "informational",
       "trend": "up",
       "checked": "ahrefs",
-      "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „реми правила\" 50/kd0 ↑ + „как се играе реми\" 40 ↑ (fold-in). Distinct card-game rules pillar (rummy) — 0 hits in queue+backlog+bank+live sitemap (140 URLs, 2026-10-27). Sibling на card-game rules cluster (белот vk-0286, табла vk-0288, сантасе vk-0287, свара vk-0289, канаста vk-0290). Winnable (kd<40), guides-only scope OK (универсални правила на играта, 0 operator/НАП). Long-tail; write when it tops the writable queue. Refills bank after Белот онлайн (vk-0295) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „реми правила\" 50/kd0 ↑ + „как се играе реми\" 40 ↑ confirmed. · RE-VERIFY 2026-11-16 (Ahrefs bg): base „реми\" 250/kd27 ↑ (обемът ↑ от 50, kd 0→27 но все още winnable <40); measurable+winnable, distinct, still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): реми 250/kd27 unchanged, winnable, still candidate.",
+      "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „реми правила\" 50/kd0 ↑ + „как се играе реми\" 40 ↑ (fold-in). Distinct card-game rules pillar (rummy) — 0 hits in queue+backlog+bank+live sitemap (140 URLs, 2026-10-27). Sibling на card-game rules cluster (белот vk-0286, табла vk-0288, сантасе vk-0287, свара vk-0289, канаста vk-0290). Winnable (kd<40), guides-only scope OK (универсални правила на играта, 0 operator/НАП). Long-tail; write when it tops the writable queue. Refills bank after Белот онлайн (vk-0295) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „реми правила\" 50/kd0 ↑ + „как се играе реми\" 40 ↑ confirmed. · RE-VERIFY 2026-11-16 (Ahrefs bg): base „реми\" 250/kd27 ↑ (обемът ↑ от 50, kd 0→27 но все още winnable <40); measurable+winnable, distinct, still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): реми 250/kd27 unchanged, winnable, still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass): реми 250, kd пада 27→0 (волатилен KD, все още winnable <40), non-zero, still candidate.",
       "status": "candidate",
-      "date_researched": "2026-11-29",
+      "date_researched": "2026-11-30",
       "opportunity": {
         "score": 42,
         "band": "Moderate",
@@ -13345,32 +13368,19 @@
       }
     ],
     "bands": {
-      "Strong": 22,
+      "Strong": 21,
       "Good": 1,
       "Pillar": 1,
       "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 24,
+        "winnable": 23,
         "pillar": 1,
-        "total": 26
+        "total": 25
       }
     },
     "winnable": [
-      {
-        "query": "Байерн Мюнхен — история, трофеи, стадион и легенди на клуба",
-        "keywords": "байерн мюнхен, байерн история, алианц арена",
-        "volume": "8300",
-        "kd": "1",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 100,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
       {
         "query": "Наполи — история, трофеи, стадион и легенди на клуба",
         "keywords": "наполи, наполи история, марадона наполи",
@@ -13688,7 +13698,7 @@
     ],
     "tracking": [],
     "counts": {
-      "winnable": 24,
+      "winnable": 23,
       "pillars": 1
     }
   }
