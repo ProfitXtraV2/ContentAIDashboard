@@ -1,10 +1,16 @@
 {
-  "last_monthly_review": "2026-11",
+  "last_monthly_review": "2026-12",
   "max_winnable_kd": 40,
   "trend": [
     {"month": "2026-10", "dr": 6, "organic_keywords": 12, "traffic": 90, "note": "baseline; disavow uploaded (100% toxic profile); off-site authority kit pending"},
-    {"month": "2026-11", "dr": 5, "organic_keywords": 5, "traffic": 42, "note": "light pass (low units, ~11k workspace remaining, reset 11-15). DR 6->5, org kw 12->5, traffic 90->42 — off-site authority NOT yet lifting DR (declining); keep cap at 40. Pillar re-check: 0 graduated to a NEW write (без депозит kd 37<=40 now but folds into vk-0004 cluster; безплатни казино игри 9900/kd43 near-cap = watch). Competitor-gap (step4), discovery (step5), org-keywords perf (3b) + refdomains (step6) deferred to next full pass."}
+    {"month": "2026-11", "dr": 5, "organic_keywords": 5, "traffic": 42, "note": "light pass (low units, ~11k workspace remaining, reset 11-15). DR 6->5, org kw 12->5, traffic 90->42 — off-site authority NOT yet lifting DR (declining); keep cap at 40. Pillar re-check: 0 graduated to a NEW write (без депозит kd 37<=40 now but folds into vk-0004 cluster; безплатни казино игри 9900/kd43 near-cap = watch). Competitor-gap (step4), discovery (step5), org-keywords perf (3b) + refdomains (step6) deferred to next full pass."},
+    {"month": "2026-12", "dr": 7, "organic_keywords": 3, "traffic": 5, "note": "FULL pass (~110k workspace remaining at start, reset 12-15). DR 5->7 (+2, off-site authority lifting DR again; now +1 over the DR-6 baseline the cap=40 was set at) BUT org kw 5->3 and traffic 42->5 — footprint still SHRINKING, rankings not materializing. Cap held at 40 (DR +1 over baseline is below the +5 bump threshold; declining footprint argues against loosening). Pillar re-check: 0 graduated to a NEW write — казино без депозит 63->33 and бонус без депозит 61->28 now under cap but BOTH fold into the existing без-депозит cluster (anti-cannibalization, not new pages); безплатни казино игри 45->69 (volatile, stays Pillar); лицензирани 55->54 and pragmatic play 62->57 still above cap. Step 3b: site ranks for only 3 kw (тото комбинации 6 от 49 цени pos2, livescore bet bg pos20, бг казина pos10) — none strategic; systemic pre-traction signal (young domain DR7), not per-brief failure. Step 4: 0 new in-scope gaps (casinoslots.bg/bg.casinority.com/7sport.net all operator-brand/sports/nav or already covered). Step 5: 0 new winnable long-tails. Step 6: 59/60 refdomains toxic PBN/SEO-shop spam, 6 new since 2026-09 (see MANUAL ACTIONS)."}
   ],
-  "tracking": [],
-  "note": "Nov 2026 light pass (automated, 2026-11-01): units gated LIGHT (workspace remaining ~11k < 20k). Steps 2+3 done; 3b/4/5/6 deferred. Canonical source for the dashboard SEO tab + the monthly review marker."
+  "tracking": [
+    {"keyword": "тото комбинации 6 от 49 цени", "slug": null, "posted": null, "position": 2, "traffic": 4, "weeks": null, "status": "ranking", "note": "non-strategic lottery-combos query; pos 2 but off-strategy (not a casino-guide target)"},
+    {"keyword": "livescore bet bg", "slug": null, "posted": null, "position": 20, "traffic": 1, "weeks": null, "status": "watching", "note": "non-strategic operator/livescore query"},
+    {"keyword": "бг казина", "slug": null, "posted": null, "position": 10, "traffic": 1, "weeks": null, "status": "watching", "note": "only broadly on-strategy head ranking; pos 10"},
+    {"keyword": "<strategic guide targets>", "slug": null, "posted": null, "position": null, "traffic": 0, "weeks": null, "status": "flag", "note": "SYSTEMIC: 200+ posted guide articles, ~0 of the strategic target keywords rank (absent from our 3 organic kw). Cause is domain age/authority (DR 7, young), NOT per-article briefs — do not rewrite individual briefs on this signal. Action: keep building off-site authority; re-check at next full pass."}
+  ],
+  "note": "Dec 2026 FULL pass (automated, 2026-12-01): units OK (~110k workspace remaining > 20k gate). Steps 1-6 all executed. Canonical source for the dashboard SEO tab + the monthly review marker."
 }
