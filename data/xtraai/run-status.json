@@ -1,11 +1,11 @@
 {
   "state": "idle",
-  "run_started_utc": "2026-11-30T05:13:00Z",
-  "run_finished_utc": "2026-11-30T06:25:00Z",
+  "run_started_utc": "2026-12-01T05:13:00Z",
+  "run_finished_utc": "2026-12-01T06:40:00Z",
   "articles_written": 1,
-  "prs_opened": [421],
+  "prs_opened": [423],
   "run_url": null,
-  "note": "scheduled daily run 2026-11-30: drafted /ai-asistent/ (new-page service, ai асистент, vol 150, kd unknown) — Brand Gate PASS 97/100, Gemini check 1 99 / check 2 95 (applied the FAQ-4 punctuation rec, shipped the corrected version, human 95), PR #421 (awaiting porting + owner approval). Canon-only page: 0 new sources, 0 owner items. images: none.",
+  "note": "scheduled daily run 2026-12-01: drafted /seo-statii/ (new-page service, seo копирайтинг, vol 100, kd 0) — highest-volume eligible open backlog row, deduped against the queue. Brand Gate PASS 98/100, Gemini check 1 100 (clean PASS, 0 recommendations, 1 pass), PR #423 (awaiting porting + owner approval). Canon-only page (service 2 content tool + Скрити проблеми): 0 new sources, 0 owner items. images: none. Note: origin/main was force-updated backwards to 756383e during the run (5 publisher/board commits dropped from remote); board update landed cleanly on that base.",
   "progress": {
     "phase": "idle",
     "stage": null,
