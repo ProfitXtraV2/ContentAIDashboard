@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFUQ3gQ1cPL93NWBZQu",
-  "note": "daily run 2026-12-01 — starting; monthly SEO review due (marker 2026-11 != 2026-12)",
+  "note": "daily run 2026-12-01 — monthly SEO review DONE (FULL pass, marker 2026-12). Writing 1 new guide: Манчестър Сити (top open P0 backlog).",
   "progress": {
-    "phase": "init",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-01-manchester-city-istoriya-trofei",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
