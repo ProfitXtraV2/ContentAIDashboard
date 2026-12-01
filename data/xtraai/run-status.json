@@ -5,7 +5,7 @@
   "articles_written": 1,
   "prs_opened": [423],
   "run_url": null,
-  "note": "scheduled daily run 2026-12-01: drafted /seo-statii/ (new-page service, seo копирайтинг, vol 100, kd 0) — highest-volume eligible open backlog row, deduped against the queue. Brand Gate PASS 98/100, Gemini check 1 100 (clean PASS, 0 recommendations, 1 pass), PR #423 (awaiting porting + owner approval). Canon-only page (service 2 content tool + Скрити проблеми): 0 new sources, 0 owner items. images: none. Note: origin/main was force-updated backwards to 756383e during the run (5 publisher/board commits dropped from remote); board update landed cleanly on that base.",
+  "note": "scheduled daily run 2026-12-01: drafted /seo-statii/ (new-page service, seo копирайтинг, vol 100, kd 0) — highest-volume eligible open backlog row, deduped against the queue. Brand Gate PASS 98/100, Gemini check 1 100 (clean PASS, 0 recommendations, 1 pass), PR #423 (awaiting porting + owner approval). Canon-only page (service 2 content tool + Скрити проблеми): 0 new sources, 0 owner items. images: none. Board update landed cleanly on origin/main (756383e..8a86bd7).",
   "progress": {
     "phase": "idle",
     "stage": null,
