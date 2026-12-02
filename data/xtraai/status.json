@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-01T21:17:52Z",
+  "generated_utc": "2026-12-02T06:01:30Z",
   "buffer": {
-    "count": 15,
+    "count": 16,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 13,
+    "drafted": 14,
     "approved": 2,
     "posted": 16,
     "failed": 0
@@ -805,6 +805,25 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "xa-0032",
+      "status": "drafted",
+      "type": "new-page",
+      "query": "/avtomatizacii/",
+      "keywords_or_terms": "автоматизация на бизнес процеси; софтуер за автоматизация; онлайн записване; онлайн резервации; автоматични оферти; автоматизация на документи; автоматично фактуриране; sms напомняне; табло с показатели",
+      "volume": "10",
+      "kd": "",
+      "source": "backlog",
+      "drafted_date": "2026-12-02",
+      "posted_date": "",
+      "folder": "2026-12-02-avtomatizacii",
+      "pr": "#425",
+      "gemini": "human 90",
+      "notes": "scheduled run 2026-12-02",
+      "opportunity": null,
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -914,8 +933,8 @@
       "intent": "commercial",
       "checked": "ahrefs",
       "ahrefs_note": "2026-11-15",
-      "status": "open",
-      "notes": "Booking, offers, documents, systems, dashboards.",
+      "status": "written",
+      "notes": "Booking, offers, documents, systems, dashboards. Drafted 2026-12-02, PR #425, awaiting porting + owner approval.",
       "opportunity": null
     },
     {
