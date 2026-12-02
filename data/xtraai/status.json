@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T06:01:30Z",
+  "generated_utc": "2026-12-02T17:29:10Z",
   "buffer": {
-    "count": 16,
+    "count": 15,
     "target": 3,
     "deficit": 0,
     "ok": true
@@ -9,8 +9,8 @@
   "counts": {
     "in-progress": 0,
     "drafted": 14,
-    "approved": 2,
-    "posted": 16,
+    "approved": 1,
+    "posted": 17,
     "failed": 0
   },
   "rows": [
@@ -242,7 +242,7 @@
     },
     {
       "id": "xa-0009",
-      "status": "approved",
+      "status": "posted",
       "type": "new-page",
       "query": "/saveti/obsluzhvane-na-klienti/",
       "keywords_or_terms": "обслужване на клиенти; обслужване на клиенти в малкия бизнес; бърз отговор на запитвания",
@@ -250,7 +250,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-11-22",
-      "posted_date": "",
+      "posted_date": "2026-12-02",
       "folder": "2026-11-22-obsluzhvane-na-klienti",
       "pr": "#379",
       "gemini": "human 100",
