@@ -1,14 +1,14 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-01T05:13:00Z",
-  "run_finished_utc": "2026-12-01T06:40:00Z",
-  "articles_written": 1,
-  "prs_opened": [423],
+  "state": "running",
+  "run_started_utc": "2026-12-02T05:13:00Z",
+  "run_finished_utc": null,
+  "articles_written": 0,
+  "prs_opened": [],
   "run_url": null,
-  "note": "scheduled daily run 2026-12-01: drafted /seo-statii/ (new-page service, seo копирайтинг, vol 100, kd 0) — highest-volume eligible open backlog row, deduped against the queue. Brand Gate PASS 98/100, Gemini check 1 100 (clean PASS, 0 recommendations, 1 pass), PR #423 (awaiting porting + owner approval). Canon-only page (service 2 content tool + Скрити проблеми): 0 new sources, 0 owner items. images: none. Board update landed cleanly on origin/main (756383e..8a86bd7).",
+  "note": "scheduled daily run 2026-12-02: selected /avtomatizacii/ (new-page service, автоматизация на бизнес процеси, vol 10) as the highest-volume genuinely-distinct eligible open backlog row. Home pages / and /en/ (vol 40, empty) were excluded: already drafted AND ported into the live site by the owner's SEO-rewrite session (2026-11-15), so re-writing them would duplicate a posted page. The 2026-11-15-avtomatizacii draft is a superseded first pass (BizGrow branding, доклad/48ч/2 седмици/еднократна цена, all now banned) and is not in content-queue, so /avtomatizacii/ is written fresh with the 2026-11-26 canon.",
   "progress": {
-    "phase": "idle",
-    "stage": null,
-    "stage_index": null
+    "phase": "running",
+    "stage": "Brief",
+    "stage_index": 0
   }
 }
