@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFU8FAY6AsevL8Y5wKF",
-  "note": "daily run 2026-12-02 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review NOT due (marker 2026-12 == current; done by 2026-12-01 run). Selecting <=1 new on-strategy guide after dedup+research.",
+  "note": "daily run 2026-12-02 — throttled MAX_PER_RUN=1. Reconcile clean; SEO review not due (2026-12 done). Writing 1 NEW guide: vk Тотнъм клубен профил (backlog P0, тотнъм 7000/kd3 WIN). Guides-only, 0 operator/НАП.",
   "progress": {
-    "phase": "selecting",
-    "article_index": null,
+    "phase": "writing",
+    "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
+    "article_slug": "2026-12-02-totnam-istoriya-trofei",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
