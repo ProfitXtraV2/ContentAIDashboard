@@ -1,18 +1,16 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-01T07:14:08Z",
-  "run_finished_utc": "2026-12-01T07:48:45Z",
-  "articles_written": 1,
-  "prs_opened": [
-    424
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFUQ3gQ1cPL93NWBZQu",
-  "note": "daily run 2026-12-01 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). MONTHLY SEO REVIEW DUE+DONE (FULL pass, marker 2026-12): DR 5->7 (+2, authority lifting) but footprint shrinking (org kw 5->3, traffic 42->5); cap held 40; 0 pillars graduated (казино/бонус без депозит dropped under cap but fold into existing cluster); site ranks only 3 kw none strategic (systemic pre-traction at DR7, not per-brief); 0 new competitor-gap/discovery candidates (supply saturated); 6 new toxic refdomains flagged for disavow (manual); report docs/seo/monthly-review-2026-12.md. WROTE 1 NEW guide vk-0350 Манчестър Сити (PR #424) — top open P0 HUMAN backlog (манчестър сити история 7400/kd5 WIN, owner-approved 2026-10-28 European clubs & stars batch). Evergreen английски клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/transfers/odds/predictions; Guardiola framed historically назначен 2016, NO current-manager claim since live Wikipedia infobox shows a 2026 managerial change). Facts EN Wikipedia (Manchester City F.C.) + mancity.com/PA (Агуеро 260) + WebSearch 2026-12-01. Dedup vs queue(0 сити)+live sitemap(207 URLs,0 man-city/сити,curl)+bank = clean. Gate 94 PASS 0-crit (0 em/en-dash; byline Георги Тодоров; verbatim 18+ RG + affiliate footer; no тества). GEMINI ONLINE: Step-7 keep-best HL 15 (AI 85%) -> humaniser p1 HL 85 (human-written 85%) PASS 1 pass; gemini=human 85. Step-8 img:2 infographic man-city-v-chisla.svg (10 numbers 1:1 vs 05b, sky-blue) + decorative flat-vector stadium hero man-city-hero.webp (gemini-3-pro-image -> WebP 22KB via ImageMagick since env Pillow _imaging broken; 0 logos/crests/faces/people/text); image review 100/100 PASS 0-integrity first pass. ~700 words, 0 surviving flags. AHREFS ONLINE (units 93,059/200,000, ~106,941 remaining, reset 2026-12-15); Step-6 refresh re-verified bank 3 candidates (дартс 90/kd0, реми 50/kd0, видео покер онлайн 150) all non-zero, 0 dropped/0 added (saturated). Board: queue vk-0350 drafted (PR #424, img:2 100, human 85); backlog Ман Сити open->written; research bank refreshed+RUN NOTE; dashboard buffer 210/10. Content PR #424 article-only. PR-activity subscribed. FEED REFRESH HELD AGAIN for vk-0280 elektronna-ruletka — build_feed deterministically regresses the approved author bio to the non-compliant Георги Тодоров тества...със собствен бюджет (MAJOR brand-gate violation; he проверява и оценява, NOT тества); reverted published/ to keep the live feed compliant. Other 3 approved feed entries unchanged. HUMAN must fix the approved vk-0280 source bio. PR #424 open for owner review. NO flags resolved, nothing posted/merged/fabricated.",
+  "state": "running",
+  "run_started_utc": "2026-12-02T07:15:58Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFU8FAY6AsevL8Y5wKF",
+  "note": "daily run 2026-12-02 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review NOT due (marker 2026-12 == current; done by 2026-12-01 run). Selecting <=1 new on-strategy guide after dedup+research.",
   "progress": {
-    "phase": "done",
-    "article_index": 1,
+    "phase": "selecting",
+    "article_index": null,
     "article_total": 1,
-    "article_slug": "2026-12-01-manchester-city-istoriya-trofei",
+    "article_slug": null,
     "stages": [
       "Synthesis",
       "Outline",
