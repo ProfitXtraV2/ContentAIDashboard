@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-02T05:13:00Z",
-  "run_finished_utc": null,
-  "articles_written": 0,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-02T06:55:00Z",
+  "articles_written": 1,
+  "prs_opened": [425],
   "run_url": null,
-  "note": "scheduled daily run 2026-12-02: selected /avtomatizacii/ (new-page service, автоматизация на бизнес процеси, vol 10) as the highest-volume genuinely-distinct eligible open backlog row. Home pages / and /en/ (vol 40, empty) were excluded: already drafted AND ported into the live site by the owner's SEO-rewrite session (2026-11-15), so re-writing them would duplicate a posted page. The 2026-11-15-avtomatizacii draft is a superseded first pass (BizGrow branding, доклad/48ч/2 седмици/еднократна цена, all now banned) and is not in content-queue, so /avtomatizacii/ is written fresh with the 2026-11-26 canon.",
+  "note": "scheduled daily run 2026-12-02: drafted /avtomatizacii/ (new-page service, автоматизация на бизнес процеси, vol 10, kd —) as the highest-volume genuinely-distinct eligible open backlog row. Home / and /en/ (vol 40 / empty) excluded: already drafted AND ported into the live site by the owner's 2026-11-15 SEO rewrite (never duplicate a posted page) — flagged to the owner for a decision on whether the autopilot should re-process them. Canon-only page: Brand Gate PASS 99/100 (0 criticals, 0 fixes), Gemini check 1 90 (PASS >= 80, 1 pass). 0 new sources; 9 owner items; images none. Inventory diff 0/0/0 through all stages. PR #425 (awaiting porting + owner approval). The 2026-11-15-avtomatizacii draft was a superseded first pass (BizGrow + доклад/48ч/2 седмици/еднократна цена, now banned) and is not in content-queue.",
   "progress": {
-    "phase": "running",
-    "stage": "Brief",
-    "stage_index": 0
+    "phase": "idle",
+    "stage": null,
+    "stage_index": null
   }
 }
