@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-02T07:15:58Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-02T07:40:21Z",
+  "articles_written": 1,
+  "prs_opened": [
+    426
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFU8FAY6AsevL8Y5wKF",
-  "note": "daily run 2026-12-02 — throttled MAX_PER_RUN=1. Reconcile clean; SEO review not due (2026-12 done). Writing 1 NEW guide: vk Тотнъм клубен профил (backlog P0, тотнъм 7000/kd3 WIN). Guides-only, 0 operator/НАП.",
+  "note": "daily run 2026-12-02 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review NOT due (marker 2026-12 == current; done by 2026-12-01 run) — skipped as no-op. On entry local main was stale (origin advanced: 2026-12-01 VK Ман Сити run + 2026-12-02 XtraAI run + publisher commits); re-synced to origin/main before work. WROTE 1 NEW guide vk-0351 „Тотнъм — история, трофеи, стадион и легенди“ (PR #426) — top open P0 HUMAN backlog (owner-approved 2026-10-28 European clubs & stars batch → Футбол hub). Cluster тотнъм 7000/kd3 (live 7100/kd2) informational WIN. Evergreen английски клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions/squad/manager; 0 личен живот). Facts EN Wikipedia (Tottenham Hotspur F.C.) + UEFA + WebSearch 02.12.2026. Лига Европа 2025 = завършено датирано събитие (21.05.2025 1:0 vs Ман Юнайтед, край на 17-г. чакане) — evergreen. Кейн само чрез надминаването на рекорда на Грийвс 266 (февр. 2023), без непроверен тотал. Dedup vs queue(0 тотнъм)+folders+bank clean; live sitemap challenge-blocked (DDoS-Guard). GEMINI ONLINE: Step-7 TEXT keep-best HL initial 25 (AI 75%) → humaniser p1 25 → humaniser p2 15; kept pass-1 (joint-best 25, cleaner prose); gemini=ai 75 (<80 → flagged за човек Step-6; noisy genre ceiling на плътните футболни биографии, вж. vk-0343/0344/0346..0349). Step-8 img:2 infographic totnam-v-chisla.svg (10 numbers 1:1 vs 05b, navy/white, Chromium-clean) + decorative AI rooster+stadium hero totnam-hero.webp (gemini-3-pro-image → WebP 35KB via ImageMagick since env Pillow _imaging broken; 0 real crest/logo/text/faces/people/gambling); image review 100/100 PASS 0-integrity first pass. Gate 95 PASS 0-crit. ~631 words, 0 surviving flags. AHREFS ONLINE (used 93,863/200,000, ~106k remaining, reset 2026-12-15); Step-6 light refresh re-verified bank 3 candidates (дартс правила 90/kd0, видео покер онлайн 150, реми правила 50/kd0) all non-zero, 0 dropped/0 added (saturated); тотнъм 7100/kd2 live confirmed. Board: queue vk-0351 drafted (PR #426, img:2 100, ai 75); backlog Тотнъм open→written; research bank refreshed+dated; dashboard rebuilt buffer 209/10. Content PR #426 article-only, PR-activity subscribed. FEED REFRESH HELD AGAIN for vk-0280 elektronna-ruletka — build_feed deterministically regresses the approved author bio to the non-compliant „Георги Тодоров тества...със собствен бюджет“ (MAJOR brand-gate; he проверява и оценява, NOT тества); reverted published/ to keep the live feed compliant. Other approved feed entry unchanged. HUMAN must fix the approved vk-0280 source bio. NO flags resolved, nothing posted/merged/fabricated. Clean finish.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-02-totnam-istoriya-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }
