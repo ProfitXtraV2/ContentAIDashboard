@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "run_started_utc": "2026-12-03T07:14:32Z",
+  "run_started_utc": "2026-12-04T07:40:00Z",
   "run_finished_utc": null,
   "articles_written": null,
   "prs_opened": [],
-  "run_url": "https://claude.ai/code/session_01AwuYFS86gCdayEtk1CcL6m",
-  "note": "daily run 2026-12-03 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review marker 2026-12 == current month — not due, skipped.",
+  "run_url": "https://claude.ai/code/session_01AwuYFUmNKX4Qg6hEnMJUW4",
+  "note": "daily run 2026-12-04 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED; prior 2026-12-03 VK heartbeat left state=running but did no work). Monthly SEO review marker 2026-12 == current month — not due, skipped. VK human backlog has writable owner-approved guide rows (football/sports/game profiles); 'backlog exhausted' commits were XtraAI (separate brand).",
   "progress": {
     "phase": "selecting",
     "article_index": null,
