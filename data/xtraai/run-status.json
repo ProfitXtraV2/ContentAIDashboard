@@ -1,14 +1,14 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-03T05:16:00Z",
-  "run_finished_utc": "2026-12-03T05:21:00Z",
+  "state": "running",
+  "run_started_utc": "2026-12-04T05:16:25Z",
+  "run_finished_utc": null,
   "articles_written": 0,
   "prs_opened": [],
   "run_url": null,
-  "note": "scheduled daily run 2026-12-03: 0 new articles — the auto-writable backlog is EXHAUSTED. No in-progress row to resume. Highest-ranked remaining open backlog row is / (home, vol 40) which is already drafted AND ported live by the owner's 2026-11-15 SEO rewrite (never duplicate a posted page; flagged to the owner on 2026-12-02, decision still pending). Next ranked non-queued open row, /diagnostika/ (empty vol), was confirmed this run to be ported live too: site/src/content/pages/bg/diagnostika.ts + site/src/content/diagnostika/bg.ts (439-line checker, ported from the 2026-11-15-diagnostika pipeline draft) on XtraAIWebsite main 5f897f9, with CLEAN current canon (no BizGrow/еднократна/48ч/2 седмици/доклад in user-facing copy) — so it is a completed owner-approved page, not a superseded first pass like 2026-12-02 /avtomatizacii/; excluded as a duplicate of a posted page. /en/ (empty vol) also ported live and is the English pair of the unwritten-by-autopilot / (BG-before-EN rule). Every other open backlog row (all /saveti/ articles + the 6 service pages) is already in content-queue (drafted/approved/posted) and live. Nothing distinct left → write 0 per the schedule's 'never pad; write 0 if nothing distinct is left'. TO RESUME DAILY OUTPUT the owner should add new topics to topic-backlog.md: two keyword-map 'planned' service pages are neither drafted nor live and are not yet in the backlog — /ai-optimizacia/ (ai оптимизация, vol 100) and /ai-agenti-za-biznesa/ (ai агент, vol 20); and/or decide whether the autopilot should re-process the ported home / and /en/ pages. Also awaiting the owner independently: ~15 'drafted' content-queue rows need porting + owner approval. No board changes beyond this heartbeat and a clarifying note on the ported-live rows; keyword-map untouched.",
+  "note": "scheduled daily run 2026-12-04 started: checking for an in-progress row to resume, then selecting the highest-volume eligible open backlog row (dedup against content-queue).",
   "progress": {
-    "phase": "idle",
-    "stage": null,
-    "stage_index": null
+    "phase": "select",
+    "stage": "Select",
+    "stage_index": 0
   }
 }
