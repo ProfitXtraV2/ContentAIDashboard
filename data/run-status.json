@@ -5,7 +5,7 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWQ1zgixw5Ye9qedpi",
-  "note": "daily run 2026-12-05 — throttled MAX_PER_RUN=1; writing vk-0353 Наполи (top open P0 backlog)",
+  "note": "daily run 2026-12-05 — vk-0353 Наполи: text final (Gemini human 90 PASS, keep-best pass 2); creating images",
   "progress": {
     "phase": "writing",
     "article_index": 1,
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": 7,
+    "stage": "Images"
   }
 }
