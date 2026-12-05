@@ -1,30 +1,17 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-04T07:40:00Z",
-  "run_finished_utc": "2026-12-04T08:05:00Z",
-  "articles_written": 1,
-  "prs_opened": [
-    427
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFUmNKX4Qg6hEnMJUW4",
-  "note": "daily run 2026-12-04 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED; prior 2026-12-03 VK heartbeat was left state=running but did no work). Monthly SEO review 2026-12 == current — not due, skipped. WROTE 1 NEW guide vk-0352 Ливърпул (top open P0 backlog, owner-approved 2026-11-07 high-vol/low-KD; cluster ливърпул 56000/kd15 WIN, анфийлд fold-in). Evergreen английски клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private-life). Dedup vs queue(0) + live sitemap(210 URLs, 0 liverpool/anfield) clean. Факти EN Wikipedia + liverpoolfc.com + premierleague.com + thisisanfield.com (2026-12-04): основан 03.06.1892; „Анфийлд“ ~61 000; „Коп“ 1906; „This Is Anfield“ 1972; YNWA; 6 европейски купи (1977-2019) рекорд за англ. клуб; 3 Купи на УЕФА (1973/1976/2001); Истанбул 2005 (0:3->3:3, 3:2 дузпи, Джерард); Шанкли/Пейсли/Далглиш; 1-ва титла 1901, 2019/20 (Клоп), 20-а 2024/25 (Слот); Ръш 346, Калахан 857. Time-sensitive title/cup totals датирани/закотвени, не bare числа. Gate PASS 95/100 0-crit 0 em-dash. Gemini Step-7 TEXT = human 80 ('Likely human-written 80%') PASS на initial draft (keep-best, no humaniser pass — clears жанровия таван ai~75 на vk-0343..0351). Step-8 img:2 — infographic liverpul-v-chisla.svg (10 числа 1:1 vs 05b, Chromium render clean) + decorative hero liverpul-hero.webp (gemini-3-pro-image->WebP ~21KB ImageMagick; Pillow _imaging broken); image review 100/100 PASS 0 integrity first pass. ~700-850 думи, 0 surviving flags, 7 internal links, 0 affiliate (0 оператори). PR #427 open; reviewer auto-request blocked (gh non-search write) — PR visible in owner's list. Keyword research = LIGHT pass (throttled intake; research bank held/folded-in per policy; human backlog already ahrefs-enriched, ~19 writable open guide rows remain). Board: queue vk-0352 drafted (human 80, PR #427, img:2), backlog Ливърпул->written; dashboard rebuilt buffer 209/10. FEED HELD (recurring, as 2026-11-11/12): build_feed again overwrites published/elektronna-ruletka with the FORBIDDEN author bio „Георги Тодоров тества ... казино сайтове ... със собствен бюджет“ (author.md Tier 1 forbids тества/тестер). Reverted published/ (live feed kept at the compliant „автор на ревюта ... проверява и оценява“ bio). No NEW approved article this run (vk-0352 is drafted), so nothing legitimate needed exposing. HUMAN ACTION (repeat): fix the author bio on the elektronna-ruletka content branch to the canonical author.md bio, and check the nightly flag+score-fix job that keeps reintroducing it. NO flags resolved, nothing posted/merged/fabricated.",
+  "state": "running",
+  "run_started_utc": "2026-12-05T07:14:34Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFWQ1zgixw5Ye9qedpi",
+  "note": "daily run 2026-12-05 — throttled MAX_PER_RUN=1; reconcile + topic selection in progress",
   "progress": {
-    "phase": "done",
-    "article_index": 1,
-    "article_total": 1,
-    "article_slug": "2026-12-04-liverpul-istoriya-trofei",
-    "stages": [
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Humaniser",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Images",
-      "Verification",
-      "PR"
-    ],
+    "phase": "setup",
+    "article_index": 0,
+    "article_total": 0,
+    "article_slug": null,
+    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
     "stage_index": null,
     "stage": null
   }
