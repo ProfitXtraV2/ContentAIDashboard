@@ -1246,6 +1246,24 @@
 },
 "trend": "down"
 },
+"bg|napoli": {
+"fetched": "2026-12-05",
+"row": {
+"cpc": 6,
+"difficulty": 52,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "napoli",
+"volume": 2800
+},
+"trend": "flat"
+},
 "bg|netent": {
 "fetched": "2026-09-18",
 "row": {
@@ -3850,6 +3868,24 @@
 "fetched": "2026-10-18",
 "row": {}
 },
+"bg|наполи": {
+"fetched": "2026-12-05",
+"row": {
+"cpc": 35,
+"difficulty": 7,
+"intents": {
+"branded": true,
+"commercial": true,
+"informational": true,
+"local": true,
+"navigational": false,
+"transactional": true
+},
+"keyword": "наполи",
+"volume": 5700
+},
+"trend": "flat"
+},
 "bg|нв казино мнения": {
 "fetched": "2026-09-16",
 "row": {}
@@ -4316,6 +4352,10 @@
 "volume": 3800
 },
 "trend": "up"
+},
+"bg|ссс наполи": {
+"fetched": "2026-12-05",
+"row": {}
 },
 "bg|стратегия рулетка": {
 "fetched": "2026-10-17",

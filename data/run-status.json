@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-05T07:14:34Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-05T07:53:15Z",
+  "articles_written": 1,
+  "prs_opened": [
+    428
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFWQ1zgixw5Ye9qedpi",
-  "note": "daily run 2026-12-05 — vk-0353 Наполи: text final (Gemini human 90 PASS, keep-best pass 2); creating images",
+  "note": "daily run 2026-12-05 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current — not due, skipped. WROTE 1 NEW guide vk-0353 Наполи (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars → Футбол hub; наполи 5700/kd7 WIN, napoli лат. 2800/kd52 fold-in). Evergreen италиански клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions/squad/manager; 0 private-life). Dedup vs queue(0 наполи)+live sitemap(210 URLs, 0 napoli/наполи) clean. Факти EN Wikipedia (SSC Napoli)+WebSearch 2026-12-05: основан 25.08.1926; стадион „Диего Армандо Марадона“ (дек.2020, дотогава „Сан Паоло“ от 1959) ~54 700; 4 титли Серия А (1986/87,1989/90,2022/23,2024/25 — последната „спечелена май 2025“); 6 Купи на Италия; 1 Купа на УЕФА 1988/89 (5:4 vs Щутгарт); Суперкупа „сред които 1990,2014“; Марадона 1984–1991 от Барселона, изведен №10; Ювентус/Рома (Derby del Sole). Time-sensitive totals датирани/закотвени. Gate PASS 94/100 0-crit 0 em-dash. Gemini Step-7 TEXT keep-best: HL initial 30 (AI70%) → humaniser p1 25 (AI75%) → humaniser p2 90 (Likely human-written 90%) PASS = kept p2 (human 90). Step-8 img:2 — infographic napoli-v-chisla.svg (10 числа 1:1 vs 05b, navy/azure, Chromium render clean) + decorative hero napoli-hero.webp (gemini-3-pro-image→WebP 16.9KB; 0 лого/лица/текст); image review 100/100 PASS 0 integrity first pass. ~557 думи (keep-best p2, без padding), 0 surviving flags, 8 internal links, 0 affiliate (0 оператори). PR #428 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research = LIGHT pass (throttled; bank held 3 candidates; human backlog ~18 open P0 guide rows remain). Board: queue vk-0353 drafted (human 90, PR #428, img:2), backlog Наполи→written; dashboard rebuilt buffer 210/10. FEED HELD (recurring, as 2026-11-11/12, 2026-12-04): build_feed again overwrites published/elektronna-ruletka with the FORBIDDEN author bio „Георги Тодоров тества ... казино сайтове ... със собствен бюджет“ (author.md Tier 1 forbids тества/тестер). Reverted published/ (live feed kept at compliant „автор на ревюта ... проверява и оценява“). No NEW approved article this run (vk-0353 drafted). HUMAN ACTION (repeat): fix the elektronna-ruletka content-branch author bio to the canonical author.md bio, and check the nightly flag+score-fix job reintroducing it. NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-05-napoli-istoriya-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 7,
-    "stage": "Images"
+    "stage_index": null,
+    "stage": null
   }
 }

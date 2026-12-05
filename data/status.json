@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-04T07:34:52Z",
+  "generated_utc": "2026-12-05T07:52:22Z",
   "buffer": {
-    "count": 209,
+    "count": 210,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 208,
+    "drafted": 209,
     "approved": 1,
     "posted": 142,
     "failed": 1
@@ -7277,6 +7277,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0353",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Наполи — история, трофеи, стадион и легенди на клуба",
+      "keywords_or_terms": "наполи, наполи история, марадона наполи",
+      "volume": "5700",
+      "kd": "7",
+      "source": "backlog",
+      "drafted_date": "2026-12-05",
+      "posted_date": "",
+      "folder": "2026-12-05-napoli-istoriya-trofei",
+      "pr": "#428",
+      "gemini": "human 90",
+      "notes": "daily run 2026-12-05 top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch → Футбол hub); evergreen италиански клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions/squad/manager). Dedup vs queue(0 наполи)+live sitemap(210 URLs, 0 napoli/наполи) clean; cluster наполи 5700/kd7 WIN (napoli лат. 2800/kd52 fold-in). Факти EN Wikipedia (SSC Napoli)+WebSearch 2026-12-05: основан 25.08.1926; стадион „Диего Армандо Марадона\" (дек. 2020, дотогава „Сан Паоло\" от 1959) ~54 700; 4 титли Серия А (1986/87,1989/90,2022/23,2024/25 — последната „спечелена май 2025\"); 6 Купи на Италия; 1 Купа на УЕФА 1988/89 (5:4 vs Щутгарт); Суперкупа „сред които 1990,2014\"; Марадона 1984–1991 от Барселона, изведен №10; Ювентус/Рома (Derby del Sole). Time-sensitive title/cup totals датирани/закотвени. Gate PASS 94/100 0-crit 0 em-dash 0 affiliate. Gemini Step-7 keep-best: HL initial 30 (AI 70%) → humaniser p1 25 → humaniser p2 90 (Likely human-written 90%) PASS = kept p2. img:2 — infographic napoli-v-chisla.svg (10 числа 1:1 vs 05b, navy/azure) + decorative hero napoli-hero.webp (gemini-3-pro-image→WebP 16.9KB); image review 100/100 PASS 0 integrity first pass. ~557 думи (keep-best p2, без padding), 0 surviving flags, 8 internal links. PR #428 open.",
+      "opportunity": {
+        "score": 97,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -8005,15 +8028,15 @@
       "type": "guide",
       "query": "Наполи — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "наполи, наполи история, марадона наполи",
-      "volume": "5600",
-      "kd": "0",
+      "volume": "5700",
+      "kd": "7",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 5600/kd0 (2026-10-28 clubs sweep).",
-      "status": "open",
+      "ahrefs_note": "WIN 5700/kd7 (re-pull 2026-12-05; napoli лат. 2800/kd52 fold-in); written vk-0353, PR #428.",
+      "status": "written",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
-        "score": 100,
+        "score": 97,
         "band": "Strong",
         "winnable": true
       }
@@ -13444,32 +13467,19 @@
       }
     ],
     "bands": {
-      "Strong": 18,
+      "Strong": 17,
       "Good": 1,
       "Pillar": 1,
       "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 20,
+        "winnable": 19,
         "pillar": 1,
-        "total": 22
+        "total": 21
       }
     },
     "winnable": [
-      {
-        "query": "Наполи — история, трофеи, стадион и легенди на клуба",
-        "keywords": "наполи, наполи история, марадона наполи",
-        "volume": "5600",
-        "kd": "0",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 100,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
       {
         "query": "Борусия Дортмунд — история, трофеи, стадион и легенди на клуба",
         "keywords": "борусия дортмунд, дортмунд история, жълтата стена",
@@ -13776,7 +13786,7 @@
       }
     ],
     "counts": {
-      "winnable": 20,
+      "winnable": 19,
       "pillars": 1
     }
   }
