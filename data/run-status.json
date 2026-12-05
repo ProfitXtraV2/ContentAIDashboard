@@ -5,14 +5,25 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWQ1zgixw5Ye9qedpi",
-  "note": "daily run 2026-12-05 — throttled MAX_PER_RUN=1; reconcile + topic selection in progress",
+  "note": "daily run 2026-12-05 — throttled MAX_PER_RUN=1; writing vk-0353 Наполи (top open P0 backlog)",
   "progress": {
-    "phase": "setup",
-    "article_index": 0,
-    "article_total": 0,
-    "article_slug": null,
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-05-napoli-istoriya-trofei",
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
