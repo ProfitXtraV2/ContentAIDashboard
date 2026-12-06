@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSQXe36j1bfpsqeY2c",
-  "note": "daily run 2026-12-06 — starting; reconcile clean (0 in-progress/HANDOFF/CLAIMED); monthly SEO review 2026-12 == current, not due",
+  "note": "daily run 2026-12-06 — throttled MAX_PER_RUN=1. Reconcile clean. Monthly SEO 2026-12 not due. Writing vk-0354 Борусия Дортмунд (top open P0 backlog, 3800/kd1 WIN).",
   "progress": {
-    "phase": "setup",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-06-borusiya-dortmund-istoriya-trofei",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
