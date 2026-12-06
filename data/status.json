@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-05T07:52:22Z",
+  "generated_utc": "2026-12-06T08:09:08Z",
   "buffer": {
-    "count": 210,
+    "count": 211,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 209,
+    "drafted": 210,
     "approved": 1,
     "posted": 142,
     "failed": 1
@@ -7300,6 +7300,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0354",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Борусия Дортмунд — история, трофеи, стадион и легенди на клуба",
+      "keywords_or_terms": "борусия дортмунд, дортмунд история, жълтата стена",
+      "volume": "3800",
+      "kd": "1",
+      "source": "backlog",
+      "drafted_date": "2026-12-06",
+      "posted_date": "",
+      "folder": "2026-12-06-borusiya-dortmund-istoriya-trofei",
+      "pr": "#429",
+      "gemini": "human 85",
+      "notes": "daily run 2026-12-06 top open P0 backlog (owner-approved 2026-10-28 European clubs & stars batch → Футбол hub); evergreen германски клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/squad/manager/odds/predictions; 0 private-life). Dedup vs queue(0 дортмунд)+live sitemap(210 URLs, 0 dortmund) clean; cluster „борусия дортмунд\" 3800/kd1 WIN. Факти EN Wikipedia (Borussia Dortmund; 1966 CWC Final; Westfalenstadion)+WebSearch 2026-12-06: основан 19.12.1909 (BVB 09); черно-жълти/die Schwarzgelben; раиран екип 1913; Вестфаленщадион открит 02.04.1974, спонсорско име Сигнал Идуна Парк от 2005, капацитет 81 365; „Жълтата стена\"/Südtribüne ~25 000 (офиц. 24 454); 8 титли (1956/57/63 пред-БЛ + 1995/96/2002/2011/12), към дек.2026; 5 Купи на Германия (1965/89/2012/17/21); КНК 1966 (2:1 сл.прод. срещу Ливърпул, Хампдън Парк 05.05.1966 — ПЪРВИ германски европейски трофей); ШЛ 1996/97 (3:1 Ювентус, Мюнхен), финалист 2013/2024; Междуконт. купа 1997 (2:0 Крузейро); УЕФА финалист 1993/2002; Замер Златна топка 1996; Ридле 2 гола + Рикен 16 сек на финала 1997; Клоп 2008-2015 (титли 2011/12); Кониетцка 1-ви гол в БЛ; Дер Класикер (Байерн)/Ревирдерби (Шалке 04). Time-sensitive title/cup totals датирани/закотвени. Gate PASS WITH FIXES 88/100, 0 оставащи crit (1 поправен: affiliate disclosure), 0 em-dash, 0 affiliate (0 оператори). Gemini Step-7 keep-best: HL initial 15 (AI 85%) → humaniser p1 15 → humaniser p2 85 (Likely human-written 85%) PASS = kept p2. img:2 — infographic dortmund-v-chisla.svg (10 числа 1:1 vs 05b, black/yellow, Chromium render clean) + decorative hero dortmund-hero.webp (gemini-3-pro-image→WebP 19.5KB; 0 лого/крест/лица/текст); image review 100/100 PASS 0 integrity first pass. ~839 думи, 0 surviving flags, 7 internal links. PR #429 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge).",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -8051,8 +8074,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "WIN 3800/kd1 (2026-10-28 clubs sweep). Link the Байерн profile (Дер Класикер).",
-      "status": "open",
-      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
+      "status": "written",
+      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line. · WRITTEN 2026-12-06 (recurring fire, top open P0) → vk-0354, PR #429. Evergreen германски клубен профил: основан 19.12.1909; Вестфаленщадион (02.04.1974, Сигнал Идуна Парк от 2005) 81 365 места; „Жълтата стена\" ~25 000 (офиц. 24 454); 8 титли (1956/57/63+1995/96/2002/2011/12, към дек.2026); 5 Купи на Германия (1965/89/2012/17/21); КНК 1966 (първи германски европ. трофей, 2:1 Ливърпул); ШЛ 1996/97 (3:1 Ювентус); Междуконт. 1997; Замер/Клоп/Рикен; Дер Класикер/Ревирдерби. Guides-only ✓ (0 operator/НАП/affiliate; без класиране/резултати/трансфери/коефициенти). Факти EN Wikipedia. Gate 88, Gemini human 85 (keep-best p2), img:2 (review 100), ~839 думи, 0 flags. (Байерн профил за Дер Класикер още непубликуван → линква се при наличие.)",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -8068,7 +8091,7 @@
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 11500/kd0 (2026-10-28 players sweep). Cluster: ерлинг холанд 9.2K + холанд 2.3K.",
+      "ahrefs_note": "WIN 11500/kd0 (2026-10-28 players sweep). Cluster: ерлинг холанд 9.2K + холанд 2.3K. [RE-VERIFY 2026-12-06 Ahrefs bg: 9100/kd1 (vol ↓ от 11500 @2026-10-28, KD still ~0-1; силен WIN, winnable; still open P0).]",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -8086,7 +8109,7 @@
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 10900/kd0 (2026-10-28 players sweep). Cluster: ламин ямал 8.6K + ямал 2.3K. Young player: career-so-far framing, avoid hype predictions.",
+      "ahrefs_note": "WIN 10900/kd0 (2026-10-28 players sweep). Cluster: ламин ямал 8.6K + ямал 2.3K. Young player: career-so-far framing, avoid hype predictions. [RE-VERIFY 2026-12-06 Ahrefs bg: 8600/kd0 (vol ↓ от 10900 @2026-10-28; силен WIN, winnable; still open P0).]",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -9564,7 +9587,7 @@
       "checked": "ahrefs",
       "suggestion": "RE-VERIFY 2026-11-16 (Ahrefs bg): base „дартс\" 800/kd0 (↑ значително от 90 — силен long-tail head, trend ↓ сезонно но стабилен); winnable, остава кандидат, подсилен. NEW candidate (discovery 2026-10-31, Ahrefs bg): „дартс правила\" 90/kd0 (informational, ↓ сезонно). DISTINCT sport/game-rules pillar (darts) — 0 hits in queue+backlog+bank+live sitemap (151 URLs, 2026-10-31; no dart slug). Sibling на sports-rules sweep (снукър vk-0320, тенис vk-0310, формула 1 vk-0318). Winnable (kd0<40), guides-only scope OK (универсални правила: 501, удвояване за финиш, точкуване 20/тройки, bull 50 — публични източници, 0 operator/НАП). Слаб-среден обем (90) → long-tail; write when it tops the writable backlog (sports sweep има приоритет). Refills bank after Казино Холдем skipped (cannibal vs vk-0189). · RE-VERIFY 2026-11-28 (Ahrefs bg, 111k units): base дартс 800/kd0 unchanged, winnable, still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass, 111k units): дартс 800/kd0 unchanged, winnable, still candidate.",
       "status": "candidate",
-      "date_researched": "2026-12-01",
+      "date_researched": "2026-12-01 · RE-VERIFY 2026-12-06 (Ahrefs bg, daily-run light pass): дартс 800/kd0 unchanged, transactional, winnable, still top writable candidate.",
       "opportunity": {
         "score": 80,
         "band": "Strong",
@@ -9582,7 +9605,7 @@
       "checked": "ahrefs",
       "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „видео покер онлайн\" 150/мес ↑ (informational); „видео покер\" 30 commercial flat; „video poker\" 40/kd78 → above winnable cap (Pillar, skip head). Game-mechanics explainer for the MACHINE game (теглиш/задържаш карти, покер комбинации на автомат, paytable Jacks or Better, разлика от маса) — DISTINCT from table-poker guide vk-0008 „Как се играе покер в казино\" (only a mention there, no dedicated video-poker page in queue+backlog+live sitemap 2026-10-27). Winnable (low kd on BG terms), guides-only scope OK (public game-DB Wizard of Odds + Wikipedia, 0 operator/НАП facts). Слаб обем (150) → long-tail; write when it tops the writable queue, link poker-kombinacii + kak-se-igrae-poker-kazino. Refills bank after Онлайн машини (vk-0294) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „видео покер\" 30 commercial flat (stored primary „видео покер онлайн\" 150 ↑ kept); measurable, distinct (no video-poker page in queue/sitemap), still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): видео покер онлайн 150 unchanged (informational), still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass): видео покер онлайн 150 unchanged, winnable, still candidate.",
       "status": "candidate",
-      "date_researched": "2026-12-01",
+      "date_researched": "2026-12-01 · RE-VERIFY 2026-12-06 (Ahrefs bg, light pass): видео покер онлайн 150 (informational, ↑) unchanged, winnable, still candidate.",
       "opportunity": null
     },
     {
@@ -13467,32 +13490,19 @@
       }
     ],
     "bands": {
-      "Strong": 17,
+      "Strong": 16,
       "Good": 1,
       "Pillar": 1,
       "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 19,
+        "winnable": 18,
         "pillar": 1,
-        "total": 21
+        "total": 20
       }
     },
     "winnable": [
-      {
-        "query": "Борусия Дортмунд — история, трофеи, стадион и легенди на клуба",
-        "keywords": "борусия дортмунд, дортмунд история, жълтата стена",
-        "volume": "3800",
-        "kd": "1",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 100,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
       {
         "query": "Ерлинг Холанд — кариера, рекорди, трофеи и стил на игра",
         "keywords": "ерлинг холанд, холанд, холанд рекорди",
@@ -13786,7 +13796,7 @@
       }
     ],
     "counts": {
-      "winnable": 19,
+      "winnable": 18,
       "pillars": 1
     }
   }

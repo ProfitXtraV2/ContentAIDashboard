@@ -1,6 +1,6 @@
 {
 "bg|--help": {
-"fetched": "2026-09-18",
+"fetched": "2026-12-06",
 "row": {
 "cpc": null,
 "difficulty": null,
@@ -2761,6 +2761,24 @@
 "fetched": "2026-10-24",
 "row": {}
 },
+"bg|борусия дортмунд": {
+"fetched": "2026-12-06",
+"row": {
+"cpc": 15,
+"difficulty": 4,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "борусия дортмунд",
+"volume": 3800
+},
+"trend": "flat"
+},
 "bg|бридж правила": {
 "fetched": "2026-10-27",
 "row": {
@@ -2802,7 +2820,7 @@
 "trend": "flat"
 },
 "bg|видео покер онлайн": {
-"fetched": "2026-10-27",
+"fetched": "2026-12-06",
 "row": {
 "cpc": null,
 "difficulty": null,
@@ -3091,6 +3109,24 @@
 "bg|егт слот игри": {
 "fetched": "2026-11-27",
 "row": {}
+},
+"bg|ерлинг холанд": {
+"fetched": "2026-12-06",
+"row": {
+"cpc": null,
+"difficulty": 1,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "ерлинг холанд",
+"volume": 9100
+},
+"trend": "flat"
 },
 "bg|живо казино": {
 "fetched": "2026-11-16",
@@ -3678,6 +3714,24 @@
 "keyword": "лаки джет",
 "volume": 0
 }
+},
+"bg|ламин ямал": {
+"fetched": "2026-12-06",
+"row": {
+"cpc": 3,
+"difficulty": 0,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "ламин ямал",
+"volume": 8600
+},
+"trend": "down"
 },
 "bg|лига европа": {
 "fetched": "2026-10-30",

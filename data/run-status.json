@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-06T07:14:00Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-06T08:09:30Z",
+  "articles_written": 1,
+  "prs_opened": [
+    429
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFSQXe36j1bfpsqeY2c",
-  "note": "daily run 2026-12-06 — throttled MAX_PER_RUN=1. Reconcile clean. Monthly SEO 2026-12 not due. Writing vk-0354 Борусия Дортмунд (top open P0 backlog, 3800/kd1 WIN).",
+  "note": "daily run 2026-12-06 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current — not due, skipped. WROTE 1 NEW guide vk-0354 Борусия Дортмунд (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars → Футбол hub; борусия дортмунд 3800/kd1 WIN, re-verify 2026-12-06 3800/kd4). Evergreen германски клубен профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/squad/manager/odds/predictions; 0 private-life). Dedup vs queue(0 дортмунд)+live sitemap(210 URLs, 0 dortmund) clean. Факти EN Wikipedia (Borussia Dortmund; 1966 CWC Final; Westfalenstadion)+WebSearch 2026-12-06: основан 19.12.1909 (BVB 09); черно-жълти; раиран екип 1913; Вестфаленщадион открит 02.04.1974, Сигнал Идуна Парк от 2005, 81 365 места; „Жълтата стена“ ~25 000 (офиц. 24 454); 8 титли (1956/57/63 пред-БЛ + 1995/96/2002/2011/12, към дек.2026); 5 Купи на Германия (1965/89/2012/17/21); КНК 1966 (2:1 сл.прод. Ливърпул, Хампдън Парк — ПЪРВИ германски европ. трофей); ШЛ 1996/97 (3:1 Ювентус, Мюнхен), финалист 2013/2024; Междуконт. купа 1997 (2:0 Крузейро); УЕФА финалист 1993/2002; Замер Златна топка 1996, Ридле 2 гола + Рикен 16 сек (финал 1997), Клоп 2008-2015 (титли 2011/12), Кониетцка 1-ви гол в БЛ; Дер Класикер (Байерн)/Ревирдерби (Шалке 04). Time-sensitive totals датирани/закотвени. Gate PASS WITH FIXES 88/100 0-crit (1 поправен: affiliate disclosure) 0 em-dash 0 affiliate. Gemini Step-7 TEXT keep-best: HL initial 15 (AI 85%) -> humaniser p1 15 -> humaniser p2 85 (Likely human-written 85%) PASS = kept p2 (human 85). Step-8 img:2 — infographic dortmund-v-chisla.svg (10 числа 1:1 vs 05b, black/yellow, Chromium render clean) + decorative hero dortmund-hero.webp (gemini-3-pro-image->WebP 19.5KB; 0 лого/крест/лица/текст); image review 100/100 PASS 0 integrity first pass. ~839 думи, 0 surviving flags, 7 internal links, 0 affiliate (0 оператори). PR #429 open (owner-review request 422: owner not a requestable collaborator — human owns review/merge); not subscribed (scheduled autopilot ends cleanly). Keyword research = LIGHT pass (throttled; monthly full pass already ran 2026-12; Ahrefs bg live): re-verified дартс 800/kd0 (top writable candidate) + видео покер онлайн 150 (bank holds 3 candidates); backlog heads re-verified Холанд 9100/kd1, Ямал 8600/kd0 (both still WIN, enriched). Board: queue vk-0354 drafted (human 85, PR #429, img:2), backlog Борусия Дортмунд->written (17 open P0 remain); dashboard rebuilt buffer 211/10. FEED: reverted if build_feed reintroduced the forbidden elektronna-ruletka author bio (recurring); no NEW approved article this run (vk-0354 drafted, awaits human approval). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-06-borusiya-dortmund-istoriya-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 9,
-    "stage": "PR"
+    "stage_index": null,
+    "stage": null
   }
 }
