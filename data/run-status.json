@@ -5,7 +5,7 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWNircnExcjhRRkvqC",
-  "note": "daily run 2026-12-07 — vk-0355 Ерлинг Холанд: Gemini Step-7 keep-best done (initial 15 -> humaniser p1 25 -> p2 25; kept p2, ai 75, cap reached; style-only, 0 facts touched). Now Step-8 images.",
+  "note": "daily run 2026-12-07 — vk-0355 Ерлинг Холанд: text final (ai 75, keep-best p2), images 2 (infographic 85, hero 100, both PASS), 0 surviving flags. Packaging PR.",
   "progress": {
     "phase": "writing",
     "article_index": 1,
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 7,
-    "stage": "Images"
+    "stage_index": 8,
+    "stage": "Verification"
   }
 }
