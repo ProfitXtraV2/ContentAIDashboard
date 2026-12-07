@@ -51,14 +51,17 @@
 <body>
 <div class="wrap">
   <h1><span class="dot">●</span> SEO Audit — vsichkikazina.bg</h1>
-  <div class="sub" id="sub">Monthly quantitative audit · GSC + PageSpeed + Ahrefs</div>
+  <div class="sub" id="sub">Monthly quantitative audit · GSC + GA4 + PageSpeed + Ahrefs</div>
   <nav class="links">
     <a href="./index.html">← Content dashboard</a>
     <a href="https://vsichkikazina.bg" target="_blank" rel="noopener">Site ↗</a>
     <a href="https://search.google.com/search-console" target="_blank" rel="noopener">Search Console ↗</a>
+    <a href="https://analytics.google.com/analytics/web/#/p553769281/reports" target="_blank" rel="noopener">Analytics ↗</a>
   </nav>
 
   <section class="cards" id="cards"></section>
+  <h2 id="ga4head" style="font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin:0 0 .6rem"></h2>
+  <section class="cards" id="ga4cards"></section>
 
   <div class="panel">
     <h2 style="display:flex;align-items:center;justify-content:space-between;gap:.6rem">
@@ -79,12 +82,19 @@
   </div>
 
   <div class="panel">
+    <h2 id="lphead">Top organic landing pages (GA4)</h2>
+    <div id="landing"></div>
+  </div>
+
+  <div class="panel">
     <h2>How this works</h2>
     <p style="font-size:.85rem;color:var(--muted);line-height:1.6;margin:0">
       This page is the <b>automated monthly audit</b>: a scheduled job pulls Search Console
       (impressions, clicks, position, indexed pages, striking-distance), PageSpeed/CWV, and
-      Ahrefs (DR, referring domains, keywords, traffic), appends a dated snapshot to the
-      history, and recomputes the tracking score. <b>Lab CWV is noisy</b> on a low-traffic
+      Ahrefs (DR, referring domains, keywords, traffic), plus <b>Google Analytics 4</b> for the
+      full previous calendar month (sessions by channel, engagement, affiliate clicks, organic
+      landing pages — e.g. the Dec 1 snapshot shows November), appends a dated snapshot to the
+      history, and recomputes the tracking score (GA4 is shown alongside, not scored). <b>Lab CWV is noisy</b> on a low-traffic
       site (no CrUX field data yet) so it's de-weighted. The deep <b>qualitative</b> audit
       (schema/E-E-A-T/technical findings) is run on-demand, not monthly. Dated reports live in
       <code>docs/seo-audit/&lt;month&gt;.md</code>.
@@ -125,16 +135,32 @@ fetch('./data/seo-audit-history.json?_='+Date.now()).then(r=>r.json()).then(hist
     card('Referring domains',`${a.refdomains}`,'','Ahrefs', deltaHTML(a.refdomains,prev&&prev.authority.refdomains),'Distinct domains linking to you (Ahrefs). Most are currently toxic/disavowed — earning real editorial links is the #1 growth lever.'),
     card('Pages indexed',`${s.pages_indexed}/${cur.indexation.sitemap_urls||'?'}`,'','GSC vs sitemap','','Pages getting Google impressions vs total URLs in your sitemap. ~all indexed = indexation is fine; the problem is ranking, not crawling.'),
   ].join('');
+  // GA4 cards (previous full calendar month)
+  const g=cur.ga4, pg=prev&&prev.ga4;
+  if(g){
+    document.getElementById('ga4head').textContent=`Traffic — Google Analytics 4 · ${g.period} (full month)`;
+    document.getElementById('ga4cards').innerHTML=[
+      card('Sessions',`${g.sessions}`,'',`${g.users} users`, deltaHTML(g.sessions,pg&&pg.sessions),'All GA4 sessions in the month, every channel. Note: gtag loads after window.load (CWV fix), so very short visits can be missed.'),
+      card('Organic search',`${g.organic_sessions}`,'','GA4 sessions', deltaHTML(g.organic_sessions,pg&&pg.organic_sessions),'Sessions GA4 attributes to Google/Bing organic search. Usually lower than GSC clicks (consent, ad blockers, deferred tag).'),
+      card('AI assistants',`${g.ai_sessions}`,'','ChatGPT, Perplexity…', deltaHTML(g.ai_sessions,pg&&pg.ai_sessions),'Sessions referred by AI assistants (GA4 "AI Assistant" channel). Shows whether the site gets cited in AI answers.'),
+      card('Affiliate clicks',`${g.affiliate_clicks}`,'','affiliate_click', deltaHTML(g.affiliate_clicks,pg&&pg.affiliate_clicks),'Clicks on casino/affiliate links (GA4 affiliate_click event) — the money metric.'),
+      card('Engagement',`${g.engagement_rate}%`,'','engaged sessions', deltaHTML(g.engagement_rate,pg&&pg.engagement_rate),'Share of sessions that lasted 10s+, viewed 2+ pages or converted (GA4 engagement rate).'),
+      card('Roulette starts',`${g.ruletka_starts}`,'','Бонус Рулетка', deltaHTML(g.ruletka_starts,pg&&pg.ruletka_starts),'Times the Бонус Рулетка wizard was started (ruletka_start event).'),
+    ].join('');
+  }
   // full breakdown of any captured month (all metrics) — driven by the month selector
   const kv=(k,v)=>`<div style="display:flex;justify-content:space-between;gap:1rem;padding:.32rem 0;border-bottom:1px solid var(--line)"><span style="color:var(--muted)">${k}</span><b>${fmt(v)}</b></div>`;
   const grp=t=>`<div class="lbl" style="color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700;margin-bottom:.4rem">${t}</div>`;
   function renderBreakdown(idx){
-    const r=hist[idx], a=r.authority, s=r.search, c=r.cwv, ix=r.indexation||{};
+    const r=hist[idx], a=r.authority, s=r.search, c=r.cwv, ix=r.indexation||{}, g4=r.ga4;
+    const chans=g4?Object.entries(g4.channels||{}).map(([k,v])=>kv(k,v)).join(''):'';
     document.getElementById('breakdown').innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.6rem">
       <div>${grp('Authority (Ahrefs)')}${kv('Domain Rating',a.dr)}${kv('Referring domains',a.refdomains)}${kv('Organic keywords',a.organic_keywords)}${kv('Est. traffic / mo',a.organic_traffic)}</div>
       <div>${grp('Search (GSC)')}${kv('Impressions 90d',s.impressions_90d)}${kv('Impressions 28d',s.impressions_28d)}${kv('Clicks 90d',s.clicks_90d)}${kv('Clicks 28d',s.clicks_28d)}${kv('Avg position',s.avg_position)}${kv('Striking-distance',s.striking_distance)}</div>
       <div>${grp('Core Web Vitals (lab)')}${kv('Mobile score',c.mobile_score)}${kv('Mobile LCP',(c.mobile_lcp_s!=null?c.mobile_lcp_s+' s':'—'))}${kv('Desktop score',c.desktop_score)}${kv('Desktop CLS',c.desktop_cls)}</div>
-      <div>${grp('Indexation')}${kv('Sitemap URLs',ix.sitemap_urls)}${kv('Pages w/ impressions',ix.pages_with_impressions)}</div></div>`;
+      <div>${grp('Indexation')}${kv('Sitemap URLs',ix.sitemap_urls)}${kv('Pages w/ impressions',ix.pages_with_impressions)}</div>
+      ${g4?`<div>${grp('Traffic (GA4, '+g4.period+')')}${kv('Sessions',g4.sessions)}${kv('Users',g4.users)}${kv('Engagement rate',g4.engagement_rate+'%')}${kv('Affiliate clicks',g4.affiliate_clicks)}${kv('Roulette starts',g4.ruletka_starts)}</div>
+      <div>${grp('Sessions by channel (GA4)')}${chans}</div>`:''}</div>`;
   }
   const monthsel=document.getElementById('monthsel');
   monthsel.innerHTML=hist.map((h,i)=>`<option value="${i}">${h.month}${i===hist.length-1?' (latest)':''}</option>`).reverse().join('');
@@ -142,17 +168,23 @@ fetch('./data/seo-audit-history.json?_='+Date.now()).then(r=>r.json()).then(hist
   monthsel.onchange=()=>renderBreakdown(+monthsel.value);
   renderBreakdown(hist.length-1);
   // trend table
-  const cols=[['month','Month'],['score','Score'],['dr','DR'],['kw','Keywords'],['traffic','Traffic'],['imp','Impr 90d'],['clk','Clicks 90d'],['pos','Avg pos'],['sd','Strik.'],['mob','Mobile CWV']];
+  const cols=[['month','Month'],['score','Score'],['dr','DR'],['kw','Keywords'],['traffic','Traffic'],['imp','Impr 90d'],['clk','Clicks 90d'],['pos','Avg pos'],['sd','Strik.'],['mob','Mobile CWV'],['ses','GA4 sessions'],['org','GA4 organic'],['ai','GA4 AI'],['aff','Aff. clicks']];
   const row=h=>`<tr>
     <td>${h.month}</td><td class="num">${h.tracking_score}</td><td class="num">${h.authority.dr}</td>
     <td class="num">${fmt(h.authority.organic_keywords)}</td><td class="num">${fmt(h.authority.organic_traffic)}</td>
     <td class="num">${fmt(h.search.impressions_90d)}</td><td class="num">${fmt(h.search.clicks_90d)}</td>
     <td class="num">${fmt(h.search.avg_position)}</td><td class="num">${fmt(h.search.striking_distance)}</td>
-    <td class="num">${fmt(h.cwv.mobile_score)}</td></tr>`;
+    <td class="num">${fmt(h.cwv.mobile_score)}</td>
+    <td class="num">${fmt(h.ga4&&h.ga4.sessions)}</td><td class="num">${fmt(h.ga4&&h.ga4.organic_sessions)}</td>
+    <td class="num">${fmt(h.ga4&&h.ga4.ai_sessions)}</td><td class="num">${fmt(h.ga4&&h.ga4.affiliate_clicks)}</td></tr>`;
   document.getElementById('trend').innerHTML=`<table><thead><tr>${cols.map(c=>`<th${c[0]!=='month'?' class="num"':''}>${c[1]}</th>`).join('')}</tr></thead><tbody>${[...hist].reverse().map(row).join('')}</tbody></table>`;
   // top queries
   const tq=cur.top_queries||[];
   document.getElementById('queries').innerHTML=tq.length?`<table><thead><tr><th>Query</th><th class="num">Impressions</th><th class="num">Position</th></tr></thead><tbody>${tq.map(q=>`<tr><td>${q.q}</td><td class="num">${q.imp}</td><td class="num">${q.pos}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">No query data.</div>';
+  // organic landing pages (GA4)
+  const lp=(g&&g.top_organic_landing)||[];
+  if(g) document.getElementById('lphead').textContent=`Top organic landing pages (GA4, ${g.period})`;
+  document.getElementById('landing').innerHTML=lp.length?`<table><thead><tr><th>Landing page</th><th class="num">Organic sessions</th></tr></thead><tbody>${lp.map(r=>`<tr><td>${r.page}</td><td class="num">${r.sessions}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">No GA4 data.</div>';
   document.getElementById('foot').textContent=`CWV: mobile ${c.mobile_score}/100 (LCP ${c.mobile_lcp_s}s), desktop ${c.desktop_score}/100 (CLS ${c.desktop_cls}) — lab, noisy. Formula: ${cur.score_formula}`;
 }).catch(e=>{document.getElementById('cards').innerHTML='<div class="empty">Could not load audit history.</div>';});
 </script>

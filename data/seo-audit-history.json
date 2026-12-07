@@ -80,7 +80,66 @@
       }
     ],
     "tracking_score": 52,
-    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)"
+    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)",
+    "ga4": {
+      "period": "2026-09",
+      "sessions": 257,
+      "users": 176,
+      "engagement_rate": 58.4,
+      "organic_sessions": 152,
+      "ai_sessions": 27,
+      "direct_sessions": 48,
+      "channels": {
+        "Organic Search": 152,
+        "Direct": 48,
+        "Referral": 30,
+        "AI Assistant": 27
+      },
+      "affiliate_clicks": 92,
+      "ruletka_starts": 23,
+      "top_organic_landing": [
+        {
+          "page": "/",
+          "sessions": 121
+        },
+        {
+          "page": "/casino/8888",
+          "sessions": 8
+        },
+        {
+          "page": "/tag/gambling",
+          "sessions": 5
+        },
+        {
+          "page": "/bonusi/bez-depozit",
+          "sessions": 4
+        },
+        {
+          "page": "(not set)",
+          "sessions": 3
+        },
+        {
+          "page": "/bonus-category/welcome-bonus",
+          "sessions": 2
+        },
+        {
+          "page": "/casino-category/mobile-casinos",
+          "sessions": 2
+        },
+        {
+          "page": "/blog/bonuses-vip",
+          "sessions": 1
+        },
+        {
+          "page": "/blog/nv-casino-zakonno-li-e",
+          "sessions": 1
+        },
+        {
+          "page": "/bonus-ruletka",
+          "sessions": 1
+        }
+      ]
+    }
   },
   {
     "month": "2026-11",
@@ -163,7 +222,67 @@
       }
     ],
     "tracking_score": 53,
-    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)"
+    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)",
+    "ga4": {
+      "period": "2026-10",
+      "sessions": 400,
+      "users": 248,
+      "engagement_rate": 62.5,
+      "organic_sessions": 188,
+      "ai_sessions": 35,
+      "direct_sessions": 139,
+      "channels": {
+        "Organic Search": 188,
+        "Direct": 139,
+        "AI Assistant": 35,
+        "Organic Video": 33,
+        "Referral": 4
+      },
+      "affiliate_clicks": 182,
+      "ruletka_starts": 39,
+      "top_organic_landing": [
+        {
+          "page": "/",
+          "sessions": 139
+        },
+        {
+          "page": "/bonusi/bez-depozit",
+          "sessions": 8
+        },
+        {
+          "page": "(not set)",
+          "sessions": 7
+        },
+        {
+          "page": "/blog",
+          "sessions": 7
+        },
+        {
+          "page": "/blog/nv-casino-zakonno-li-e",
+          "sessions": 4
+        },
+        {
+          "page": "/za-nas",
+          "sessions": 3
+        },
+        {
+          "page": "/blog/zakon-za-hazarta",
+          "sessions": 2
+        },
+        {
+          "page": "/casino/admiralbet",
+          "sessions": 2
+        },
+        {
+          "page": "/casino/mrbit",
+          "sessions": 2
+        },
+        {
+          "page": "/zakonno-li-e",
+          "sessions": 2
+        }
+      ]
+    }
   },
   {
     "month": "2026-12",
@@ -246,6 +365,67 @@
       }
     ],
     "tracking_score": 61,
-    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)"
+    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)",
+    "ga4": {
+      "period": "2026-11",
+      "sessions": 604,
+      "users": 471,
+      "engagement_rate": 71.9,
+      "organic_sessions": 279,
+      "ai_sessions": 176,
+      "direct_sessions": 108,
+      "channels": {
+        "Organic Search": 279,
+        "AI Assistant": 176,
+        "Direct": 108,
+        "Organic Video": 27,
+        "Unassigned": 10,
+        "Referral": 5
+      },
+      "affiliate_clicks": 211,
+      "ruletka_starts": 18,
+      "top_organic_landing": [
+        {
+          "page": "/",
+          "sessions": 200
+        },
+        {
+          "page": "/bonusi/bez-depozit",
+          "sessions": 13
+        },
+        {
+          "page": "/blog/toto-dzhoker",
+          "sessions": 5
+        },
+        {
+          "page": "/blog/toto-sistemi-kombinacii",
+          "sessions": 5
+        },
+        {
+          "page": "/za-nas",
+          "sessions": 5
+        },
+        {
+          "page": "(not set)",
+          "sessions": 4
+        },
+        {
+          "page": "/blog/nv-casino-zakonno-li-e",
+          "sessions": 4
+        },
+        {
+          "page": "/blog/proverka-licenz-kazino",
+          "sessions": 4
+        },
+        {
+          "page": "/blog/kak-da-si-napravish-zabrana-za-hazart",
+          "sessions": 3
+        },
+        {
+          "page": "/blog/karti-i-nastolni-igri",
+          "sessions": 3
+        }
+      ]
+    }
   }
 ]
