@@ -164,5 +164,88 @@
     ],
     "tracking_score": 53,
     "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)"
+  },
+  {
+    "month": "2026-12",
+    "date": "2026-12-01",
+    "authority": {
+      "dr": 7.0,
+      "organic_keywords": 3,
+      "organic_traffic": 2,
+      "refdomains": 100
+    },
+    "search": {
+      "impressions_90d": 23077,
+      "clicks_90d": 541,
+      "avg_position": 19.1,
+      "pages_indexed": 205,
+      "striking_distance": 59,
+      "impressions_28d": 6576,
+      "clicks_28d": 190
+    },
+    "cwv": {
+      "mobile_score": 96,
+      "mobile_lcp_s": 1.7,
+      "desktop_score": 75,
+      "desktop_cls": 0.436
+    },
+    "indexation": {
+      "sitemap_urls": 210,
+      "pages_with_impressions": 205
+    },
+    "top_queries": [
+      {
+        "q": "kazina",
+        "imp": 1208,
+        "pos": 10.5
+      },
+      {
+        "q": "всички казина",
+        "imp": 725,
+        "pos": 8.6
+      },
+      {
+        "q": "лицензирани онлайн казина в българия",
+        "imp": 993,
+        "pos": 15.6
+      },
+      {
+        "q": "bg kazina",
+        "imp": 100,
+        "pos": 10.2
+      },
+      {
+        "q": "каззина",
+        "imp": 157,
+        "pos": 6.3
+      },
+      {
+        "q": "kazinna",
+        "imp": 71,
+        "pos": 7.6
+      },
+      {
+        "q": "всички казина в българия",
+        "imp": 119,
+        "pos": 8.2
+      },
+      {
+        "q": "всички онлайн бг казина",
+        "imp": 32,
+        "pos": 4.1
+      },
+      {
+        "q": "казино",
+        "imp": 150,
+        "pos": 54.3
+      },
+      {
+        "q": "сезам верификация",
+        "imp": 3,
+        "pos": 41.3
+      }
+    ],
+    "tracking_score": 61,
+    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)"
   }
 ]
