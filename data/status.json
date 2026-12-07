@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T08:14:01Z",
+  "generated_utc": "2026-12-07T08:14:27Z",
   "buffer": {
     "count": 212,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 206,
-    "approved": 6,
+    "drafted": 205,
+    "approved": 7,
     "posted": 142,
     "failed": 1
   },
@@ -7073,7 +7073,7 @@
     },
     {
       "id": "vk-0344",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Героите от САЩ '94 — Балъков, Лечков, Аспарухов и златното поколение",
       "keywords_or_terms": "красимир балъков, йордан лечков, георги аспарухов, сащ 94 българия, златното поколение",
