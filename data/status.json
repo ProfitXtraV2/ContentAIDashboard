@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T08:14:27Z",
+  "generated_utc": "2026-12-07T08:14:42Z",
   "buffer": {
     "count": 212,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 205,
-    "approved": 7,
+    "drafted": 204,
+    "approved": 8,
     "posted": 142,
     "failed": 1
   },
@@ -7280,7 +7280,7 @@
     },
     {
       "id": "vk-0353",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Наполи — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "наполи, наполи история, марадона наполи",
