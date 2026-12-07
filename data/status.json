@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T08:13:31Z",
+  "generated_utc": "2026-12-07T08:14:01Z",
   "buffer": {
     "count": 212,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 208,
-    "approved": 4,
+    "drafted": 206,
+    "approved": 6,
     "posted": 142,
     "failed": 1
   },
@@ -7165,7 +7165,7 @@
     },
     {
       "id": "vk-0348",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Интер — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "интер, интер милано, интер история",
@@ -7234,7 +7234,7 @@
     },
     {
       "id": "vk-0351",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Тотнъм — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "тотнъм, тотнъм хотспър, тотнъм история",
