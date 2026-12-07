@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T07:45:43Z",
+  "generated_utc": "2026-12-07T08:13:31Z",
   "buffer": {
     "count": 212,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 211,
-    "approved": 1,
+    "drafted": 208,
+    "approved": 4,
     "posted": 142,
     "failed": 1
   },
@@ -7188,7 +7188,7 @@
     },
     {
       "id": "vk-0349",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Байерн Мюнхен — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "байерн мюнхен, байерн история, алианц арена",
@@ -7257,7 +7257,7 @@
     },
     {
       "id": "vk-0352",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Ливърпул — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "ливърпул, ливърпул история, анфийлд",
@@ -7326,7 +7326,7 @@
     },
     {
       "id": "vk-0355",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Ерлинг Холанд — кариера, рекорди, трофеи и стил на игра",
       "keywords_or_terms": "ерлинг холанд, холанд, холанд рекорди",
