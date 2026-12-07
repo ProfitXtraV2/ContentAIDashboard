@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-06T08:09:08Z",
+  "generated_utc": "2026-12-07T07:45:43Z",
   "buffer": {
-    "count": 211,
+    "count": 212,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 210,
+    "drafted": 211,
     "approved": 1,
     "posted": 142,
     "failed": 1
@@ -7323,6 +7323,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0355",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Ерлинг Холанд — кариера, рекорди, трофеи и стил на игра",
+      "keywords_or_terms": "ерлинг холанд, холанд, холанд рекорди",
+      "volume": "9100",
+      "kd": "1",
+      "source": "backlog",
+      "drafted_date": "2026-12-07",
+      "posted_date": "",
+      "folder": "2026-12-07-erling-holand-kariera-trofei",
+      "pr": "#431",
+      "gemini": "ai 75",
+      "notes": "daily run 2026-12-07 top open P0 backlog (owner-approved 2026-10-28 European clubs & stars → Футбол hub); evergreen профил на играч, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/fixtures/transfers/odds/predictions; 0 private-life). Dedup vs queue(0 холанд)+live sitemap(210 URLs, 0 holand) clean; „ерлинг холанд\" 9100/kd1 WIN (re-verify 2026-12-07; холанд 2200/kd1). Anti-cannibal vs Меси/Роналдо (различен играч, различна осн. дума). Факти EN Wikipedia (Erling Haaland)+WebSearch 2026-12-07: роден 21.07.2000 Лийдс, норвежец, 1.95м, централен нападател; баща Алф-Инге Холанд (бивш футболист), майка Гри Марита Браут (седмобой); Брине (дебют 2016, 15г)→Молде (2017)→РБ Залцбург (01.2019; шампион+Купа на Австрия)→Б.Дортмунд (01.2020, ~€20млн; Купа на Германия 2021)→Ман Сити (01.07.2022, €60млн клауза; договор до 2034 от 01.2025). Требъл 2023 (Висша лига 2022/23+ФА Къп+ШЛ)+Суперкупа УЕФА 2023; Висша лига 2023/24. 36 гола 2022/23 (рекорд за 38-мачов сезон); 52 гола всички турнири 2022/23; голмайстор ШЛ 2020/21(10) и 2022/23(12); най-бързо до 15 гола в ШЛ (12 мача); Футболист на годината УЕФА/ПФА/FWA 2023, 2-ри за Златната топка; Златна обувка 2022/23, 2023/24; U-20 СП 2019 — 9 гола в 1 мач (турнирен рекорд). Норвегия: дебют 05.09.2019 срещу Малта; рекордьор по голове (качествено, без число); СП 2026 — първи четвъртфинал в историята (England 2:1 Norway QF; Холандов WC голов актив омитнат — 6 vs 7 противоречиво). Gate PASS WITH FIXES 92/100, 0 crit (1 поправен: em-dash в meta→colon), 0 em-dash, 0 affiliate. Gemini Step-7 keep-best: HL initial 15 (AI 85%) → humaniser p1 25 → humaniser p2 25 (AI 75%) кап MAX_PASSES=2 = kept p2 (ai 75; high-variance detector на чист факт.профил, style-only recs отхвърлени vs неутрален регистър+no-fabricated-experience). img:2 — infographic erling-holand-kariera-rekordi.svg (числа 1:1 vs 05b, неутрална палитра 0 клубни цветове/лога, Chromium render clean, review 85 PASS) + decorative hero erling-holand-futbol-hero.webp (gemini-3-pro-image→WebP 21.9KB; 0 лого/крест/лица/текст, review 100 PASS) 0 integrity first pass. ~873 думи, 0 surviving flags, 7 internal links (0 affiliate). PR #431 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge).",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -8091,8 +8114,8 @@
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 11500/kd0 (2026-10-28 players sweep). Cluster: ерлинг холанд 9.2K + холанд 2.3K. [RE-VERIFY 2026-12-06 Ahrefs bg: 9100/kd1 (vol ↓ от 11500 @2026-10-28, KD still ~0-1; силен WIN, winnable; still open P0).]",
-      "status": "open",
+      "ahrefs_note": "WIN 11500/kd0 (2026-10-28 players sweep). Cluster: ерлинг холанд 9.2K + холанд 2.3K. [RE-VERIFY 2026-12-07 Ahrefs bg: 9100/kd1 (vol ↓ от 11500 @2026-10-28, KD still ~0-1; силен WIN, winnable). WRITTEN 2026-12-07 vk-0355, PR #431.]",
+      "status": "written",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
         "score": 100,
@@ -8109,7 +8132,7 @@
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 10900/kd0 (2026-10-28 players sweep). Cluster: ламин ямал 8.6K + ямал 2.3K. Young player: career-so-far framing, avoid hype predictions. [RE-VERIFY 2026-12-06 Ahrefs bg: 8600/kd0 (vol ↓ от 10900 @2026-10-28; силен WIN, winnable; still open P0).]",
+      "ahrefs_note": "WIN 10900/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 8600/kd0 ↓ (still силен WIN, winnable; next open P0)]. Cluster: ламин ямал 8.6K + ямал 2.3K. Young player: career-so-far framing, avoid hype predictions. [RE-VERIFY 2026-12-06 Ahrefs bg: 8600/kd0 (vol ↓ от 10900 @2026-10-28; силен WIN, winnable; still open P0).]",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -8127,7 +8150,7 @@
       "kd": "4",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 7600/kd4 (2026-10-28 players sweep).",
+      "ahrefs_note": "WIN 7600/kd4 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 7200/kd1 ↓ (WIN, winnable)].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -8145,7 +8168,7 @@
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 6400/kd0 (2026-10-28 players sweep).",
+      "ahrefs_note": "WIN 6400/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 9000/kd0 ↑ (силен WIN, winnable; обемът расте — сега най-висок обем сред откритите играчи)].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -13490,32 +13513,19 @@
       }
     ],
     "bands": {
-      "Strong": 16,
+      "Strong": 15,
       "Good": 1,
       "Pillar": 1,
       "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 18,
+        "winnable": 17,
         "pillar": 1,
-        "total": 20
+        "total": 19
       }
     },
     "winnable": [
-      {
-        "query": "Ерлинг Холанд — кариера, рекорди, трофеи и стил на игра",
-        "keywords": "ерлинг холанд, холанд, холанд рекорди",
-        "volume": "11500",
-        "kd": "0",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 100,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
       {
         "query": "Ламин Ямал — кариера, рекорди, трофеи и стил на игра",
         "keywords": "ламин ямал, ямал",
@@ -13796,7 +13806,7 @@
       }
     ],
     "counts": {
-      "winnable": 18,
+      "winnable": 17,
       "pillars": 1
     }
   }

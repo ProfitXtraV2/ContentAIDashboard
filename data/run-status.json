@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-07T07:14:38Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-07T08:05:00Z",
+  "articles_written": 1,
+  "prs_opened": [
+    431
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFWNircnExcjhRRkvqC",
-  "note": "daily run 2026-12-07 — vk-0355 Ерлинг Холанд: text final (ai 75, keep-best p2), images 2 (infographic 85, hero 100, both PASS), 0 surviving flags. Packaging PR.",
+  "note": "daily run 2026-12-07 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current — not due, skipped. WROTE 1 NEW guide vk-0355 Ерлинг Холанд (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars → Футбол hub; ерлинг холанд 9100/kd1 WIN re-verified 2026-12-07). Evergreen профил на играч, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/fixtures/transfers/odds/predictions; 0 private-life). Dedup vs queue(0 холанд)+live sitemap(210 URLs,0 holand) clean; anti-cannibal vs Меси/Роналдо. Факти EN Wikipedia (Erling Haaland)+WebSearch 2026-12-07: роден 21.07.2000 Лийдс, норвежец,1.95м; баща Алф-Инге, майка Гри Марита Браут (седмобой); Брине(2016)→Молде(2017)→Залцбург(01.2019;шампион+Купа на Австрия)→Дортмунд(01.2020,~€20млн;Купа на Германия 2021)→Ман Сити(01.07.2022,€60млн;договор до 2034 от 01.2025). Требъл 2023 (Висша лига 2022/23+ФА Къп+ШЛ)+Суперкупа УЕФА 2023; Висша лига 2023/24. 36 гола 2022/23 (рекорд за 38-мачов сезон); 52 гола всички турнири; голмайстор ШЛ 2020/21(10)+2022/23(12); най-бързо до 15 гола в ШЛ (12 мача); Футболист на годината УЕФА/ПФА/FWA 2023, 2-ри Златна топка; Златна обувка 2022/23+2023/24; U-20 СП 2019 — 9 гола в 1 мач. Норвегия: дебют 05.09.2019 vs Малта; рекордьор по голове; СП 2026 първи четвъртфинал (WC голов актив омитнат, 6 vs 7 противоречиво). Gate PASS WITH FIXES 92/100 0 crit (1 поправен: em-dash meta→colon), 0 em-dash, 0 affiliate. Gemini Step-7 keep-best: HL initial 15 (AI 85%)→humaniser p1 25→p2 25 (AI 75%) кап MAX_PASSES=2 = kept p2 (ai 75; high-variance detector на чист факт.профил; style-only recs отхвърлени vs неутрален регистър+no-fabricated-experience; 0 facts/RG/dates touched). Step-8 img:2 — infographic erling-holand-kariera-rekordi.svg (числа 1:1 vs 05b, неутрална палитра 0 клубни цветове/лога, Chromium render clean, review 85 PASS) + decorative hero erling-holand-futbol-hero.webp (gemini-3-pro-image→WebP 21.9KB; 0 лого/крест/лица/текст, review 100 PASS) 0 integrity first pass. ~873 думи, 0 surviving flags, 7 internal links, 0 affiliate. PR #431 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research = LIGHT pass (throttled; monthly full pass вече ран 2026-12; Ahrefs bg live): backlog heads re-verified Ямал 8600/kd0↓, Салах 7200/kd1↓, Мбапе 9000/kd0↑ (нов най-висок обем сред играчите), Модрич 5100/kd0↓ — всички still WIN/winnable, enriched. Board: queue vk-0355 drafted (ai 75, PR #431, img:2 85/100), backlog Ерлинг Холанд→written (26 open backlog remain); dashboard rebuilt buffer 212/10. FEED refreshed (only approved; no NEW approved this run — vk-0355 drafted, awaits human approval). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-07-erling-holand-kariera-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 8,
-    "stage": "Verification"
+    "stage_index": null,
+    "stage": null
   }
 }
