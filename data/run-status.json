@@ -5,7 +5,7 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWNircnExcjhRRkvqC",
-  "note": "daily run 2026-12-07 — writing vk-0355 Ерлинг Холанд (top open P0 backlog; ерлинг холанд 9100/kd1 WIN; evergreen player profile, guides-only; dedup vs queue+sitemap clean).",
+  "note": "daily run 2026-12-07 — vk-0355 Ерлинг Холанд through Synthesis->Brand Gate (gate PASS WITH FIXES 92/100, 1 em-dash fixed); 05b final (873 w, 7 internal links, 0 em-dash, 0 operator/affiliate); next Gemini Step-7 text check + images.",
   "progress": {
     "phase": "writing",
     "article_index": 1,
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": 6,
+    "stage": "Light re-check"
   }
 }
