@@ -5,7 +5,7 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFTeDgAbFpG3bWWeUAf",
-  "note": "daily run 2026-12-08 — writing vk-0356 Ламин Ямал (top open P0 backlog). Reconcile clean; monthly SEO review 2026-12==current (not due).",
+  "note": "daily run 2026-12-08 — vk-0356 Ламин Ямал: text final, Gemini Step-7 PASS human 85 (first pass). Now Step-8 images.",
   "progress": {
     "phase": "writing",
     "article_index": 1,
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": 7,
+    "stage": "Images"
   }
 }
