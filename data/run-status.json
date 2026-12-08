@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFTeDgAbFpG3bWWeUAf",
-  "note": "daily run 2026-12-08 — started; reconcile clean (0 in-progress/HANDOFF/CLAIMED)",
+  "note": "daily run 2026-12-08 — writing vk-0356 Ламин Ямал (top open P0 backlog). Reconcile clean; monthly SEO review 2026-12==current (not due).",
   "progress": {
-    "phase": "selecting",
-    "article_index": 0,
+    "phase": "writing",
+    "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
+    "article_slug": "2026-12-08-lamin-yamal-kariera-trofei",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
