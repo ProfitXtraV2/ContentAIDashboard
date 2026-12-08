@@ -2869,6 +2869,24 @@
 "fetched": "2026-10-26",
 "row": {}
 },
+"bg|волейбол": {
+"fetched": "2026-12-08",
+"row": {
+"cpc": 5,
+"difficulty": 12,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "волейбол",
+"volume": 17000
+},
+"trend": "up"
+},
 "bg|гейтс ъф олимпус": {
 "fetched": "2026-11-20",
 "row": {}
@@ -3839,6 +3857,24 @@
 "fetched": "2026-10-27",
 "row": {}
 },
+"bg|манчестър юнайтед": {
+"fetched": "2026-12-08",
+"row": {
+"cpc": 15,
+"difficulty": 0,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "манчестър юнайтед",
+"volume": 21000
+},
+"trend": "down"
+},
 "bg|мартингейл": {
 "fetched": "2026-10-30",
 "row": {
@@ -4305,6 +4341,24 @@
 },
 "trend": "up"
 },
+"bg|роналдиньо": {
+"fetched": "2026-12-08",
+"row": {
+"cpc": null,
+"difficulty": 0,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "роналдиньо",
+"volume": 3600
+},
+"trend": "up"
+},
 "bg|ротативки онлайн": {
 "fetched": "2026-11-26",
 "row": {
@@ -4374,6 +4428,24 @@
 },
 "keyword": "сантасе правила",
 "volume": 1000
+},
+"trend": "down"
+},
+"bg|серия а": {
+"fetched": "2026-12-08",
+"row": {
+"cpc": null,
+"difficulty": 1,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "серия а",
+"volume": 15000
 },
 "trend": "down"
 },

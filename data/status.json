@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-08T07:15:02Z",
+  "generated_utc": "2026-12-08T07:36:44Z",
   "buffer": {
-    "count": 210,
+    "count": 211,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 202,
+    "drafted": 203,
     "approved": 8,
     "posted": 144,
     "failed": 1
@@ -7346,6 +7346,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0356",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Ламин Ямал — кариера, рекорди, трофеи и стил на игра",
+      "keywords_or_terms": "ламин ямал, ямал",
+      "volume": "8600",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-08",
+      "posted_date": "",
+      "folder": "2026-12-08-lamin-yamal-kariera-trofei",
+      "pr": "#432",
+      "gemini": "human 85",
+      "notes": "daily run 2026-12-08 top open P0 backlog (owner-approved 2026-10-28 European clubs & stars → Футбол hub). Evergreen играчов профил (guides-only: 0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Cluster ламин ямал 8600/kd0 WIN (ямал 2.3K fold-in); dedup vs queue(0) + live sitemap(212, 0 yamal; „lamin\" hit = /blog/flaming-hot/ slot) clean; anti-cannibal distinct pillar vs Меси/Роналдо/Холанд. Факти EN Wikipedia (Lamine Yamal) + UEFA/ABC/ESPN/beIN (2026-12-08): роден 13.07.2007 Есплугес де Льобрегат; баща марокански корени, майка Екв. Гвинея; 1.78м; дясно крило №10; Ла Масия от 2014; дебют за Барселона 29.04.2023 (4:0 Бетис, на 15, най-млад в клуба); ШЛ дебют 19.09.2023. Трофеи Барса: Ла Лига 2024/25, Копа дел Рей 2024/25, Суперкупа 2025 (+ в състава за титлата 2022/23). Испания: дебют 08.09.2023 vs Грузия (гол 7:1), най-млад играч+голмайстор на Испания; Евро 2024 ШАМПИОН — най-млад играч и най-млад голмайстор в историята на ЕП (гол vs Франция на 16г362д), Млад футболист на турнира, дели рекорда 4 асистенции, най-млад европейски шампион; Световно 2026 — Испания шампион (Ямал в състава, без статистика). Рекорди: най-млад голмайстор Ел Класико 26.10.2024, Суперкупа, Копа дел Рей; есен 2025 най-резултатен тийнейджър в историята на ШЛ. Награди: Голдън Бой 2024; Копа 2024+2025; 2-ри за Златната топка 2025 (след Дембеле). CONFLICT-OMIT: 2026 Ballon d'Or placement (противоречиво). Gate PASS 94/100 0-crit, 0 em-dash body, title/meta colon. Gemini Step-7 keep-best: initial HL 85 = PASS първи пас (0 humaniser паса) → human 85. Step-8 img:2 — инфографика lamin-yamal-kariera-rekordi.svg (review 95 PASS, числа 1:1 vs 05b, Chromium clean, stacking fix по review) + decorative hero lamin-yamal-futbol-hero.webp (15.0KB, 0 лога/гербове/лица/текст) 0 integrity. ~724 думи, 0 surviving flags, 7 internal links, 0 affiliate. PR #432 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge).",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -8133,8 +8156,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "WIN 10900/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 8600/kd0 ↓ (still силен WIN, winnable; next open P0)]. Cluster: ламин ямал 8.6K + ямал 2.3K. Young player: career-so-far framing, avoid hype predictions. [RE-VERIFY 2026-12-06 Ahrefs bg: 8600/kd0 (vol ↓ от 10900 @2026-10-28; силен WIN, winnable; still open P0).]",
-      "status": "open",
-      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
+      "status": "written",
+      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line. · WRITTEN 2026-12-08 (recurring fire, top open P0) → vk-0356, PR #432. Evergreen играчов профил (guides-only ✓: 0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Cluster ламин ямал 8600/kd0 WIN (ямал 2.3K fold-in); dedup vs queue + live sitemap clean. Факти EN Wikipedia + UEFA/ABC/ESPN/beIN: роден 13.07.2007; Ла Масия 2014; дебют Барселона 29.04.2023 (на 15, най-млад в клуба); Ла Лига 2024/25 + Копа дел Рей 2024/25 + Суперкупа 2025; Испания — Евро 2024 шампион (най-млад играч+голмайстор на ЕП, гол vs Франция 16г362д, Млад футболист на турнира), Световно 2026 шампион (в състава); Голдън Бой 2024, Копа 2024+2025, 2-ри Златна топка 2025. 2026 Ballon d'Or omitted (конфликт). Gate 94 PASS, Gemini human 85 (PASS първи пас), img:2 (infographic 95 + hero), ~724 думи, 0 flags.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -8146,15 +8169,15 @@
       "type": "guide",
       "query": "Мохамед Салах — кариера, рекорди, трофеи и стил на игра",
       "keywords_or_terms": "мохамед салах, салах, салах рекорди",
-      "volume": "7600",
-      "kd": "4",
+      "volume": "7200",
+      "kd": "1",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 7600/kd4 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 7200/kd1 ↓ (WIN, winnable)].",
+      "ahrefs_note": "WIN 7600/kd4 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 7200/kd1 ↓ (WIN, winnable)]. [RE-VERIFY 2026-12-08 Ahrefs bg: 7200/kd1 down — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
-        "score": 98,
+        "score": 100,
         "band": "Strong",
         "winnable": true
       }
@@ -8164,11 +8187,11 @@
       "type": "guide",
       "query": "Килиан Мбапе — кариера, рекорди, трофеи и стил на игра",
       "keywords_or_terms": "мбапе, килиан мбапе, мбапе кариера",
-      "volume": "6400",
+      "volume": "9000",
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 6400/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 9000/kd0 ↑ (силен WIN, winnable; обемът расте — сега най-висок обем сред откритите играчи)].",
+      "ahrefs_note": "WIN 6400/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 9000/kd0 ↑ (силен WIN, winnable; обемът расте — сега най-висок обем сред откритите играчи)]. [RE-VERIFY 2026-12-08 Ahrefs bg: 9000/kd0 up — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -8182,11 +8205,11 @@
       "type": "guide",
       "query": "Лука Модрич — кариера, рекорди, трофеи и стил на игра",
       "keywords_or_terms": "лука модрич, модрич, модрич кариера",
-      "volume": "4900",
+      "volume": "5100",
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 4900/kd0 (2026-10-28 players sweep).",
+      "ahrefs_note": "WIN 4900/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-08 Ahrefs bg: 5100/kd0 down — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -8200,11 +8223,11 @@
       "type": "guide",
       "query": "Роналдиньо — кариера, рекорди, трофеи и стил на игра",
       "keywords_or_terms": "роналдиньо, роналдиньо кариера",
-      "volume": "3400",
+      "volume": "3600",
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 3400/kd0 (2026-10-28 players sweep). Retired legend profile.",
+      "ahrefs_note": "WIN 3400/kd0 (2026-10-28 players sweep). Retired legend profile. [RE-VERIFY 2026-12-08 Ahrefs bg: 3600/kd0 up — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
@@ -8255,14 +8278,14 @@
       "query": "Манчестър Юнайтед — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "манчестър юнайтед, манчестър юнайтед история, олд трафорд",
       "volume": "21000",
-      "kd": "11",
+      "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 21000/kd11. Club profile; link Бербатов row. (2026-11-07 discovery)",
+      "ahrefs_note": "WIN 21000/kd11. Club profile; link Бербатов row. (2026-11-07 discovery) [RE-VERIFY 2026-12-08 Ahrefs bg: 21000/kd0 down — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-11-07 (owner asked in session for more high-vol/low-KD topics). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides. No betting tips; optional RG line.",
       "opportunity": {
-        "score": 96,
+        "score": 100,
         "band": "Strong",
         "winnable": true
       }
@@ -8291,14 +8314,14 @@
       "query": "Серия А — формат, отбори и как работи италианското първенство",
       "keywords_or_terms": "серия а, серия а формат, италианско първенство",
       "volume": "15000",
-      "kd": "18",
+      "kd": "1",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 15000/kd18. League guide; completes the big-5 set (Ла Лига, Премиер лига, Бундеслига, Лига 1). Link Ювентус/Милан/Интер/Наполи. (2026-11-07 discovery)",
+      "ahrefs_note": "WIN 15000/kd18. League guide; completes the big-5 set (Ла Лига, Премиер лига, Бундеслига, Лига 1). Link Ювентус/Милан/Интер/Наполи. (2026-11-07 discovery) [RE-VERIFY 2026-12-08 Ahrefs bg: 15000/kd1 down — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-11-07 (owner asked in session). Evergreen guide on format, rules and how it works. NEVER print current standings, results, fixtures or odds (they go stale); link to official sources for live data. No betting tips. Optional light link to /bonus-ruletka/sport/ + RG line.",
       "opportunity": {
-        "score": 93,
+        "score": 100,
         "band": "Strong",
         "winnable": true
       }
@@ -8308,15 +8331,15 @@
       "type": "guide",
       "query": "Волейбол — правила, точкуване и позиции за начинаещи",
       "keywords_or_terms": "волейбол, волейбол правила, волейбол точкуване",
-      "volume": "19000",
-      "kd": "10",
+      "volume": "17000",
+      "kd": "12",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "WIN 19000/kd10. Parent topic „волейбол днес“ = part schedule intent; rules guide targets the informational slice. BG is a volleyball nation — mention national-team history briefly. (2026-11-07 discovery)",
+      "ahrefs_note": "WIN 19000/kd10. Parent topic „волейбол днес“ = part schedule intent; rules guide targets the informational slice. BG is a volleyball nation — mention national-team history briefly. (2026-11-07 discovery) [RE-VERIFY 2026-12-08 Ahrefs bg: 17000/kd12 up — still WIN, winnable].",
       "status": "open",
       "notes": "OWNER-APPROVED 2026-11-07 (owner asked in session). Evergreen guide on format, rules and how it works. NEVER print current standings, results, fixtures or odds (they go stale); link to official sources for live data. No betting tips. Optional light link to /bonus-ruletka/sport/ + RG line.",
       "opportunity": {
-        "score": 96,
+        "score": 95,
         "band": "Strong",
         "winnable": true
       }
@@ -13513,24 +13536,24 @@
       }
     ],
     "bands": {
-      "Strong": 15,
+      "Strong": 14,
       "Good": 1,
       "Pillar": 1,
       "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 17,
+        "winnable": 16,
         "pillar": 1,
-        "total": 19
+        "total": 18
       }
     },
     "winnable": [
       {
-        "query": "Ламин Ямал — кариера, рекорди, трофеи и стил на игра",
-        "keywords": "ламин ямал, ямал",
-        "volume": "10900",
-        "kd": "0",
+        "query": "Мохамед Салах — кариера, рекорди, трофеи и стил на игра",
+        "keywords": "мохамед салах, салах, салах рекорди",
+        "volume": "7200",
+        "kd": "1",
         "intent": "informational",
         "band": "Strong",
         "score": 100,
@@ -13542,7 +13565,7 @@
       {
         "query": "Килиан Мбапе — кариера, рекорди, трофеи и стил на игра",
         "keywords": "мбапе, килиан мбапе, мбапе кариера",
-        "volume": "6400",
+        "volume": "9000",
         "kd": "0",
         "intent": "informational",
         "band": "Strong",
@@ -13555,7 +13578,7 @@
       {
         "query": "Лука Модрич — кариера, рекорди, трофеи и стил на игра",
         "keywords": "лука модрич, модрич, модрич кариера",
-        "volume": "4900",
+        "volume": "5100",
         "kd": "0",
         "intent": "informational",
         "band": "Strong",
@@ -13568,8 +13591,34 @@
       {
         "query": "Роналдиньо — кариера, рекорди, трофеи и стил на игра",
         "keywords": "роналдиньо, роналдиньо кариера",
-        "volume": "3400",
+        "volume": "3600",
         "kd": "0",
+        "intent": "informational",
+        "band": "Strong",
+        "score": 100,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
+      },
+      {
+        "query": "Манчестър Юнайтед — история, трофеи, стадион и легенди на клуба",
+        "keywords": "манчестър юнайтед, манчестър юнайтед история, олд трафорд",
+        "volume": "21000",
+        "kd": "0",
+        "intent": "informational",
+        "band": "Strong",
+        "score": 100,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
+      },
+      {
+        "query": "Серия А — формат, отбори и как работи италианското първенство",
+        "keywords": "серия а, серия а формат, италианско първенство",
+        "volume": "15000",
+        "kd": "1",
         "intent": "informational",
         "band": "Strong",
         "score": 100,
@@ -13618,52 +13667,13 @@
         "src": "backlog"
       },
       {
-        "query": "Мохамед Салах — кариера, рекорди, трофеи и стил на игра",
-        "keywords": "мохамед салах, салах, салах рекорди",
-        "volume": "7600",
-        "kd": "4",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 98,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
-      {
-        "query": "Манчестър Юнайтед — история, трофеи, стадион и легенди на клуба",
-        "keywords": "манчестър юнайтед, манчестър юнайтед история, олд трафорд",
-        "volume": "21000",
-        "kd": "11",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 96,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
-      {
         "query": "Волейбол — правила, точкуване и позиции за начинаещи",
         "keywords": "волейбол, волейбол правила, волейбол точкуване",
-        "volume": "19000",
-        "kd": "10",
+        "volume": "17000",
+        "kd": "12",
         "intent": "informational",
         "band": "Strong",
-        "score": 96,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
-      {
-        "query": "Серия А — формат, отбори и как работи италианското първенство",
-        "keywords": "серия а, серия а формат, италианско първенство",
-        "volume": "15000",
-        "kd": "18",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 93,
+        "score": 95,
         "winnable": true,
         "cluster": "uncategorised",
         "status": "open",
@@ -13806,7 +13816,7 @@
       }
     ],
     "counts": {
-      "winnable": 17,
+      "winnable": 16,
       "pillars": 1
     }
   }
