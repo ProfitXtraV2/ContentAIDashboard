@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-09T07:14:15Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-09T07:33:11Z",
+  "articles_written": 1,
+  "prs_opened": [
+    433
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFUtM2RCFYAtVuVV9EH",
-  "note": "daily run 2026-12-09 — writing vk-0357 Мохамед Салах (top open P0 backlog). Reconcile clean; SEO review not due.",
+  "note": "daily run 2026-12-09 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current, not due (skipped). WROTE 1 NEW guide vk-0357 Мохамед Салах (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars -> Футбол hub). Evergreen играчов профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Dedup vs queue (0 салах) + live sitemap (214 URL, 0 salah; messi/ronaldo = different players) clean; anti-cannibal distinct player pillar vs Меси/Роналдо/Холанд/Ямал + vs Ливърпул клубен профил vk-0352. Факти EN Wikipedia (Mohamed Salah) + premierleague/liverpoolfc/skysports 2026-12-09: роден 15.06.1992 Нагриг Египет; 1.75м; дясно крило ляво краче; Ал-Мокаулун 2010-12 -> Базел 2012-14 (швейц. титла 2012/13+2013/14) -> Челси яну2014 -> наем Фиорентина 2015 -> Рома 2015/16 наем+2016 постоянно -> Ливърпул юли2017 (клубен рекорд) -> Трабзонспор 2026. Трофеи Ливърпул: ШЛ 2018/19, Висша лига 2019/20+2024/25, ФА Къп+Купа на Лигата 2021/22, Суперкупа УЕФА 2019, Световно клубно 2019, Къмюнити Шийлд 2022. Рекорди: 32 гола 2017/18 (рекорд 38-мачов сезон, >31 Шиърър/Роналдо/Суарес) + Златна обувка + Играч на сезона; Златна обувка 2018/19+2021/22; Плеймейкър 2021/22 (13 асист.); PFA 2018 + 3-ти път 2024/25; FWA 2018; CAF/BBC Футболист на Африка 2017+2018; Пушкаш 2018; най-резултатен за Ливърпул във Висшата лига (>128 Фаулър) + 200 гола 09.12.2023; рекордьор голове Египет. Египет: дебют 2011, финалист КАН 2017+2021, класиране СП 2018, капитан СП 2026. CONFLICT-OMIT: 2026 Ballon d'Or placement. Gemini Step-7 keep-best: HL initial 85 (PASS) / 15 на re-run (noisy detector, vk-0063/vk-0061 precedent); humaniser x2 -> 25/25; kept initial (най-висок HL 85) = human 85. Step-8 img:2 — infographic mohamed-salah-kariera-rekordi.svg (числа 1:1 vs 05b, неутрална палитра 0 клубни цветове/лога, 18+ footer) + decorative hero mohamed-salah-futbol-hero.webp (gemini-3-pro-image->WebP 12.9KB; 0 лого/лица/текст), image review 100 PASS 0 integrity. ~696 думи, 0 surviving flags, 8 LIVE internal links (вкл. /blog/premier-liga-format-otbori/ + Меси + Роналдо), 0 affiliate. PR #433 open (owner е автор -> reviewer request n/a); not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research LIGHT pass (throttled; monthly full pass ран 2026-12-01; Ahrefs bg cache 30d): top open heads confirmed — Салах 7200/kd1 (down), Мбапе 9000/kd0 (up, next target), Модрич 5100/kd0 (down), Роналдиньо 3600/kd0 (up), всички WIN/winnable. Board: queue vk-0357 drafted (human 85, PR #433, img:2 100), backlog Мохамед Салах -> written; dashboard buffer 210/10. FEED refreshed (6 approved; 0 NEW approved this run — vk-0357 drafted, awaits human approval). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-09-mohamed-salah-kariera-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }

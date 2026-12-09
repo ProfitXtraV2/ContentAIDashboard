@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-09T07:14:42Z",
+  "generated_utc": "2026-12-09T07:32:36Z",
   "buffer": {
-    "count": 209,
+    "count": 210,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 203,
+    "drafted": 204,
     "approved": 6,
     "posted": 146,
     "failed": 1
@@ -7369,6 +7369,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0357",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Мохамед Салах — кариера, рекорди, трофеи и стил на игра",
+      "keywords_or_terms": "мохамед салах, салах, салах рекорди",
+      "volume": "7200",
+      "kd": "1",
+      "source": "backlog",
+      "drafted_date": "2026-12-09",
+      "posted_date": "",
+      "folder": "2026-12-09-mohamed-salah-kariera-trofei",
+      "pr": "#433",
+      "gemini": "human 85",
+      "notes": "daily run 2026-12-09 top open P0 backlog (owner-approved 2026-10-28 European clubs & stars → Футбол hub). Evergreen играчов профил (guides-only: 0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Dedup queue(0 салах) + live sitemap(214 URL; 0 salah; messi/ronaldo = different players) clean; anti-cannibal distinct player pillar vs Меси/Роналдо/Холанд/Ямал + vs Ливърпул клубен профил (vk-0352). Ahrefs bg 7200/kd1 WIN winnable. DRAFTED 2026-12-09: 0 surviving flags; Gemini Step-7 keep-best human 85 (initial draft HL 85 PASS / 15 re-run noisy; humaniser x2 -> 25; kept initial); img:2 (infographic 100 + decorative hero WebP 12.9KB, image review 100 PASS 0 integrity); ~696 words; PR #433; 8 LIVE internal links, 0 affiliate.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -8158,24 +8181,6 @@
       "ahrefs_note": "WIN 10900/kd0 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 8600/kd0 ↓ (still силен WIN, winnable; next open P0)]. Cluster: ламин ямал 8.6K + ямал 2.3K. Young player: career-so-far framing, avoid hype predictions. [RE-VERIFY 2026-12-06 Ahrefs bg: 8600/kd0 (vol ↓ от 10900 @2026-10-28; силен WIN, winnable; still open P0).]",
       "status": "written",
       "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line. · WRITTEN 2026-12-08 (recurring fire, top open P0) → vk-0356, PR #432. Evergreen играчов профил (guides-only ✓: 0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Cluster ламин ямал 8600/kd0 WIN (ямал 2.3K fold-in); dedup vs queue + live sitemap clean. Факти EN Wikipedia + UEFA/ABC/ESPN/beIN: роден 13.07.2007; Ла Масия 2014; дебют Барселона 29.04.2023 (на 15, най-млад в клуба); Ла Лига 2024/25 + Копа дел Рей 2024/25 + Суперкупа 2025; Испания — Евро 2024 шампион (най-млад играч+голмайстор на ЕП, гол vs Франция 16г362д, Млад футболист на турнира), Световно 2026 шампион (в състава); Голдън Бой 2024, Копа 2024+2025, 2-ри Златна топка 2025. 2026 Ballon d'Or omitted (конфликт). Gate 94 PASS, Gemini human 85 (PASS първи пас), img:2 (infographic 95 + hero), ~724 думи, 0 flags.",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "0",
-      "type": "guide",
-      "query": "Мохамед Салах — кариера, рекорди, трофеи и стил на игра",
-      "keywords_or_terms": "мохамед салах, салах, салах рекорди",
-      "volume": "7200",
-      "kd": "1",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "WIN 7600/kd4 (2026-10-28 players sweep). [RE-VERIFY 2026-12-07 Ahrefs bg: 7200/kd1 ↓ (WIN, winnable)]. [RE-VERIFY 2026-12-08 Ahrefs bg: 7200/kd1 down — still WIN, winnable].",
-      "status": "open",
-      "notes": "OWNER-APPROVED 2026-10-28 (European clubs & stars batch → Футбол hub). Evergreen profile: history, trophies, stadium/legends (clubs) or career, records, style, trophies (players). NEVER print current-season stats, standings, results, transfer rumours or odds. Any figure that can change: write it with 'към <месец година>' or mark [VERIFY]. Real people: verifiable public facts only, nothing about private life. Link sibling club/player profiles and league guides (Ла Лига / Премиер лига / Серия А etc. if live). No betting tips; optional RG line.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -13536,32 +13541,19 @@
       }
     ],
     "bands": {
-      "Strong": 14,
+      "Strong": 13,
       "Good": 1,
       "Pillar": 1,
       "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 16,
+        "winnable": 15,
         "pillar": 1,
-        "total": 18
+        "total": 17
       }
     },
     "winnable": [
-      {
-        "query": "Мохамед Салах — кариера, рекорди, трофеи и стил на игра",
-        "keywords": "мохамед салах, салах, салах рекорди",
-        "volume": "7200",
-        "kd": "1",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 100,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "open",
-        "src": "backlog"
-      },
       {
         "query": "Килиан Мбапе — кариера, рекорди, трофеи и стил на игра",
         "keywords": "мбапе, килиан мбапе, мбапе кариера",
@@ -13816,7 +13808,7 @@
       }
     ],
     "counts": {
-      "winnable": 16,
+      "winnable": 15,
       "pillars": 1
     }
   }
