@@ -1,30 +1,17 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-08T07:14:00Z",
-  "run_finished_utc": "2026-12-08T07:45:00Z",
-  "articles_written": 1,
-  "prs_opened": [
-    432
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFTeDgAbFpG3bWWeUAf",
-  "note": "daily run 2026-12-08 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current — not due, skipped. WROTE 1 NEW guide vk-0356 Ламин Ямал (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars → Футбол hub). Evergreen играчов профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Dedup vs queue(0 ямал) + live sitemap(212 URL, 0 yamal; 'lamin' hit = /blog/flaming-hot/ slot) clean; anti-cannibal distinct pillar vs Меси/Роналдо/Холанд. Факти EN Wikipedia (Lamine Yamal) + UEFA/ABC/ESPN/beIN 2026-12-08: роден 13.07.2007 Есплугес де Льобрегат; баща марокански корени, майка Екв. Гвинея; 1.78м; дясно крило №10; Ла Масия 2014; дебют Барселона 29.04.2023 (4:0 Бетис, на 15, най-млад в клуба); ШЛ дебют 19.09.2023. Трофеи Барса: Ла Лига 2024/25 + Копа дел Рей 2024/25 + Суперкупа 2025 (+ състав 2022/23). Испания: дебют 08.09.2023 vs Грузия (гол 7:1), най-млад играч+голмайстор на Испания; Евро 2024 ШАМПИОН — най-млад играч и най-млад голмайстор в историята на ЕП (гол vs Франция 16г362д), Млад футболист на турнира, 4 асистенции рекорд, най-млад европейски шампион; Световно 2026 — Испания шампион (в състава, без статистика). Рекорди: най-млад голмайстор Ел Класико 26.10.2024, Суперкупа, Копа дел Рей; есен 2025 най-резултатен тийнейджър в историята на ШЛ. Награди: Голдън Бой 2024; Копа 2024+2025; 2-ри Златна топка 2025 (след Дембеле). CONFLICT-OMIT: 2026 Ballon d'Or placement. Gate PASS 94/100 0-crit, 0 em-dash, 0 affiliate. Gemini Step-7 keep-best: HL initial 85 = PASS първи пас (0 humaniser паса) = human 85 (силен contrast спрямо Холанд, който тръгна от 15; внимателно anti-AI авторство). Step-8 img:2 — infographic lamin-yamal-kariera-rekordi.svg (числа 1:1 vs 05b, неутрална палитра 0 клубни цветове/лога/гербове, Chromium render clean, review 95 PASS; stacking fix по review) + decorative hero lamin-yamal-futbol-hero.webp (gemini-3-pro-image→WebP 15.0KB; 0 лого/крест/лица/текст) 0 integrity first pass. ~724 думи, 0 surviving flags, 7 internal links (вкл. клуба /blog/barcelona-istoriya-trofei/), 0 affiliate. PR #432 open (reviewer request n/a — owner е автор); not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research = LIGHT pass (throttled; monthly full pass вече ран 2026-12; Ahrefs bg live, ~103k units): open backlog heads re-verified — Салах 7200/kd1↓, Мбапе 9000/kd0↑ (най-висок обем сред играчите), Модрич 5100/kd0↓, Роналдиньо 3600/kd0↑, Ман Юнайтед 21000/kd0↓, Серия А 15000/kd1↓ (от kd18 — много по-лесна), Волейбол 17000/kd12↑ — всички WIN/winnable, enriched. Board: queue vk-0356 drafted (human 85, PR #432, img:2 95), backlog Ламин Ямал→written (25 open backlog remain); dashboard rebuilt buffer 211/10. FEED refreshed (only approved; no NEW approved this run — vk-0356 drafted, awaits human approval). NO flags resolved, nothing posted/merged/fabricated.",
+  "state": "running",
+  "run_started_utc": "2026-12-09T07:14:15Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFUtM2RCFYAtVuVV9EH",
+  "note": "daily run 2026-12-09 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current, not due. Selecting topic.",
   "progress": {
-    "phase": "done",
-    "article_index": 1,
-    "article_total": 1,
-    "article_slug": "2026-12-08-lamin-yamal-kariera-trofei",
-    "stages": [
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Humaniser",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Images",
-      "Verification",
-      "PR"
-    ],
+    "phase": "selecting",
+    "article_index": null,
+    "article_total": null,
+    "article_slug": null,
+    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
     "stage_index": null,
     "stage": null
   }
