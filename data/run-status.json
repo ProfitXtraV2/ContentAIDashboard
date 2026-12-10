@@ -1,16 +1,18 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-10T07:14:24Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-10T07:36:32Z",
+  "articles_written": 1,
+  "prs_opened": [
+    434
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFTTVX64PfHtpvGd1ES",
-  "note": "daily run 2026-12-10 — starting; entry reconcile clean (0 in-progress/HANDOFF/CLAIMED); monthly SEO review 2026-12 not due",
+  "note": "daily run 2026-12-10 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 == current, not due (skipped; full pass ran 2026-12-01). WROTE 1 NEW guide vk-0358 Килиан Мбапе (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars -> Футбол hub). Evergreen играчов профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Dedup vs queue(0 мбапе) + live sitemap(216 URL, 0 mbappe) clean; anti-cannibal distinct player pillar vs Меси/Роналдо/Холанд/Ямал/Салах. Ahrefs bg 9000/kd0 WIN winnable. Факти EN Wikipedia (Kylian Mbappé) + ESPN/RealMadrid/SI cross-check 2026-12-10: роден 20.12.1998 Париж; 1.78м; нападател/ляво крило, по-силен десен крак. АС Бонди->Монако (дебют 2015, на 16; Лига 1 2016/17) -> ПСЖ 2017 (наем+опция, постоянен 2018; Лига 1 2018/19+2019/20+2022/23; Купа на Франция 2020/21+2023/24; най-резултатен в историята на ПСЖ март 2023) -> Реал Мадрид 2024 (свободен; Европ. зл. обувка + Пичичи 2024/25). Голдън Бой 2017, Копа 2018. Франция: дебют 2017 (първи гол 31.08.2017 vs Нидерландия), U19 Евро 2016; Мондиал 2018 ШАМПИОН (гол на финала, 2-ри тийнейджър след Пеле); Лига на нациите 2021 + голмайстор; Мондиал 2022 хеттрик на финала (2-ро място), Зл. обувка 8 гола; капитан от 21.03.2023; Мондиал 2026 Зл. обувка 10 гола (пръв с 2 голмайсторства), вечен голмайстор СП 22 гола, Франция трета; голмайстор №1 на Франция юни 2026. CONFLICT-OMIT: Златна топка 2025/26; текущ сезон Реал. Gemini Step-7 keep-best: HL initial 25 (AI75%) / pass1 15-25 (re-read noisy) / pass2 15; all 15-25 noise band, detector ceiling; kept pass 1 (HL25 max, cleaner — removed contrast hook + 2 signposts) = ai 75, flagged for human. Step-8 img:2 — infographic kilian-mbape-kariera-rekordi.svg (числа 1:1 vs 05b: 1998/2015/2017/2024/2018/Мондиал2022/10/22; неутрална палитра 0 клубни цветове/лога; 18+ footer; Chromium render clean) + decorative hero kilian-mbape-futbol-hero.webp (gemini-3-pro-image->WebP 16.2KB; 0 лого/лица/хора/текст); image review 100/100 PASS 0 integrity, first pass. ~700 думи, 0 surviving flags, 10 LIVE internal links (0 affiliate, 0 оператори). PR #434 open (author GTodorov9 = owner -> reviewer request n/a); not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research LIGHT pass (throttled; monthly full pass ran 2026-12-01; Ahrefs bg cache 30d, next heads re-verified 2026-12-08): Мбапе 9000/kd0 confirmed WIN; next open P0 heads remain (Модрич 5100/kd0, Роналдиньо 3600/kd0). Board: queue vk-0358 drafted (ai 75, PR #434, img:2 100), backlog Килиан Мбапе -> written; dashboard buffer 209/10. FEED refreshed (4 approved; 0 NEW approved this run — vk-0358 drafted, awaits human approval). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "selecting",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "done",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-10-kilian-mbape-kariera-trofei",
     "stages": [
       "Synthesis",
       "Outline",
