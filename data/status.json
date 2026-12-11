@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T20:22:09Z",
+  "generated_utc": "2026-12-11T20:31:43Z",
   "buffer": {
     "count": 208,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 198,
-    "approved": 10,
+    "drafted": 196,
+    "approved": 12,
     "posted": 150,
     "failed": 1
   },
@@ -123,7 +123,7 @@
     },
     {
       "id": "vk-0006",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "RTP и волатилност: как да четете число, което не е обещание",
       "keywords_or_terms": "rtp, волатилност, домашно предимство, дългосрочна статистика",
@@ -881,7 +881,7 @@
     },
     {
       "id": "vk-0040",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Starlight Princess: RTP, волатилност и как се играе",
       "keywords_or_terms": "starlight princess, старлайт принцес, starlight princess rtp",
