@@ -334,7 +334,7 @@ async function load() {
   document.getElementById('bufferNote').textContent =
     b.ok ? `✓ ${b.count} ready (min ${b.target})` : `below minimum — need ${b.deficit} more`;
 
-  // Schedule — ELLE Dental has a note-only schedule; PAUSED shows as such.
+  // Schedule — ELLE Dental runs daily (cron hours in status.json); a note-only schedule shows as such.
   const sched = meta.schedule;
   if (sched && (sched.cron_utc_hours || sched.cron_utc_hour != null)) {
     // Compute next run from cron definition.
@@ -521,7 +521,7 @@ async function load() {
   activate(firstNonEmpty.key);
 
   document.getElementById('footer').textContent =
-    'PAUSED by owner on 2026-11-11 — the brand produces nothing until un-paused in writing. Dashboard regenerates on each manual run.';
+    'Scheduled daily since 2026-12-11: two keywords researched and one advice article drafted per run, each waiting for doctor review. Dashboard regenerates on every run.';
 }
 load();
 // 90s cadence keeps GitHub API usage (run-status every tick + PRs every 3rd tick)

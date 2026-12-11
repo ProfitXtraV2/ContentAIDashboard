@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T20:22:49Z",
+  "generated_utc": "2026-12-11T20:44:02Z",
   "buffer": {
     "count": 9,
     "target": 3,
@@ -244,232 +244,16 @@
   "backlog": [
     {
       "priority": "1",
-      "type": "page-rewrite",
-      "query": "/ortodontsko-lechenie-s-alajneri/",
-      "keywords_or_terms": "алайнери, алайнери за зъби, прозрачни шини",
-      "volume": "4900",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg 2026-11-11: алайнери 4,900, KD 0; voevadental.com (DR 9) #1 with a 7-question FAQ, ortodentbg.com #3 with ~2,900 words + 10 FAQs. Biggest opportunity.",
-      "status": "paused",
-      "notes": "H1: Алайнери за зъби: изправяне с прозрачни шини. Add a full FAQ from real patient questions. „прозрачни шини за зъби“ 0 vol; invisalign 900/KD 62 is a brand term, not used.",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "2",
-      "type": "page-rewrite",
-      "query": "/mezoterapija-i-biorevitalizacija/",
-      "keywords_or_terms": "мезотерапия, скинбустер, биоревитализация",
-      "volume": "3400",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: мезотерапия 3,400 KD 0; скинбустер 500 KD 0 (branded intent); биоревитализация 100 KD 0.",
-      "status": "paused",
-      "notes": "Injectable page: named risks and contraindications mandatory; no brand names.",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "3",
-      "type": "page-rewrite",
-      "query": "/izbelvane-na-zabi/",
-      "keywords_or_terms": "избелване на зъби",
-      "volume": "2900",
-      "kd": "0",
-      "intent": "informational, commercial, transactional",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: 2,900, KD 0; parent topic „избелване на зъби софия“.",
-      "status": "paused",
-      "notes": "No product names (Opalescence banned). Spec: complete the cut-off sentence.",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "4",
-      "type": "page-rewrite",
-      "query": "/pochistvane-na-zaben-kamak-i-polirane/",
-      "keywords_or_terms": "почистване на зъбен камък, зъбен камък",
-      "volume": "1000",
-      "kd": "0",
-      "intent": "informational, commercial, local",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: почистване на зъбен камък 1,000 KD 0; зъбен камък 2,600 KD 0 (informational).",
-      "status": "paused",
-      "notes": "Spec lists this page as thin: expand with real patient questions.",
-      "opportunity": {
-        "score": 90,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "5",
-      "type": "page-rewrite",
-      "query": "/bonding/",
-      "keywords_or_terms": "бондинг на зъби, бондинг",
-      "volume": "1200",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: бондинг на зъби 1,200 KD 0; бондинг 2,500 KD 0 (a DR 1 site ranks #7).",
-      "status": "paused",
-      "notes": "",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "6",
-      "type": "page-rewrite",
-      "query": "/faseti/",
-      "keywords_or_terms": "фасети за зъби, фасети, порцеланови фасети",
-      "volume": "350",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: фасети за зъби 350 KD 0; фасети 2,500 KD 0; порцеланови фасети 70.",
-      "status": "paused",
-      "notes": "Competitors publish prices; ELLE does not (spec).",
-      "opportunity": {
-        "score": 58,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "7",
-      "type": "page-rewrite",
-      "query": "/precizni-intervencii-s-minimalen-diskomfort/",
-      "keywords_or_terms": "вадене на мъдрец, вадене на зъб, дентална хирургия",
-      "volume": "1000",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: вадене на мъдрец 1,000 KD 0; вадене на зъб 500 KD 0; суха алвеола 100.",
-      "status": "paused",
-      "notes": "Slug misspelling stays. H1: Вадене на зъб и мъдрец и дентална хирургия.",
-      "opportunity": {
-        "score": 90,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "8",
-      "type": "page-rewrite",
-      "query": "/lechenie-na-karies/",
-      "keywords_or_terms": "лечение на кариес, кариес, пломба",
-      "volume": "100",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: лечение на кариес 100 KD 0; кариес 1,600 KD 0; пломба 250 KD 0.",
-      "status": "paused",
-      "notes": "",
-      "opportunity": {
-        "score": 45,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "9",
-      "type": "page-rewrite",
-      "query": "/",
-      "keywords_or_terms": "дентална клиника софия, зъболекар софия",
-      "volume": "500",
-      "kd": "0",
-      "intent": "informational, commercial, local",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: дентална клиника софия 500 KD 0 (directories DR 1-16 rank); зъболекар софия 1,000 KD 54 (Superdoc #1-2).",
-      "status": "paused",
-      "notes": "Home page. Title/H1 name София and Света Троица.",
-      "opportunity": {
-        "score": 65,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "10",
-      "type": "page-rewrite",
-      "query": "/protezi/",
-      "keywords_or_terms": "зъбни протези, протези",
-      "volume": "800",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: зъбни протези 800 KD 0.",
-      "status": "paused",
-      "notes": "",
-      "opportunity": {
-        "score": 80,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "11",
-      "type": "page-rewrite",
-      "query": "/dalboko-pochistvane-zakrit-i-otkrit-kjuretazh/",
-      "keywords_or_terms": "кюретаж на венци, кюретаж",
-      "volume": "700",
-      "kd": "0",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: кюретаж 700 KD 0 (metric for „кюретаж“; „кюретаж на венци“ not measured). Site ranks #1 for „кюретаж на зъб“ (40).",
-      "status": "paused",
-      "notes": "Protect the existing #1 ranking: keep the term.",
-      "opportunity": {
-        "score": 75,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "12",
-      "type": "page-rewrite",
-      "query": "/zabni-koroni/",
-      "keywords_or_terms": "зъбни коронки, циркониеви коронки, коронка за зъб",
-      "volume": "70",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: зъбни коронки 70 KD 0; циркониеви коронки 700 KD 0; коронки 80.",
-      "status": "paused",
-      "notes": "Use „циркониеви коронки“ only if the clinic confirms it makes them (clinical item).",
-      "opportunity": {
-        "score": 44,
-        "band": "Moderate",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "13",
-      "type": "page-rewrite",
-      "query": "/diagnostika-i-lechenie-na-gingivit-i-parodontit/",
-      "keywords_or_terms": "пародонтоза, гингивит, пародонтит, кървене на венците",
+      "type": "blog-article",
+      "query": "/saveti/zabobol-kakvo-da-napravite/",
+      "keywords_or_terms": "зъбобол, силен зъбобол, моментално спиране на зъбобол, зъбобол през нощта",
       "volume": "600",
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: пародонтоза 600 KD 0 (parent of пародонтит 400); гингивит 700 KD 0; кървене на венците 150.",
-      "status": "paused",
-      "notes": "Gum disease page; never swap with /lechenie-na-peridontiti/.",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: зъбобол 600 KD 0 (traffic potential 900); силен зъбобол 30 KD 0 (parent „моментално спиране на зъбобол“, TP 800); болки в зъб 20; зъбобол през нощта 20.",
+      "status": "open",
+      "notes": "group: Caries and root. Owner request 2026-12-11 („add pages for toothache, wisdom tooth as blog posts“). Guide: what to do until the visit, what not to do, when to call the dentist the same day, when to call 112. The clinic has NO emergency service or out-of-hours number: never promise emergency care, never recommend a medicine or dose beyond „обезболяващо, препоръчано от лекар или фармацевт“. Related: /lechenie-na-pulpiti/, /lechenie-na-karies/, /lechenie-na-peridontiti/.",
       "opportunity": {
         "score": 70,
         "band": "Strong",
@@ -477,249 +261,39 @@
       }
     },
     {
-      "priority": "14",
-      "type": "page-rewrite",
-      "query": "/lechenie-na-pulpiti/",
-      "keywords_or_terms": "пулпит, пулпит симптоми, кореново лечение",
-      "volume": "500",
+      "priority": "2",
+      "type": "blog-article",
+      "query": "/saveti/madrec-koga-se-vadi/",
+      "keywords_or_terms": "мъдрец, мъдреци, никнене на мъдрец, след вадене на мъдрец, болка от мъдрец",
+      "volume": "1000",
       "kd": "0",
       "intent": "informational",
       "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: пулпит 500 KD 0 (parent „пулпит симптоми“); кореново лечение 90.",
-      "status": "paused",
-      "notes": "Symptoms first.",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: мъдрец 1,000 KD 0 (parent „мъдрец зъб“, TP 300); мъдреци 250 KD 0 (parent „симптоми при никнене на мъдрец“); след вадене на мъдрец 150 KD 0; никнене на мъдрец 50 KD 0; възпален мъдрец 50; болка от мъдрец 20. „вадене на мъдрец“ (1,000 KD 0) is a term of /precizni-intervencii-s-minimalen-diskomfort/ and is NOT the article's main term.",
+      "status": "open",
+      "notes": "group: Surgery. Owner request 2026-12-11. Guide to wisdom teeth: eruption symptoms, when a wisdom tooth is left alone and when it is removed, what to expect, recovery days. Link the surgery page in the first 150 words and the existing article /saveti/suha-alveola-sled-vadene-na-zab/; do not repeat that article. Related: /precizni-intervencii-s-minimalen-diskomfort/.",
       "opportunity": {
-        "score": 65,
-        "band": "Good",
+        "score": 90,
+        "band": "Strong",
         "winnable": true
       }
     },
     {
-      "priority": "15",
-      "type": "page-rewrite",
-      "query": "/lechenie-na-peridontiti/",
-      "keywords_or_terms": "периодонтит, гранулом на зъб, възпаление на зъбен корен",
-      "volume": "350",
-      "kd": "0",
+      "priority": "3",
+      "type": "blog-article",
+      "query": "/saveti/alajneri-chesto-zadavani-vaprosi/",
+      "keywords_or_terms": "алайнери въпроси, колко време се носят алайнерите, алайнери за възрастни",
+      "volume": "",
+      "kd": "",
       "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: периодонтит 350 KD 0 (parent „възпаление на зъбен корен“); гранулом на зъб 300 KD 0.",
-      "status": "paused",
-      "notes": "Root-apex inflammation, not gum disease. Slug misspelling stays.",
-      "opportunity": {
-        "score": 58,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "16",
-      "type": "page-rewrite",
-      "query": "/botulinov-toksin/",
-      "keywords_or_terms": "ботулинов токсин",
-      "volume": "450",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: ботулинов токсин 450 KD 0. „ботокс“ (2,100) is barred by the spec pending the lawyer's answer.",
-      "status": "paused",
-      "notes": "Neutral medical information only: no booking, doctors, Superdoc, brand names or medical-use claims.",
-      "opportunity": {
-        "score": 62,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "17",
-      "type": "page-rewrite",
-      "query": "/silanti/",
-      "keywords_or_terms": "силанти за зъби, силанти",
-      "volume": "300",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: силанти 300 KD 0 (metric for „силанти“; „силанти за зъби“ not measured).",
-      "status": "paused",
-      "notes": "Spec lists this page as thin.",
-      "opportunity": {
-        "score": 55,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "18",
-      "type": "page-rewrite",
-      "query": "/lechenie-na-karies-pri-deca/",
-      "keywords_or_terms": "кариес при деца, кариес на млечни зъби, детски зъболекар софия",
-      "volume": "150",
-      "kd": "0",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: кариес на млечни зъби 150 KD 0; кариес при деца 30 (KD not given); детски зъболекар софия 350 KD 44.",
-      "status": "paused",
-      "notes": "Parent-led page.",
-      "opportunity": {
-        "score": 48,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "19",
-      "type": "page-rewrite",
-      "query": "/zabni-mostove/",
-      "keywords_or_terms": "зъбни мостове, мост на зъби",
-      "volume": "50",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: зъбни мостове 50 KD 0 (parent „мост на зъби“).",
-      "status": "paused",
-      "notes": "",
-      "opportunity": {
-        "score": 42,
-        "band": "Moderate",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "20",
-      "type": "page-rewrite",
-      "query": "/dermalni-filari/",
-      "keywords_or_terms": "дермални филъри, филъри",
-      "volume": "100",
-      "kd": "0",
-      "intent": "informational, commercial",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: дермални филъри 100 KD 0; филъри 250 KD 0; хиалурон за устни 80.",
-      "status": "paused",
-      "notes": "Injectable page: named risks and contraindications mandatory.",
-      "opportunity": {
-        "score": 45,
-        "band": "Good",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "21",
-      "type": "page-rewrite",
-      "query": "/kontakti/",
-      "keywords_or_terms": "дентална клиника Света Троица, зъболекар света троица",
-      "volume": "10",
-      "kd": "0",
-      "intent": "local",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg: зъболекар света троица 10 KD 0 (site #10). Main term itself not measured.",
-      "status": "paused",
-      "notes": "Address, phone and hours first (spec).",
-      "opportunity": {
-        "score": 40,
-        "band": "Moderate",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "22",
-      "type": "page-rewrite",
-      "query": "/profilaktichni-pregledi/",
-      "keywords_or_terms": "профилактичен преглед при зъболекар",
-      "volume": "",
-      "kd": "",
-      "intent": "",
       "checked": "none",
-      "ahrefs_note": "Not measured in the 2026-11-11 Ahrefs pull.",
-      "status": "paused",
-      "notes": "Spec lists this page as thin.",
+      "ahrefs_note": "Article terms not measured. Parent: алайнери 4,900 KD 0 = main term of /ortodontsko-lechenie-s-alajneri/ (not targeted). voevadental.com ranks #1 for алайнери with an FAQ article „Алайнери: 7 често задавани въпроса“ (Ahrefs bg, 2026-11-11 audit).",
+      "status": "open",
+      "notes": "group: Orthodontics. Not started. Related: /ortodontsko-lechenie-s-alajneri/. Must not overlap the site's existing article /saveti/parvite-dni-s-alajneri/ (first days) or the FAQ on the aligner page itself: only questions neither answers. The run may measure the article terms with Ahrefs before writing.",
       "opportunity": null
     },
     {
-      "priority": "23",
-      "type": "page-rewrite",
-      "query": "/profilaktika-i-obuchenie/",
-      "keywords_or_terms": "детска дентална профилактика",
-      "volume": "",
-      "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "Not measured in the 2026-11-11 Ahrefs pull.",
-      "status": "paused",
-      "notes": "Spec lists this page as thin. Parent-led.",
-      "opportunity": null
-    },
-    {
-      "priority": "24",
-      "type": "page-rewrite",
-      "query": "/poddarzhashta-terapija/",
-      "keywords_or_terms": "поддържаща пародонтална терапия",
-      "volume": "",
-      "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "Not measured in the 2026-11-11 Ahrefs pull.",
-      "status": "paused",
-      "notes": "",
-      "opportunity": null
-    },
-    {
-      "priority": "25",
-      "type": "page-rewrite",
-      "query": "/za-nas/",
-      "keywords_or_terms": "ELLE Dental Clinic",
-      "volume": "",
-      "kd": "",
-      "intent": "navigational",
-      "checked": "none",
-      "ahrefs_note": "Brand term; not measured.",
-      "status": "paused",
-      "notes": "Trust page: legal entity, БЗС, history only where sourced (questionnaire pending).",
-      "opportunity": null
-    },
-    {
-      "priority": "26",
-      "type": "page-rewrite",
-      "query": "/d-r-elena-manolova/",
-      "keywords_or_terms": "д-р Елена Манолова",
-      "volume": "",
-      "kd": "",
-      "intent": "navigational",
-      "checked": "none",
-      "ahrefs_note": "Doctor-name term; not measured. Expected #1 after launch.",
-      "status": "paused",
-      "notes": "Facts only from Superdoc canon (2026-11-10) with confirm items.",
-      "opportunity": null
-    },
-    {
-      "priority": "27",
-      "type": "page-rewrite",
-      "query": "/d-r-teodora-yancheva/",
-      "keywords_or_terms": "д-р Теодора Янчева",
-      "volume": "",
-      "kd": "",
-      "intent": "navigational",
-      "checked": "none",
-      "ahrefs_note": "Doctor-name term; not measured. Expected #1 after launch.",
-      "status": "paused",
-      "notes": "Facts only from Superdoc canon (2026-11-10) with confirm items.",
-      "opportunity": null
-    },
-    {
-      "priority": "28",
-      "type": "page-rewrite",
-      "query": "/privacy/",
-      "keywords_or_terms": "политика за поверителност",
-      "volume": "",
-      "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "Not an SEO target.",
-      "status": "paused",
-      "notes": "Legal text: the pipeline does not draft it; the owner/lawyer supplies the real policy (spec open item 3).",
-      "opportunity": null
-    },
-    {
-      "priority": "29",
+      "priority": "4",
       "type": "new-page",
       "query": "зъбни импланти (no address yet)",
       "keywords_or_terms": "зъбни импланти",
@@ -737,7 +311,7 @@
       }
     },
     {
-      "priority": "30",
+      "priority": "5",
       "type": "new-page",
       "query": "спешен зъболекар / остра зъбобол (no address yet)",
       "keywords_or_terms": "спешен зъболекар софия",
@@ -755,7 +329,7 @@
       }
     },
     {
-      "priority": "31",
+      "priority": "6",
       "type": "new-page",
       "query": "детски зъболекар (hub, no address yet)",
       "keywords_or_terms": "детски зъболекар софия",
@@ -771,154 +345,6 @@
         "band": "Moderate",
         "winnable": false
       }
-    },
-    {
-      "priority": "32",
-      "type": "blog-article",
-      "query": "/saveti/zaben-kamak-kak-se-obrazuva/",
-      "keywords_or_terms": "зъбен камък, как се образува зъбен камък, плака и зъбен камък",
-      "volume": "2600",
-      "kd": "0",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg 2026-11-11: зъбен камък 2,600 KD 0 (informational). Not a keyword-map main term (the page owns „почистване на зъбен камък“).",
-      "status": "paused",
-      "notes": "group: Prevention. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: what tartar is, how it forms from plaque and how to slow it. Related: /pochistvane-na-zaben-kamak-i-polirane/, /profilaktichni-pregledi/. Must not repeat the cleaning page; plaque vs tartar terms per author.md.",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "33",
-      "type": "blog-article",
-      "query": "/saveti/kak-zapochva-kariesat/",
-      "keywords_or_terms": "кариес, как започва кариесът, първи признаци на кариес",
-      "volume": "1600",
-      "kd": "0",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg 2026-11-11: кариес 1,600 KD 0. Not a keyword-map main term (the page owns „лечение на кариес“).",
-      "status": "paused",
-      "notes": "group: Caries and root. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: how caries starts and how to notice it early. Related: /lechenie-na-karies/, /profilaktichni-pregledi/. No treatment steps copied from the caries page.",
-      "opportunity": {
-        "score": 100,
-        "band": "Strong",
-        "winnable": true
-      }
-    },
-    {
-      "priority": "34",
-      "type": "blog-article",
-      "query": "/saveti/alajneri-chesto-zadavani-vaprosi/",
-      "keywords_or_terms": "алайнери въпроси, колко време се носят алайнерите, алайнери за възрастни",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "Article terms not measured. Parent: алайнери 4,900 KD 0 = main term of /ortodontsko-lechenie-s-alajneri/ (not targeted). voevadental.com ranks #1 for алайнери with an FAQ article „Алайнери: 7 често задавани въпроса“ (KEYWORDS-COMPETITORS-2026-11-11).",
-      "status": "paused",
-      "notes": "group: Orthodontics. Not started. Related: /ortodontsko-lechenie-s-alajneri/. Must not overlap the site's existing article /saveti/parvite-dni-s-alajneri/ (first days) or the FAQ planned for the aligner page (backlog row 1): only questions neither answers.",
-      "opportunity": null
-    },
-    {
-      "priority": "35",
-      "type": "blog-article",
-      "query": "/saveti/faseti-ili-bonding/",
-      "keywords_or_terms": "фасети или бондинг, разлика между фасети и бондинг",
-      "volume": "",
-      "kd": "",
-      "intent": "informational, commercial",
-      "checked": "none",
-      "ahrefs_note": "Article terms not measured. Parents: фасети 2,500 KD 0 and бондинг 2,500 KD 0 (Ahrefs bg 2026-11-11); the pages own „фасети за зъби“ and „бондинг на зъби“ (not targeted).",
-      "status": "paused",
-      "notes": "group: Restorative and cosmetic. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: how veneers and bonding differ and how the doctor chooses. Related: /faseti/, /bonding/. No prices (competitors publish them; ELLE does not). Comparison only from what the two pages and sources say.",
-      "opportunity": null
-    },
-    {
-      "priority": "36",
-      "type": "blog-article",
-      "query": "/saveti/chuvstvitelnost-sled-izbelvane/",
-      "keywords_or_terms": "чувствителност след избелване, избелване на зъби чувствителност",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "Article terms not measured. Parent: избелване на зъби 2,900 KD 0 = main term of /izbelvane-na-zabi/ (not targeted).",
-      "status": "paused",
-      "notes": "group: Restorative and cosmetic. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: why teeth can be sensitive after whitening and when to call. Related: /izbelvane-na-zabi/. No product names (Opalescence banned).",
-      "opportunity": null
-    },
-    {
-      "priority": "37",
-      "type": "blog-article",
-      "query": "/saveti/karvene-na-vencite/",
-      "keywords_or_terms": "кървене на венците, кървящи венци, признаци на пародонтит",
-      "volume": "150",
-      "kd": "",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg 2026-11-11 (page row 13 note): кървене на венците 150, KD not given. Not a keyword-map main term (the page owns пародонтоза, гингивит).",
-      "status": "paused",
-      "notes": "group: Gums. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: what bleeding gums can mean and the signs of gum disease. Related: /diagnostika-i-lechenie-na-gingivit-i-parodontit/, /pochistvane-na-zaben-kamak-i-polirane/. Пародонтит (gums), never периодонтит.",
-      "opportunity": null
-    },
-    {
-      "priority": "38",
-      "type": "blog-article",
-      "query": "/saveti/suha-alveola-sled-vadene-na-zab/",
-      "keywords_or_terms": "суха алвеола, след вадене на зъб, след вадене на мъдрец",
-      "volume": "100",
-      "kd": "",
-      "intent": "informational",
-      "checked": "ahrefs",
-      "ahrefs_note": "Ahrefs bg 2026-11-11 (page row 7 note): суха алвеола 100, KD not given. Not a keyword-map main term (the page owns вадене на мъдрец, вадене на зъб).",
-      "status": "paused",
-      "notes": "group: Surgery. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: healing after an extraction or wisdom tooth removal and the signs of dry socket. Related: /precizni-intervencii-s-minimalen-diskomfort/. Emergency wording: strictest site rule; who removes wisdom teeth is still open (DOCTOR-ANSWERS-2026-11-12 §2), so the article names no doctor.",
-      "opportunity": null
-    },
-    {
-      "priority": "39",
-      "type": "blog-article",
-      "query": "/saveti/sled-korenovo-lechenie/",
-      "keywords_or_terms": "след кореново лечение, болка след кореново лечение",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "Article terms not measured. Parent: кореново лечение 90 (KD not given) on /lechenie-na-pulpiti/, whose main term is пулпит (not targeted).",
-      "status": "paused",
-      "notes": "group: Caries and root. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: what is usual after root canal treatment and when to call. Related: /lechenie-na-pulpiti/, /zabni-koroni/ only if the page says a crown may follow.",
-      "opportunity": null
-    },
-    {
-      "priority": "40",
-      "type": "blog-article",
-      "query": "/saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/",
-      "keywords_or_terms": "първо посещение на дете при зъболекар, кога първи преглед при зъболекар дете",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "Article terms not measured. Nearby: детски зъболекар софия 350 KD 44 (the blocked hub, row 31), кариес на млечни зъби 150 KD 0.",
-      "status": "paused",
-      "notes": "group: none (general first-visit topic; its related pages are Prevention and Caries and root). Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: when and how a child's first dental visit happens. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies-pri-deca/. Parent-led. Owner decision before writing: the clinic's first-visit facts (DOCTOR-ANSWERS-2026-11-12 §6) are not yet in the author.md canon, and the article must not become the children's hub of row 31.",
-      "opportunity": null
-    },
-    {
-      "priority": "41",
-      "type": "blog-article",
-      "query": "/saveti/svikvane-s-podvizhna-proteza/",
-      "keywords_or_terms": "свикване с протеза, първите дни с подвижна протеза",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "Article terms not measured. Parent: зъбни протези 800 KD 0 = main term of /protezi/ (not targeted).",
-      "status": "paused",
-      "notes": "group: Restorative and cosmetic. Drafted 2026-12-11 in a manual run (owner request; Gemini check skipped, infographics hand-drawn); copied to the site branch, waits for doctor review. Question: what is usual in the first weeks with a removable denture and when to come back. Related: /protezi/. No visit counts (still open, DOCTOR-ANSWERS-2026-11-12 open item 3).",
-      "opportunity": null
     }
   ],
   "research": [],
@@ -926,8 +352,11 @@
   "meta": {
     "brand": "ELLE Dental",
     "schedule": {
-      "note": "PAUSED by owner on 2026-11-11 — manual trigger only, do not run until the owner un-pauses it in writing",
-      "paused": true
+      "cron_utc_hours": [
+        6
+      ],
+      "cron_utc_minute": 13,
+      "label": "once daily · ~08:13 Europe/Sofia (1 article per run)"
     },
     "links": {
       "repo": "https://github.com/ProfitXtraV2/AIContent",
