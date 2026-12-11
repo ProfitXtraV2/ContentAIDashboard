@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T21:03:13Z",
+  "generated_utc": "2026-12-11T21:07:07Z",
   "buffer": {
     "count": 9,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 9,
-    "approved": 0,
+    "drafted": 3,
+    "approved": 6,
     "posted": 0,
     "failed": 0
   },
@@ -74,7 +74,7 @@
     },
     {
       "id": "ed-0003",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/faseti-ili-bonding/",
       "keywords_or_terms": "фасети или бондинг, разлика между фасети и бондинг",
@@ -96,7 +96,7 @@
     },
     {
       "id": "ed-0004",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/chuvstvitelnost-sled-izbelvane/",
       "keywords_or_terms": "чувствителност след избелване, избелване на зъби чувствителност",
@@ -144,7 +144,7 @@
     },
     {
       "id": "ed-0006",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/suha-alveola-sled-vadene-na-zab/",
       "keywords_or_terms": "суха алвеола, след вадене на зъб, след вадене на мъдрец",
@@ -169,7 +169,7 @@
     },
     {
       "id": "ed-0007",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/sled-korenovo-lechenie/",
       "keywords_or_terms": "след кореново лечение, болка след кореново лечение",
@@ -194,7 +194,7 @@
     },
     {
       "id": "ed-0008",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/",
       "keywords_or_terms": "първо посещение на дете при зъболекар, кога първи преглед при зъболекар дете",
@@ -218,7 +218,7 @@
     },
     {
       "id": "ed-0009",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/svikvane-s-podvizhna-proteza/",
       "keywords_or_terms": "свикване с протеза, първите дни с подвижна протеза",
