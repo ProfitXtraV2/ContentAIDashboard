@@ -390,7 +390,10 @@ async function load() {
   function articleLinks(r) {
     const parts = [];
     if (r.folder) {
-      const ref = r.status === 'posted' ? 'main' : ('ed-content/' + r.folder);
+      // A run with a PR keeps its files on the PR branch until merged; a run without one (hand run,
+      // or already merged and approved) has them on main.
+      const onMain = r.status === 'posted' || r.status === 'approved' || !(r.pr && r.pr.startsWith('#'));
+      const ref = onMain ? 'main' : ('ed-content/' + r.folder);
       const dir = `ElleDental/articles/${r.folder}`;
       parts.push(`<a href="${repo}/blob/${ref}/${dir}/05b-final-draft.md" target="_blank" rel="noopener">📖 read</a>`);
       parts.push(`<a href="${repo}/tree/${ref}/${dir}" target="_blank" rel="noopener">files</a>`);

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T20:44:02Z",
+  "generated_utc": "2026-12-11T21:03:13Z",
   "buffer": {
     "count": 9,
     "target": 3,
@@ -281,6 +281,204 @@
     {
       "priority": "3",
       "type": "blog-article",
+      "query": "/saveti/zaben-dush-kak-se-izpolzva/",
+      "keywords_or_terms": "зъбен душ, орален душ, как се използва зъбен душ",
+      "volume": "6200",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: зъбен душ 6,200 KD 0 (traffic potential 6,100); орален душ 700 KD 0 (same parent).",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: what a water flosser does and does not replace, how to use it, who benefits (braces, bridges, implants, gums). No brand or model names, no shop recommendations. Related: /pochistvane-na-zaben-kamak-i-polirane/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "4",
+      "type": "blog-article",
+      "query": "/saveti/elektricheska-chetka-za-zabi/",
+      "keywords_or_terms": "електрическа четка за зъби, четка за зъби, електрическа или обикновена четка",
+      "volume": "3400",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: електрическа четка за зъби 3,400 KD 0 (TP 2,300); четка за зъби 1,000 KD 0.",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: powered vs manual (Cochrane CD002281), how to choose a head and how to brush, when to replace. No brand or model names. Related: /profilaktichni-pregledi/, /pochistvane-na-zaben-kamak-i-polirane/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "5",
+      "type": "blog-article",
+      "query": "/saveti/breketi-ili-alajneri/",
+      "keywords_or_terms": "брекети, брекети или алайнери, невидими брекети",
+      "volume": "3000",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: брекети 3,000 KD 0 (TP 450); керамични брекети 150 KD 0; криви зъби 250 KD 0.",
+      "status": "open",
+      "notes": "group: Orthodontics. Owner request 2026-12-11 (high-volume topics). Comparison guide: fixed braces vs aligners, who suits which. Do NOT say the clinic places braces unless the doctors confirm it (open question); no prices. Must not target „алайнери“, the main term of /ortodontsko-lechenie-s-alajneri/, and must not repeat /saveti/parvite-dni-s-alajneri/. Related: /ortodontsko-lechenie-s-alajneri/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "6",
+      "type": "blog-article",
+      "query": "/saveti/rak-na-ezika-priznaci/",
+      "keywords_or_terms": "рак на езика, рак на устната кухина, левкоплакия",
+      "volume": "2000",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: рак на езика 2,000 KD 0 (TP 500); левкоплакия 500 KD 0; рак на устната кухина 300 KD 0.",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). SENSITIVE: early signs in the mouth that should be shown to a dentist or doctor (a sore or patch that does not heal in about 2–3 weeks, per NHS/WHO), what the dentist checks at an examination. No diagnosis from symptoms, no photos, no survival statistics, no treatment advice; the clinic examines and refers. Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "7",
+      "type": "blog-article",
+      "query": "/saveti/herpes-na-ustata/",
+      "keywords_or_terms": "херпес на устата, херпес на устната, херпес и посещение при зъболекар",
+      "volume": "1800",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: херпес на устата 1,800 KD 0 (TP 1,400); херпес на устната 350 KD 0.",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-11 (high-volume topics). Guide: what a cold sore is, how long it lasts, hygiene, whether to keep a dental appointment during an outbreak, when to see a doctor. No medicine names or doses beyond „по препоръка на лекар или фармацевт“. Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "8",
+      "type": "blog-article",
+      "query": "/saveti/voda-za-usta-koga-e-nuzhna/",
+      "keywords_or_terms": "вода за уста, кога се използва вода за уста",
+      "volume": "1700",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: вода за уста 1,700 KD 0 (TP 300).",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: when a mouthwash helps and when it does not, fluoride vs antiseptic rinses, not a replacement for brushing, when not to use right after brushing (NHS). No brand names. Related: /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "9",
+      "type": "blog-article",
+      "query": "/saveti/hialuronova-kiselina/",
+      "keywords_or_terms": "хиалуронова киселина, хиалуронова киселина за устни, филъри за устни",
+      "volume": "1700",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: хиалуронова киселина 1,700 KD 0 (TP 250); филъри за устни 350 KD 0; уголемяване на устни 150 KD 0.",
+      "status": "open",
+      "notes": "group: Injectables. Owner request 2026-12-11 (high-volume topics). Guide: what hyaluronic acid is, cosmetic creams vs injected fillers vs skin boosters, risks and who should not have injections. Must not target „дермални филъри“ or „мезотерапия“ (main terms of the two pages); no product names, no before/after promises, no prices. Related: /dermalni-filari/, /mezoterapija-i-biorevitalizacija/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "10",
+      "type": "blog-article",
+      "query": "/saveti/ksilitol-i-zabite/",
+      "keywords_or_terms": "ксилитол, ксилитол и зъбите, дъвка с ксилитол",
+      "volume": "1700",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: ксилитол 1,700 KD 0 (TP 500).",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: what xylitol is, what the evidence says about caries (keep it modest: Cochrane finds low-quality evidence), safe amounts, danger for dogs. No brand names. Related: /lechenie-na-karies/, /profilaktika-i-obuchenie/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "11",
+      "type": "blog-article",
+      "query": "/saveti/gabichki-v-ustata/",
+      "keywords_or_terms": "гъбички в устата, кандида в устата, бял налеп в устата",
+      "volume": "1600",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: гъбички в устата 1,600 KD 0 (TP 600); кандида в устата 150 KD 0; „афти лечение“ and „афти при деца“ share this parent.",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-11 (high-volume topics). Guide: oral thrush signs, who gets it (dentures, inhalers, antibiotics, babies), denture hygiene, when to see a dentist or doctor. No medicine names or doses. Related: /protezi/, /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "12",
+      "type": "blog-article",
+      "query": "/saveti/pasta-za-zabi-kak-da-izberete/",
+      "keywords_or_terms": "паста за зъби, паста за зъби с флуор, детска паста за зъби",
+      "volume": "1500",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: паста за зъби 1,500 KD 0 (TP 200); флуор 700 KD 0; избелваща паста за зъби 600 KD 0; детска паста за зъби 300 KD 0.",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: how to choose a toothpaste by fluoride content and age, whitening and sensitivity pastes, how much to use. Use one fluoride wording across the site (see the open note on 1350 vs 1000–1500 ppm). No brand names. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "13",
+      "type": "blog-article",
+      "query": "/saveti/afti-v-ustata/",
+      "keywords_or_terms": "афти в устата, афти, ранички в устата",
+      "volume": "1500",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-11: афти в устата 1,500 KD 0 (TP 1,600); афти 800 KD 0 (TP 1,900); стоматит 500 KD 0.",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-11 (high-volume topics). Guide: what mouth ulcers are, how long they last, what eases them, when an ulcer that does not heal in about 3 weeks must be examined. No medicine names or doses. Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "14",
+      "type": "blog-article",
       "query": "/saveti/alajneri-chesto-zadavani-vaprosi/",
       "keywords_or_terms": "алайнери въпроси, колко време се носят алайнерите, алайнери за възрастни",
       "volume": "",
@@ -293,7 +491,7 @@
       "opportunity": null
     },
     {
-      "priority": "4",
+      "priority": "15",
       "type": "new-page",
       "query": "зъбни импланти (no address yet)",
       "keywords_or_terms": "зъбни импланти",
@@ -311,7 +509,7 @@
       }
     },
     {
-      "priority": "5",
+      "priority": "16",
       "type": "new-page",
       "query": "спешен зъболекар / остра зъбобол (no address yet)",
       "keywords_or_terms": "спешен зъболекар софия",
@@ -329,7 +527,7 @@
       }
     },
     {
-      "priority": "6",
+      "priority": "17",
       "type": "new-page",
       "query": "детски зъболекар (hub, no address yet)",
       "keywords_or_terms": "детски зъболекар софия",
