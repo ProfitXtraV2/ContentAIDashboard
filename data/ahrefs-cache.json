@@ -2651,6 +2651,24 @@
 "volume": 0
 }
 },
+"bg|бенфика": {
+"fetched": "2026-12-11",
+"row": {
+"cpc": 25,
+"difficulty": 2,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "бенфика",
+"volume": 2300
+},
+"trend": "down"
+},
 "bg|биг бас бонанза": {
 "fetched": "2026-11-26",
 "row": {
@@ -4338,6 +4356,24 @@
 },
 "keyword": "реми правила",
 "volume": 50
+},
+"trend": "up"
+},
+"bg|роберт левандовски": {
+"fetched": "2026-12-11",
+"row": {
+"cpc": null,
+"difficulty": 0,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "роберт левандовски",
+"volume": 1200
 },
 "trend": "up"
 },

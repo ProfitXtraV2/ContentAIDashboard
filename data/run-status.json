@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-11T07:13:48Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-11T08:05:00Z",
+  "articles_written": 1,
+  "prs_opened": [
+    435
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFTLdmZPQmY4pUKAa59",
-  "note": "daily run 2026-12-11 — throttled MAX_PER_RUN=1. Reconcile clean (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review 2026-12 done, not due. Writing vk-0359 Лука Модрич (top open P0 backlog).",
+  "note": "daily run 2026-12-11 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF pending/CLAIMED). Monthly SEO review 2026-12 == current, not due (full pass ran 2026-12-01). WROTE 1 NEW guide vk-0359 Лука Модрич (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars → Футбол hub). Evergreen играчов профил, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Dedup vs queue(0 модрич) + live sitemap(218 URL, 0 modric) clean; anti-cannibal distinct player pillar vs Меси/Роналдо/Холанд/Ямал/Салах/Мбапе. Ahrefs bg лука модрич 5100/kd0 WIN winnable. Факти EN Wikipedia + UEFA/Real Madrid/SI/FIFA cross-check 2026-12-11: роден 09.09.1985 Задар; 1.72м; централен халф/плеймейкър. НК Задар→Динамо Загреб 2003-08 (наеми Зриняки Мостар/Интер Запрешич; 3 хърв. титли 2005/06-2007/08 + Купа 2007/08) → Тотнъм 2008-12 → Реал Мадрид 2012-25 → Милан от 2025. Реал: ШЛ ×6 (2013/14,2015/16,2016/17,2017/18,2021/22,2023/24 рекорд), Ла Лига ×4, Купа на Краля ×2. Златна топка 2018 (край на дуопола Меси/Роналдо 2008-17); The Best + УЕФА 2018; Golden Foot 2019; футболист №1 на Хърватия ×14. Нац. отбор: дебют 2006, капитан; Мондиал 2018 финал/2-ро + Златна топка; Мондиал 2022 бронз + Бронзова топка; рекордьор на Хърватия по мачове (подмина Срна 134, март 2021). CONFLICT-OMIT: текущ сезон Милан, точни мачове/голове, Мондиал 2026. Gemini Step-7 keep-best: HL check1 85 / humaniser pass1 (4 style fixes) 85 / check3 след factual edit 90 — kept pass1+2003 edit = human 85 (консерв. floor; всички ≥80 PASS). Step-8 img:2 — инфографика luka-modrich-kariera-rekordi.svg (числа 1:1 vs 05b: 2003/2008/2012/2025/6/4/2/2018/1985/2005-06; неутрална палитра 0 клубни цветове/лога; 18+ footer; Chromium render clean) + decorative hero luka-modrich-futbol-hero.webp (gemini-3-pro-image→WebP 16.1KB; метафора плеймейкър-разпределя-пасове; 0 лого/лица/хора/текст); image review pass1 75 (2003 не в 05b) → fix (добавен sourced 2003) → pass2 100 PASS 0 integrity, best 100. ~700 думи, 0 surviving flags, 10 LIVE internal links (0 affiliate, 0 оператори). PR #435 open (author=owner → reviewer request n/a); not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research LIGHT pass (throttled; monthly full pass 2026-12-01; Ahrefs bg units ~102.5k remaining, reset 12-15): лука модрич 5100/kd0 confirmed WIN; next open P0 heads re-pulled — роналдиньо 3600/kd0↑, манчестър юнайтед 21000/kd0↓, роберт левандовски 1200/kd0↓ (backlog метрика обновена 2000→1200), бенфика 2300/kd2↓. Board: queue vk-0359 drafted (human 85, PR #435, img:2 best 100), backlog Лука Модрич → written; dashboard buffer 208/10. FEED refreshed (0 NEW approved this run — vk-0359 drafted, awaits human approval). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-11-luka-modrich-kariera-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }
