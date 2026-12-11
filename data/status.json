@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T20:21:31Z",
+  "generated_utc": "2026-12-11T20:22:09Z",
   "buffer": {
     "count": 208,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 202,
-    "approved": 6,
+    "drafted": 198,
+    "approved": 10,
     "posted": 150,
     "failed": 1
   },
@@ -7004,7 +7004,7 @@
     },
     {
       "id": "vk-0341",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Етър Велико Търново — история и шампионската титла",
       "keywords_or_terms": "етър, етър велико търново, етър история",
@@ -7119,7 +7119,7 @@
     },
     {
       "id": "vk-0346",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Ювентус — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "ювентус, ювентус история, ювентус трофеи",
@@ -7142,7 +7142,7 @@
     },
     {
       "id": "vk-0347",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Милан — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "милан, ак милан, милан история, сан сиро",
@@ -7211,7 +7211,7 @@
     },
     {
       "id": "vk-0350",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Манчестър Сити — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "манчестър сити, ман сити, манчестър сити история, етихад",
