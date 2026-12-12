@@ -5,10 +5,26 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFTPvDMewNzeVE4D9i6",
-  "note": "daily run",
+  "note": "daily run 2026-12-12: seeds лош дъх + никнене на зъби researched (420 Ahrefs units); writing backlog priority 1 (зъбобол)",
   "progress": {
-    "phase": "pre-flight",
-    "stage": null,
-    "stage_index": null
+    "phase": "writing",
+    "article_slug": "zabobol-kakvo-da-napravite",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
   }
 }
