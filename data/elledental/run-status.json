@@ -1,13 +1,13 @@
 {
-  "state": "idle",
-  "run_started_utc": null,
+  "state": "running",
+  "run_started_utc": "2026-12-12T06:13:50Z",
   "run_finished_utc": null,
   "articles_written": null,
   "prs_opened": [],
-  "run_url": null,
-  "note": "scheduled daily from 2026-12-11 (owner's written instruction): two keywords researched and one advice article written per run; no scheduled run yet. Drafts waiting for doctor review: 9 (ed-0001 … ed-0009, written by hand 2026-12-11).",
+  "run_url": "https://claude.ai/code/session_01AwuYFTPvDMewNzeVE4D9i6",
+  "note": "daily run",
   "progress": {
-    "phase": "idle",
+    "phase": "pre-flight",
     "stage": null,
     "stage_index": null
   }
