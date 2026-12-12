@@ -1,30 +1,16 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-12T06:13:50Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-12T06:55:31Z",
+  "articles_written": 1,
+  "prs_opened": [
+    443
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFTPvDMewNzeVE4D9i6",
-  "note": "daily run 2026-12-12: seeds лош дъх + никнене на зъби researched (420 Ahrefs units); writing backlog priority 1 (зъбобол)",
+  "note": "daily run 2026-12-12: seeds лош дъх + никнене на зъби researched with Ahrefs bg (420 units; 2 candidates + 1 rejected recorded). Topic: backlog row 1 (open, priority 1, owner request) зъбобол 600/KD 0 → /saveti/zabobol-kakvo-da-napravite/, PR #443. Brand Gate pass 1 FAIL (urgent-wording strictness, 1 unsourced claim) fixed upstream, pass 2 PASS 91/100; Gemini professional 100 (pass). 1,403 words, 8 FAQ, 4 sources, 23 clinical items, 1 SVG. AI draft, not medically reviewed. Drafts waiting for doctor review: 10.",
   "progress": {
-    "phase": "writing",
-    "article_slug": "zabobol-kakvo-da-napravite",
-    "stages": [
-      "Research",
-      "Brief",
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Professional edit",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Infographics",
-      "Verification",
-      "Gemini",
-      "PR"
-    ],
-    "stage_index": 12,
-    "stage": "PR"
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }

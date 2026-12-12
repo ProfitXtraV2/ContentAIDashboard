@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-11T21:07:07Z",
+  "generated_utc": "2026-12-12T06:55:22Z",
   "buffer": {
-    "count": 9,
+    "count": 10,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 3,
+    "drafted": 4,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -239,6 +239,29 @@
         "[VERIFY: носете протезата поне 24 часа преди прегледа, ако сте я сваляли заради болезненост — Queensland Health]",
         "[DATA NEEDED: брой контролни прегледи и корекции след предаване на протезата]"
       ]
+    },
+    {
+      "id": "ed-0010",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/zabobol-kakvo-da-napravite/",
+      "keywords_or_terms": "зъбобол, силен зъбобол, моментално спиране на зъбобол, зъбобол през нощта",
+      "volume": "600",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-12",
+      "posted_date": "",
+      "folder": "2026-12-12-zabobol-kakvo-da-napravite",
+      "pr": "#443",
+      "gemini": "human 100",
+      "notes": "Backlog priority 1 (owner request 2026-12-11). Scheduled daily run 2026-12-12. Brand Gate pass 2 91/100 (pass 1 FAIL fixed upstream); Gemini professional 100; 1,403 words, 8 FAQ, 4 sources, 23 clinical items, 1 SVG. AI draft, not medically reviewed; waits for doctor review.",
+      "opportunity": {
+        "score": 70,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -252,8 +275,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: зъбобол 600 KD 0 (traffic potential 900); силен зъбобол 30 KD 0 (parent „моментално спиране на зъбобол“, TP 800); болки в зъб 20; зъбобол през нощта 20.",
-      "status": "open",
-      "notes": "group: Caries and root. Owner request 2026-12-11 („add pages for toothache, wisdom tooth as blog posts“). Guide: what to do until the visit, what not to do, when to call the dentist the same day, when to call 112. The clinic has NO emergency service or out-of-hours number: never promise emergency care, never recommend a medicine or dose beyond „обезболяващо, препоръчано от лекар или фармацевт“. Related: /lechenie-na-pulpiti/, /lechenie-na-karies/, /lechenie-na-peridontiti/.",
+      "status": "written",
+      "notes": "drafted 2026-12-12, PR #443, awaiting doctor review. group: Caries and root. Owner request 2026-12-11 („add pages for toothache, wisdom tooth as blog posts“). Guide: what to do until the visit, what not to do, when to call the dentist the same day, when to call 112. The clinic has NO emergency service or out-of-hours number: never promise emergency care, never recommend a medicine or dose beyond „обезболяващо, препоръчано от лекар или фармацевт“. Related: /lechenie-na-pulpiti/, /lechenie-na-karies/, /lechenie-na-peridontiti/.",
       "opportunity": {
         "score": 70,
         "band": "Strong",
@@ -545,7 +568,62 @@
       }
     }
   ],
-  "research": [],
+  "research": [
+    {
+      "type": "blog-article",
+      "query": "/saveti/losh-dah-v-ustata-prichini/",
+      "researched_keywords": "лош дъх в устата, лош дъх, лош дъх причини, лош дъх в устата причини, домашна рецепта за лош дъх",
+      "volume": "300",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 cluster (300; fold-in: лош дъх 250/0, домашна рецепта за лош дъх 150/0, лош дъх в устата причини 100/0, лош дъх причини 100/0). Guide: dental causes (plaque, tongue coating, gums, dry mouth), cleaning, when to see a dentist or doctor. Not added: антибиотик / пробиотик за лош дъх (medication advice), спрей за уста против лош дъх (product), изследвания при лош дъх (non-dental). Related: /diagnostika-i-lechenie-na-gingivit-i-parodontit/, /profilaktichni-pregledi/.",
+      "status": "candidate",
+      "date_researched": "2026-12-12",
+      "opportunity": {
+        "score": 55,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/lechenie-na-losh-dah-ot-stomaha/",
+      "researched_keywords": "лечение на лош дъх от стомаха",
+      "volume": "250",
+      "kd": "0",
+      "intent": "informational",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Rejected: non-dental illness (stomach cause and its treatment); a dental clinic cannot answer it safely. Recorded so later runs do not pick it up again.",
+      "status": "rejected",
+      "date_researched": "2026-12-12",
+      "opportunity": {
+        "score": 52,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/niknene-na-zabi-pri-bebeta/",
+      "researched_keywords": "как изглеждат венците при никнене на зъби, никнене на зъби, венец при никнене на зъби, никнене на зъби при бебета, температура при никнене на зъби",
+      "volume": "400",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 children's cluster (400; fold-in: никнене на зъби 250/0, венец при никнене на зъби 200/0, никнене на зъби при бебета 150/0, никнене на зъби при бебе 150/0, температура при никнене на зъби 100/0). Guide: signs, order of eruption, gum care, first brushing, when to see a doctor. No gels, painkillers or doses (гел / обезболяващи при никнене на зъби 100/0 each: medication advice, not added). Must not repeat /saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies-pri-deca/.",
+      "status": "candidate",
+      "date_researched": "2026-12-12",
+      "opportunity": {
+        "score": 60,
+        "band": "Good",
+        "winnable": true
+      }
+    }
+  ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",
   "meta": {
     "brand": "ELLE Dental",
