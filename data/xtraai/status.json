@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T17:29:10Z",
+  "generated_utc": "2026-12-12T05:16:05Z",
   "buffer": {
     "count": 15,
     "target": 3,
@@ -838,7 +838,7 @@
       "checked": "ahrefs",
       "ahrefs_note": "2026-11-15",
       "status": "open",
-      "notes": "Home. „Вие“; align service cards to the 6 service pages (link each); link /diagnostika/ from #losses and the hero; drop the ads section (done); FAQ allowed.",
+      "notes": "Home. „Вие“; align service cards to the 6 service pages (link each); link /diagnostika/ from #losses and the hero; drop the ads section (done); FAQ allowed. PORTED LIVE on XtraAIWebsite main (owner's 2026-11-15 SEO rewrite; re-confirmed 2026-12-03); excluded from auto-writing as a duplicate of a posted page — owner to decide whether the autopilot should re-process it.",
       "opportunity": null
     },
     {
@@ -852,7 +852,7 @@
       "checked": "ahrefs",
       "ahrefs_note": "no measurable term",
       "status": "open",
-      "notes": "Checker page: rewrite the owner's 29 problems/fixes (docs/content-sources/skriti-problemi.json) to „Вие“; hours stay labelled estimates. Output both the page sections and a `checker` block (see brief).",
+      "notes": "Checker page: rewrite the owner's 29 problems/fixes (docs/content-sources/skriti-problemi.json) to „Вие“; hours stay labelled estimates. Output both the page sections and a `checker` block (see brief). PORTED LIVE on XtraAIWebsite main (site/src/content/pages/bg/diagnostika.ts + content/diagnostika/bg.ts, from the 2026-11-15-diagnostika draft; confirmed 2026-12-03, clean current canon); excluded from auto-writing as a duplicate of a posted page.",
       "opportunity": null
     },
     {
@@ -966,7 +966,7 @@
       "checked": "none",
       "ahrefs_note": "not measured",
       "status": "open",
-      "notes": "After `/`: same section ids, same facts.",
+      "notes": "After `/`: same section ids, same facts. PORTED LIVE on XtraAIWebsite main (confirmed 2026-12-03); excluded from auto-writing as a duplicate of a posted page — owner to decide whether the autopilot should re-process it.",
       "opportunity": null
     },
     {
