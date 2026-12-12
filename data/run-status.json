@@ -5,14 +5,25 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFU6fQXyztNnXMna5X8",
-  "note": "daily run 2026-12-12 — started; reconcile clean (0 in-progress/HANDOFF-pending/CLAIMED). Monthly SEO review 2026-12 == current, not due.",
+  "note": "daily run 2026-12-12 — writing vk-0360 Роналдиньо (top open P0 backlog, 3600/kd0 WIN). Reconcile clean; SEO review not due (2026-12).",
   "progress": {
-    "phase": "selecting",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-12-ronaldinyo-kariera-trofei",
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
