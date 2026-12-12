@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-12T07:14:42Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-12T07:36:03Z",
+  "articles_written": 1,
+  "prs_opened": [
+    444
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFU6fQXyztNnXMna5X8",
-  "note": "daily run 2026-12-12 — writing vk-0360 Роналдиньо (top open P0 backlog, 3600/kd0 WIN). Reconcile clean; SEO review not due (2026-12).",
+  "note": "daily run 2026-12-12 — throttled MAX_PER_RUN=1. Entry reconcile clean (0 in-progress/HANDOFF-pending/CLAIMED; vk-0063 'in-progress' is only in its notes, row status=posted). Monthly SEO review 2026-12 == current, not due (full pass 2026-12-01). WROTE 1 NEW guide vk-0360 Роналдиньо (top open P0 backlog, owner-approved 2026-10-28 European clubs & stars → Футбол hub). Evergreen играчов профил на пенсиониран легенда, guides-only (0 operator/НАП/affiliate; 0 current-season stats/standings/results/transfers/odds/predictions; 0 private life). Dedup vs queue(0 роналдиньо) + live sitemap(220 URL, 0 ronaldin) clean; anti-cannibal distinct player pillar vs Меси/Роналдо/Холанд/Ямал/Салах/Мбапе/Модрич ('роналдиньо'≠'роналдо'). Ahrefs bg роналдиньо 3600/kd0 informational trend-up WIN winnable (re-pulled 2026-12-12). Факти EN Wikipedia + WebSearch (SI/UEFA/FC Barcelona legends/topendsports) 2026-12-12: роден 21.03.1980 Порто Алегре, 1.82м, атакуващ полузащитник/ляво крило, 'O Bruxo'. Гремио 1998-2001→ПСЖ 2001-03→Барселона 2003-08→Милан 2008-11→Фламенго/Атлетико Минейро/Керетаро/Флуминензе; край 16.01.2018. Барса: Ла Лига 2004/05+2005/06, ШЛ 2005/06 (първа за клуба от 14 г.), Суперкупа 2006; Копа Либертадорес 2013 (Атл. Минейро); Златна топка 2005; ФИФА Играч 2004+2005; Бразилия: дебют 1999, Копа Америка 1999, Световно 2002 шампион, Купа конфедерации 2005 капитан, олимп. бронз Пекин 2008. OMIT-CONTESTED: Милан Серия А 2010/11 (напуска средата на сезона), текущ клуб след 2018 (Wikipedia 'Ravenna 2026' волатилно), точни мачове/голове Бразилия. Gemini Step-7 keep-best: check1 initial 'AI patterns 85%' HL15 → humaniser p1 (remove neat-bow summaries ×2, signposting openers, forced pivot, субективен cliché; facts/links/RG untouched) → check2 'human 85%' HL85 PASS = human 85 (keep-best p1). Step-8 img:2 — инфографика ronaldinyo-kariera-rekordi.svg (числа 1:1 от 05b, неутрална палитра 0 клубни цветове/лога, Chromium render clean, 18+ footer) + decorative hero ronaldinyo-futbol-hero.webp (gemini-3-pro-image→WebP 14.4KB; метафора фалцов удар/дрибъл; 0 лого/лица/хора/текст); image review p1 70 (hero ALT 'прожектори вечер' mismatch + ball-geometry artifacts; SVG approved) → fix (regen clean ball geometry + rewrite hero ALT to actual scene) → p2 100 PASS 0 integrity, best 100. ~700 думи, 0 surviving flags, 11 LIVE internal links (0 affiliate, 0 оператори). PR #444 open (author=owner GTodorov9 → reviewer request n/a); not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Keyword research LIGHT pass (throttled; monthly full pass 2026-12-01; Ahrefs bg units ample, reset 12-15): роналдиньо 3600/kd0 confirmed WIN; next open P0 heads re-pulled — манчестър юнайтед 21000/kd0↓ (NEXT pick), серия а 15000/kd1↓, бенфика 2300/kd2↓, роберт левандовски 1200/kd0↑, шампионска лига 49000/kd13 flat, волейбол 17000/kd12↑, баскетбол 5900/kd22 flat, монополи 2700/kd0↑ transactional — all winnable. Human backlog deep (writable P0 heads remain); research bank 3 candidates (secondary — backlog drained first; monthly pass replenishes). Board: queue vk-0360 drafted (human 85, PR #444, img:2 best 100), backlog Роналдиньо → written; dashboard buffer 207/10. FEED: build_feed again reintroduces the FORBIDDEN author bio ('Георги Тодоров ТЕСТВА ... казино сайтове ... със собствен бюджет') into published/elektronna-ruletka — markets/bg/author.md Tier 3 forbids тества/тестер. Reverted published/ (live feed kept at compliant 'автор на ревюта ... проверява и оценява' bio). 0 NEW approved this run (vk-0360 drafted, awaits human approval), so nothing legitimate needed exposing. HUMAN ACTION (repeat from 2026-11-12): fix the author bio on the elektronna-ruletka (and svara-pravila) content branches to the canonical author.md bio, and fix the nightly flag+score job that keeps reintroducing 'тества'. NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-12-ronaldinyo-kariera-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }

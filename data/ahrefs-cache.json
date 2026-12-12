@@ -2611,6 +2611,24 @@
 "volume": 0
 }
 },
+"bg|баскетбол": {
+"fetched": "2026-12-12",
+"row": {
+"cpc": 3,
+"difficulty": 22,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "баскетбол",
+"volume": 5900
+},
+"trend": "flat"
+},
 "bg|безопасно онлайн казино": {
 "fetched": "2026-10-26",
 "row": {}
@@ -3996,6 +4014,24 @@
 "fetched": "2026-10-24",
 "row": {}
 },
+"bg|монополи": {
+"fetched": "2026-12-12",
+"row": {
+"cpc": 5,
+"difficulty": 0,
+"intents": {
+"branded": true,
+"commercial": true,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": true
+},
+"keyword": "монополи",
+"volume": 2700
+},
+"trend": "up"
+},
 "bg|монополи лайв": {
 "fetched": "2026-10-31",
 "row": {}
@@ -4672,5 +4708,23 @@
 "bg|хоулд енд уин": {
 "fetched": "2026-10-27",
 "row": {}
+},
+"bg|шампионска лига": {
+"fetched": "2026-12-12",
+"row": {
+"cpc": 5,
+"difficulty": 13,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "шампионска лига",
+"volume": 49000
+},
+"trend": "flat"
 }
 }
