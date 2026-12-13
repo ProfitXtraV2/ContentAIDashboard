@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-12T06:55:22Z",
+  "generated_utc": "2026-12-13T06:58:48Z",
   "buffer": {
-    "count": 10,
+    "count": 11,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 4,
+    "drafted": 5,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -262,6 +262,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0011",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/madrec-koga-se-vadi/",
+      "keywords_or_terms": "мъдрец, мъдреци, никнене на мъдрец, след вадене на мъдрец, болка от мъдрец",
+      "volume": "1000",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-13",
+      "posted_date": "",
+      "folder": "2026-12-13-madrec-koga-se-vadi",
+      "pr": "#445",
+      "gemini": "human 95",
+      "notes": "Backlog priority 2 (owner request 2026-12-11). Scheduled daily run 2026-12-13. Brand Gate pass 2 91/100 (pass 1 FAIL 79 fixed upstream); Gemini professional 95; 1,326 words, 8 FAQ, 3 sources, 10 clinical items, 1 SVG. AI draft, not medically reviewed; waits for doctor review.",
+      "opportunity": {
+        "score": 90,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -293,8 +316,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: мъдрец 1,000 KD 0 (parent „мъдрец зъб“, TP 300); мъдреци 250 KD 0 (parent „симптоми при никнене на мъдрец“); след вадене на мъдрец 150 KD 0; никнене на мъдрец 50 KD 0; възпален мъдрец 50; болка от мъдрец 20. „вадене на мъдрец“ (1,000 KD 0) is a term of /precizni-intervencii-s-minimalen-diskomfort/ and is NOT the article's main term.",
-      "status": "open",
-      "notes": "group: Surgery. Owner request 2026-12-11. Guide to wisdom teeth: eruption symptoms, when a wisdom tooth is left alone and when it is removed, what to expect, recovery days. Link the surgery page in the first 150 words and the existing article /saveti/suha-alveola-sled-vadene-na-zab/; do not repeat that article. Related: /precizni-intervencii-s-minimalen-diskomfort/.",
+      "status": "written",
+      "notes": "drafted 2026-12-13, PR #445, awaiting doctor review. group: Surgery. Owner request 2026-12-11. Guide to wisdom teeth: eruption symptoms, when a wisdom tooth is left alone and when it is removed, what to expect, recovery days. Link the surgery page in the first 150 words and the existing article /saveti/suha-alveola-sled-vadene-na-zab/; do not repeat that article. Related: /precizni-intervencii-s-minimalen-diskomfort/.",
       "opportunity": {
         "score": 90,
         "band": "Strong",
@@ -620,6 +643,24 @@
       "opportunity": {
         "score": 60,
         "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/konec-za-zabi-kak-se-izpolzva/",
+      "researched_keywords": "конец за зъби, конец за зъби с държач, как се използва конец за зъби, клечки за зъби с конец, конец за зъби за брекети",
+      "volume": "600",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 everyday-hygiene cluster (600; fold-in: конец за зъби с държач 200/0, клечки за зъби с конец 70/0, как се използва конец за зъби 60/KD not returned, конец за зъби за брекети 30/KD not returned). Guide: why and how to floss, floss vs holder vs interdental brushes, flossing with braces or bridges, bleeding when starting. Not added: конец за зъби oral b / oral b конец за зъби (brand), конец за зъби цена (price). Must not repeat /saveti/karvene-na-vencite/ and must not overlap backlog row 3 (зъбен душ). Related: /profilaktika-i-obuchenie/, /pochistvane-na-zaben-kamak-i-polirane/.",
+      "status": "candidate",
+      "date_researched": "2026-12-13",
+      "opportunity": {
+        "score": 70,
+        "band": "Strong",
         "winnable": true
       }
     }
