@@ -5,6 +5,26 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFVK4K8QxmKf5gxdeMt",
-  "note": "daily run 2026-12-14",
-  "progress": {"phase": "research", "article_slug": null, "stages": ["Research","Brief","Synthesis","Outline","Author","Professional edit","SEO","Brand Gate","Light re-check","Infographics","Verification","Gemini","PR"], "stage_index": 0, "stage": "Research"}
+  "note": "daily run 2026-12-14: seeds чувствителни зъби + счупен зъб researched (420 Ahrefs units); topic backlog row 3 зъбен душ 6,200/KD 0",
+  "progress": {
+    "phase": "writing",
+    "article_slug": "zaben-dush-kak-se-izpolzva",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
+  }
 }
