@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-14T07:14:22Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-14T07:39:57Z",
+  "articles_written": 1,
+  "prs_opened": [
+    449
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFWFSoL4o1ejyiKep9S",
-  "note": "daily run 2026-12-14 — throttled MAX_PER_RUN=1. Entry reconcile: 0 in-progress / 0 live CLAIMED / 0 live HANDOFF (all HANDOFF+in-progress grep hits are historical notes inside posted rows vk-0063, vk-0264..0271). Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 206/10. Selecting up to 1 new distinct guide topic.",
+  "note": "daily run 2026-12-14 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 live CLAIMED / 0 live HANDOFF (all in-progress+HANDOFF grep hits are historical notes inside posted rows vk-0063, vk-0264..0271). Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 207/10. WROTE 1 NEW guide vk-0362 „Серия А — формат, отбори и как работи италианското първенство\" (top open P0 backlog, owner-approved 2026-11-07). Evergreen лига-гайд completing the big-5 league pillars (sibling of Премиер лига/Ла Лига/Бундеслига/Лига 1); guides-only (0 operator/НАП/affiliate; 0 current-season standings/results/top-scorer-race/squads/managers/transfers/odds/predictions). Ahrefs bg серия а 21565/kd2 WIN winnable (re-verified 2026-12-14; fold-in италианска серия а 89/kd0, калчо 28/kd0, серия а отбори 1; серия а класиране 1215 = current-season standings, omitted). Dedup vs queue (0 серия а/serie a/калчо query) + live sitemap (222 URL, 0 serie-a) clean; anti-cannibal distinct league pillar. Facts EN Wikipedia (Serie A) + WebSearch 2026-12-14: 20 отбора (от 2004/05); 38 мача/отбор, 380/сезон, 38 кръга авг–май, 2×19 (andata/ritorno); точки 3/1/0 от 1994/95 (преди 2); тайбрекъри ПЪРВО преки срещи (разлика с Англия, която гледа головата разлика) → голова разлика в преките → обща голова разлика → голове → плейоф/жребий; за 1-во и 17-о място единичен мач 90+дузпи; изпадат 3 → Серия B, качват се 3; Европа топ 4 ШЛ + понякога 5-о (коефициент, Италия за 2023/24) + ЛЕ/ЛК + носител Coppa Italia; единно първенство от 1929/30 (първенство от 1898), Lega Serie A от 2010; титли към 2026 Ювентус 36 клуб/34 офиц. (Калчополи 2006: 2004/05 без шампион, 2005/06 на Интер), Интер 21, Милан 19, последна 2025/26 Интер, 2024/25 Наполи; рекордьор голове Силвио Пиола 274; звезда за всеки 10 титли. Gate PASS 95/100. Gemini Step-7 pass 1 „Likely human-written 85%\" HL85 PASS on INITIAL draft (keep-best initial, 0 humaniser passes). Step-8 img:2 — infographic serie-a-format-v-chisla.svg (числа 1:1 от 05b, неутрална палитра 0 клубни лога/гербове, Chromium render clean 0 overflow) + decorative hero serie-a-futbol-hero.webp (12.4KB gemini-3-pro-image, абстрактен стадион по здрач + стилизирана топка, 0 лого/гербове/лица/текст); image review p1 100/100 PASS 0 integrity, best 100. ~257 думи, 0 surviving flags, 12 LIVE internal links (0 affiliate, 0 оператори). PR #449 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Board: queue vk-0362 drafted (human 85, PR #449, img:2 best 100), backlog „Серия А\" → written; dashboard buffer 207/10. Keyword research LIGHT pass (throttled; monthly full pass 2026-12-01; Ahrefs bg units ample): next open P0 heads re-verified 2026-12-14 — ШАМПИОНСКА ЛИГА 45900/kd1 (kd dropped 30→1, STRETCH→WIN, updated in backlog; high-value next pick), волейбол 12488/kd12, баскетбол 6132/kd22, монополи 6413/kd0, роберт левандовски 2965/kd0, бенфика 1800/kd1 — all winnable. Human backlog deep (writable P0 heads remain: Шампионска лига/Волейбол/Баскетбол/Бенфика/Левандовски/Монополи/Ботев Пловдив/Славия); research bank 3 candidates (secondary — backlog drained first; not churned mid-throttled-run). NV Casino P5-P14 rows stay open with blocked notes (operator source pack / guides-only scope). FEED: build_feed wrote 8 approved; this run only index.json changed (generated_utc timestamp; 0 тества/тестер added, 0 article.md rewritten) — the recurring forbidden-bio regression did NOT trigger this run (no newly-approved article). vk-0362 is drafted (awaits human approval), so nothing legitimate needed exposing. HUMAN ACTION (standing, repeat from 2026-11-12/12-12/12-13): the LIVE feed still carries the forbidden author bio 'Георги Тодоров тества ... казино сайтове ... от 2024 г.' in ~10 already-approved published articles (e.g. elektronna-ruletka art.md L72, toto-2-igri, hazartni-igri-vidove, zakon-za-hazarta, book-of-ra, igri-s-karti, lotaria-vidove, shah-pravila, amusnet-egt-provajdar, chislata-v-toto-statistika) — author.md Tier 3 forbids тества/тестер. Fix the author bio on those content branches to the canonical author.md bio ('автор на ревюта ... проверява и оценява') and fix the nightly flag+score job that keeps reintroducing 'тества'. These are pre-existing committed state, NOT touched this run. NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-14-serie-a-format-otbori",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 7,
-    "stage": "Images"
+    "stage_index": null,
+    "stage": null
   }
 }
