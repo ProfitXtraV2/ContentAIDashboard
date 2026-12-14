@@ -7,12 +7,23 @@
   "run_url": "https://claude.ai/code/session_01AwuYFWFSoL4o1ejyiKep9S",
   "note": "daily run 2026-12-14 — throttled MAX_PER_RUN=1. Entry reconcile: 0 in-progress / 0 live CLAIMED / 0 live HANDOFF (all HANDOFF+in-progress grep hits are historical notes inside posted rows vk-0063, vk-0264..0271). Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 206/10. Selecting up to 1 new distinct guide topic.",
   "progress": {
-    "phase": "selecting",
+    "phase": "writing",
     "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "article_slug": "2026-12-14-serie-a-format-otbori",
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
