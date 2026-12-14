@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-13T06:58:48Z",
+  "generated_utc": "2026-12-14T06:46:58Z",
   "buffer": {
-    "count": 11,
+    "count": 12,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 5,
+    "drafted": 6,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -285,6 +285,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0012",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/zaben-dush-kak-se-izpolzva/",
+      "keywords_or_terms": "зъбен душ, орален душ, как се използва зъбен душ",
+      "volume": "6200",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-14",
+      "posted_date": "",
+      "folder": "2026-12-14-zaben-dush-kak-se-izpolzva",
+      "pr": "#448",
+      "gemini": "human 99",
+      "notes": "Backlog priority 3 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-14. Brand Gate 93/100 (PASS WITH FIXES); Gemini professional 99; 1,272 words, 8 FAQ, 9 sources, 14 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp (routine rule, see PR); waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -334,8 +357,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: зъбен душ 6,200 KD 0 (traffic potential 6,100); орален душ 700 KD 0 (same parent).",
-      "status": "open",
-      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: what a water flosser does and does not replace, how to use it, who benefits (braces, bridges, implants, gums). No brand or model names, no shop recommendations. Related: /pochistvane-na-zaben-kamak-i-polirane/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "status": "written",
+      "notes": "drafted 2026-12-14, PR #448, awaiting doctor review. group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: what a water flosser does and does not replace, how to use it, who benefits (braces, bridges, implants, gums). No brand or model names, no shop recommendations. Related: /pochistvane-na-zaben-kamak-i-polirane/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -661,6 +684,42 @@
       "opportunity": {
         "score": 70,
         "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/chuvstvitelni-zabi-kakvo-pomaga/",
+      "researched_keywords": "паста за чувствителни зъби, чувствителни зъби, гел за чувствителни зъби, чувствителни зъби домашно лечение",
+      "volume": "200",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "KD 0 symptoms cluster (200; fold-in: чувствителни зъби 100/0, гел за чувствителни зъби 70/0, чувствителни зъби домашно лечение 50/KD not returned, паста за зъби за чувствителни зъби 50/KD not returned, вода за уста за чувствителни зъби 40/KD not returned). Guide: causes of dentine sensitivity (exposed roots, enamel wear, gum recession, caries), desensitising toothpaste use, brushing habits, when sensitivity needs an examination. Not added: сенсодин / елгидиум / „най добрата паста“ rows (brand or product ranking). Must not repeat /saveti/chuvstvitelnost-sled-izbelvane/ (whitening only) and must not overlap backlog row 12 (паста за зъби). Related: /lechenie-na-karies/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "status": "candidate",
+      "date_researched": "2026-12-14",
+      "opportunity": {
+        "score": 50,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/schupen-zab-kakvo-da-pravite/",
+      "researched_keywords": "счупен зъб, счупен зъб до венеца, изграждане на счупен зъб, счупен зъб до корена, счупен корен на зъб симптоми",
+      "volume": "100",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "KD 0 practical-guide cluster (100; fold-in: счупен зъб до венеца 70/0, изграждане на счупен зъб 60/0, счупен зъб до корена 70/KD not returned, вертикално счупен зъб 40/KD not returned, счупен корен на зъб симптоми 40/KD not returned). Guide: what to do until the visit, when it is urgent (112 / emergency care elsewhere; the clinic has no emergency service), how a broken tooth is restored. Not added: изграждане на счупен (преден) зъб цена (price), съновник rows (non-dental). Related: /lechenie-na-karies/, /lechenie-na-pulpiti/.",
+      "status": "candidate",
+      "date_researched": "2026-12-14",
+      "opportunity": {
+        "score": 45,
+        "band": "Good",
         "winnable": true
       }
     }
