@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T07:43:52Z",
+  "generated_utc": "2026-12-15T23:05:15Z",
   "buffer": {
     "count": 206,
     "target": 10,
@@ -7528,10 +7528,8 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": 1,
-      "verify_samples": [
-        "[VERIFY: година и детайли на последното световно, сверка с volleyball.bg преди публикуване]"
-      ]
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
