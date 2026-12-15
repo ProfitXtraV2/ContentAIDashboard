@@ -5,10 +5,10 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSN9mVucgy7AG5DE8V",
-  "note": "daily run 2026-12-15",
+  "note": "daily run 2026-12-15: seeds млечни зъби + след почистване на зъбен камък researched (Ahrefs bg, 420 units); topic backlog row 4 електрическа четка за зъби",
   "progress": {
-    "phase": "research",
-    "article_slug": null,
+    "phase": "writing",
+    "article_slug": "elektricheska-chetka-za-zabi",
     "stages": [
       "Research",
       "Brief",
@@ -24,7 +24,7 @@
       "Gemini",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Research"
+    "stage_index": 1,
+    "stage": "Brief"
   }
 }
