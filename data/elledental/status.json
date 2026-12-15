@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-14T06:46:58Z",
+  "generated_utc": "2026-12-15T06:47:04Z",
   "buffer": {
-    "count": 12,
+    "count": 13,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 6,
+    "drafted": 7,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -308,6 +308,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0013",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/elektricheska-chetka-za-zabi/",
+      "keywords_or_terms": "електрическа четка за зъби, четка за зъби, електрическа или обикновена четка",
+      "volume": "3400",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-15",
+      "posted_date": "",
+      "folder": "2026-12-15-elektricheska-chetka-za-zabi",
+      "pr": "#450",
+      "gemini": "human 99",
+      "notes": "Backlog priority 4 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-15. Brand Gate 94/100 (PASS WITH FIXES); Gemini professional 99; 1,214 words, 8 FAQ, 8 sources, 13 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -375,8 +398,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: електрическа четка за зъби 3,400 KD 0 (TP 2,300); четка за зъби 1,000 KD 0.",
-      "status": "open",
-      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: powered vs manual (Cochrane CD002281), how to choose a head and how to brush, when to replace. No brand or model names. Related: /profilaktichni-pregledi/, /pochistvane-na-zaben-kamak-i-polirane/.",
+      "status": "written",
+      "notes": "drafted 2026-12-15, PR #450, awaiting doctor review. group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: powered vs manual (Cochrane CD002281), how to choose a head and how to brush, when to replace. No brand or model names. Related: /profilaktichni-pregledi/, /pochistvane-na-zaben-kamak-i-polirane/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -720,6 +743,42 @@
       "opportunity": {
         "score": 45,
         "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/smyana-na-mlechni-zabi/",
+      "researched_keywords": "млечни зъби, смяна на млечни зъби, млечни зъби брой, смяна на млечни зъби на 5 години, смяна на млечни зъби на 4 години, всички млечни зъби ли се сменят, млечни зъби корени",
+      "volume": "450",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 children's-teeth cluster (млечни зъби 450/0; fold-in: смяна на млечни зъби 100/0, млечни зъби брой 100/0, смяна на млечни зъби на 5 години 70/0, на 4 години 40/KD not returned, всички млечни зъби ли се сменят 30, млечни зъби корени 30). „кариес на млечни зъби“ 150/0 is NOT folded in: too close to „кариес при деца“, main term of /lechenie-na-karies-pri-deca/. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies-pri-deca/, /silanti/. Must not repeat /saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/ or the teething candidate (/saveti/niknene-na-zabi-pri-bebeta/).",
+      "status": "candidate",
+      "date_researched": "2026-12-15",
+      "opportunity": {
+        "score": 62,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/sled-pochistvane-na-zaben-kamak/",
+      "researched_keywords": "след почистване на зъбен камък, проблеми след почистване на зъбен камък, колко време не се яде след почистване на зъбен камък, жабурене след почистване на зъбен камък, може ли да се яде след почистване на зъбен камък",
+      "volume": "50",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small KD 0 after-treatment cluster (50/0; fold-in: проблеми след почистване на зъбен камък 50/KD not returned, колко време не се яде след почистване 40/0, жабурене след почистване 30, може ли да се яде след почистване 20, болки след почистване 10/0). Aftercare only; must not target „почистване на зъбен камък“, main term of /pochistvane-na-zaben-kamak-i-polirane/, and must not repeat /saveti/zaben-kamak-kak-se-obrazuva/. Related: /pochistvane-na-zaben-kamak-i-polirane/.",
+      "status": "candidate",
+      "date_researched": "2026-12-15",
+      "opportunity": {
+        "score": 42,
+        "band": "Moderate",
         "winnable": true
       }
     }

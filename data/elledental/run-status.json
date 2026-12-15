@@ -1,30 +1,16 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-15T06:13:47Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-15T06:47:10Z",
+  "articles_written": 1,
+  "prs_opened": [
+    450
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFSN9mVucgy7AG5DE8V",
-  "note": "daily run 2026-12-15: seeds млечни зъби + след почистване на зъбен камък researched (Ahrefs bg, 420 units); topic backlog row 4 електрическа четка за зъби",
+  "note": "daily run 2026-12-15: seeds млечни зъби + след почистване на зъбен камък researched with Ahrefs bg (420 units; 2 candidates: млечни зъби 450/KD 0, след почистване на зъбен камък 50/KD 0). Topic: backlog row 4 (open, priority 4, owner request) електрическа четка за зъби 3,400/KD 0 → /saveti/elektricheska-chetka-za-zabi/, PR #450. Brand Gate 94/100 PASS WITH FIXES; Gemini professional 99 (pass). 1,214 words, 8 FAQ, 8 sources, 13 clinical items, 1 SVG. AI draft, not medically reviewed; review stamp and prices left out per the routine's rules (conflict with repo rules of 2026-12-13, see PR). clinic.json now allows calls in pain outside hours vs author.md 'no emergency service': flagged. Drafts waiting for doctor review: 13.",
   "progress": {
-    "phase": "writing",
-    "article_slug": "elektricheska-chetka-za-zabi",
-    "stages": [
-      "Research",
-      "Brief",
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Professional edit",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Infographics",
-      "Verification",
-      "Gemini",
-      "PR"
-    ],
-    "stage_index": 12,
-    "stage": "PR"
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }
