@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-15T07:13:41Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-15T07:45:00Z",
+  "articles_written": 1,
+  "prs_opened": [
+    451
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFV52xs9asok8yVGbzt",
-  "note": "daily run 2026-12-15 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 genuine in-progress / 0 live CLAIMED / 0 unresolved HANDOFF (all grep hits are historical notes inside posted/drafted rows). Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 205/10. Selecting topic + keyword research in progress.",
+  "note": "daily run 2026-12-15 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 genuine in-progress / 0 live CLAIMED / 0 unresolved HANDOFF (all grep hits are historical notes inside posted/drafted rows). Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 205->206/10. WROTE 1 NEW guide vk-0363 „Волейбол — правила, точкуване и позиции за начинаещи\" (top open P0 backlog, owner-approved 2026-11-07). Evergreen sports rules guide (guides-only: 0 operator/НАП/affiliate; 0 current standings/results/fixtures/predictions). Ahrefs bg волейбол 17000/kd12 informational trend up WIN winnable (re-verified 2026-12-15; fold-in волейбол правила 100/kd0, волейбол позиции 70, правила на волейбола 10/kd0; волейбол днес schedule-intent omitted). Dedup vs queue (0 волейбол) + live sitemap (226 URL, 0 volleyball) clean; anti-cannibal distinct rules-guide sibling to тенис/НБА/биатлон. Facts EN Wikipedia (Volleyball) + FIVB 14.4.1 (block NOT counted as a team hit) + BTA: 2 отбора×6 играчи; терен 18×9 м, линия на атака 3 м; мрежа 2,43 мъже/2,24 жени; ралийна система 1999 (задълж. 2000); best-of-5 до 3 гейма; геймове 1–4 до 25 (преднина 2); 5-и до 15 (преднина 2), смяна при 8; макс 3 докосвания (блокът не се брои); ротация по часовниковата стрелка, зона 1; 6 позиции + либеро (само задна линия, не блокира/атакува над мрежата, по FIVB не сервира); BG сребро Москва 1980 + световно 1970 (домакин) + бронз 1949/52/86/2006; световно 2025 [VERIFY]. Gate PASS 94/100. Gemini Step-7 keep-best humaniser pass 1 „Likely human-written 85%\" HL85 PASS (initial HL25; 1/2 passes). Step-8 img:2 — infographic voleybol-pravila-v-chisla.svg (числа 1:1 от 05b, неутрална палитра 0 лога/лица, Chromium render clean 0 overflow) + decorative hero voleybol-teren-hero.webp (7KB gemini-3-pro-image, мрежа+топка, 0 лога/лица/текст); image review p1 100/100 PASS 0 integrity, best 100. ~1000 думи, 1 surviving [VERIFY] (2025 Worlds detail), 8 LIVE internal links (0 affiliate, 0 оператори). PR #451 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Board: queue vk-0363 drafted (human 85, PR #451, img:2 best 100), backlog „Волейбол\" → written; dashboard buffer 206/10. Keyword research LIGHT pass (throttled; monthly full pass 2026-12-01; Ahrefs bg ~200k units, 420 used): next open P0 heads re-verified 2026-12-15 — БАСКЕТБОЛ 5900/kd22 (next pick), ШАМПИОНСКА ЛИГА 49000/kd13 (kd 1→13, high-value), ботев пловдив 29000/kd21, бенфика 2300/kd2, левандовски 1900/kd3, монополи 2700/kd0, славия софия 500/kd17 — all winnable. Backlog metrics updated for баскетбол + шампионска лига. Research bank not churned (backlog still deep; throttled run). NV Casino P5-P14 rows stay open with blocked notes (operator source pack / guides-only scope). FEED: build_feed refreshed; only index.json generated_utc changed (vk-0363 is drafted not approved → nothing newly approved to expose). HUMAN ACTION (standing, repeat from prior runs): the LIVE feed still carries the forbidden author bio 'Георги Тодоров тества ... от 2024 г.' in ~10 already-approved published articles — author.md Tier 3 forbids тества/тестер. Fix the author bio on those content branches to the canonical bio ('автор на ревюта ... проверява и оценява') and fix the nightly job that reintroduces 'тества'. Pre-existing committed state, NOT touched this run. NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-15-voleybol-pravila",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 7,
-    "stage": "Images"
+    "stage_index": null,
+    "stage": null
   }
 }

@@ -2815,6 +2815,24 @@
 },
 "trend": "flat"
 },
+"bg|ботев пловдив": {
+"fetched": "2026-12-15",
+"row": {
+"cpc": 2,
+"difficulty": 21,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": true,
+"navigational": true,
+"transactional": true
+},
+"keyword": "ботев пловдив",
+"volume": 29000
+},
+"trend": "flat"
+},
 "bg|бридж правила": {
 "fetched": "2026-10-27",
 "row": {
@@ -2922,6 +2940,46 @@
 "volume": 17000
 },
 "trend": "up"
+},
+"bg|волейбол позиции": {
+"fetched": "2026-12-15",
+"row": {
+"cpc": null,
+"difficulty": null,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "волейбол позиции",
+"volume": 70
+},
+"trend": "down"
+},
+"bg|волейбол правила": {
+"fetched": "2026-12-15",
+"row": {
+"cpc": 4,
+"difficulty": 0,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "волейбол правила",
+"volume": 100
+},
+"trend": "up"
+},
+"bg|волейбол точкуване": {
+"fetched": "2026-12-15",
+"row": {}
 },
 "bg|гейтс ъф олимпус": {
 "fetched": "2026-11-20",
@@ -3805,6 +3863,24 @@
 },
 "trend": "down"
 },
+"bg|левандовски": {
+"fetched": "2026-12-15",
+"row": {
+"cpc": null,
+"difficulty": 3,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "левандовски",
+"volume": 1900
+},
+"trend": "up"
+},
 "bg|лига европа": {
 "fetched": "2026-10-30",
 "row": {
@@ -4275,6 +4351,24 @@
 "fetched": "2026-10-26",
 "row": {}
 },
+"bg|правила на волейбола": {
+"fetched": "2026-12-15",
+"row": {
+"cpc": 2,
+"difficulty": 0,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "правила на волейбола",
+"volume": 10
+},
+"trend": "up"
+},
 "bg|проверка на фиш": {
 "fetched": "2026-10-27",
 "row": {
@@ -4552,6 +4646,24 @@
 "bg|скрч карти": {
 "fetched": "2026-11-17",
 "row": {}
+},
+"bg|славия софия": {
+"fetched": "2026-12-15",
+"row": {
+"cpc": 40,
+"difficulty": 17,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "славия софия",
+"volume": 500
+},
+"trend": "flat"
 },
 "bg|слот игри": {
 "fetched": "2026-11-16",
