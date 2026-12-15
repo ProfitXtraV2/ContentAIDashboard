@@ -7,10 +7,10 @@
   "run_url": "https://claude.ai/code/session_01AwuYFV52xs9asok8yVGbzt",
   "note": "daily run 2026-12-15 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 genuine in-progress / 0 live CLAIMED / 0 unresolved HANDOFF (all grep hits are historical notes inside posted/drafted rows). Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 205/10. Selecting topic + keyword research in progress.",
   "progress": {
-    "phase": "setup",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-15-voleybol-pravila",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
