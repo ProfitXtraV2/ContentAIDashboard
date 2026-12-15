@@ -1,16 +1,30 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-14T06:14:08Z",
-  "run_finished_utc": "2026-12-14T06:47:05Z",
-  "articles_written": 1,
-  "prs_opened": [
-    448
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFVK4K8QxmKf5gxdeMt",
-  "note": "daily run 2026-12-14: seeds чувствителни зъби + счупен зъб researched with Ahrefs bg (420 units; 2 candidates: паста за чувствителни зъби 200/KD 0, счупен зъб 100/KD 0). Topic: backlog row 3 (open, priority 3, owner request) зъбен душ 6,200/KD 0 → /saveti/zaben-dush-kak-se-izpolzva/, PR #448. Brand Gate 93/100 PASS WITH FIXES; Gemini professional 99 (pass). 1,272 words, 8 FAQ, 9 sources, 14 clinical items, 1 SVG. AI draft, not medically reviewed; review stamp and prices left out per the routine's rules (conflicts with repo rules of 2026-12-13, see PR). Drafts waiting for doctor review: 12.",
+  "state": "running",
+  "run_started_utc": "2026-12-15T06:13:47Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFSN9mVucgy7AG5DE8V",
+  "note": "daily run 2026-12-15",
   "progress": {
-    "phase": "done",
-    "stage": null,
-    "stage_index": null
+    "phase": "research",
+    "article_slug": null,
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Research"
   }
 }
