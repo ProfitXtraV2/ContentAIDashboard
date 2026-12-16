@@ -5,14 +5,25 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFTpEgVJQEEmANZVMZf",
-  "note": "daily run 2026-12-16 — started; reconciling leftovers (0 in-progress/HANDOFF/CLAIMED), monthly SEO review 2026-12 already done (not due), selecting topics",
+  "note": "daily run 2026-12-16 — reconcile clean (0 in-progress/HANDOFF/CLAIMED); monthly SEO review 2026-12 done (not due); selected vk-0364 Баскетбол (top open P0 backlog, 5900/kd22 WIN). Writing.",
   "progress": {
-    "phase": "setup",
-    "article_index": null,
+    "phase": "writing",
+    "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "article_slug": "2026-12-16-basketbol-pravila",
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
