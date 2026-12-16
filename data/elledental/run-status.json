@@ -1,30 +1,16 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-16T06:13:53Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-16T06:55:00Z",
+  "articles_written": 1,
+  "prs_opened": [
+    452
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFSie4Dmz2zxMH4knzw",
-  "note": "daily run 2026-12-16",
+  "note": "daily run 2026-12-16: seeds подут венец + почистване на езика researched with Ahrefs bg (420 units; 2 candidates: подут венец около зъб 250/KD 0, почистване на езика 60/KD 0). Topic: backlog row 5 (open, priority 5, owner request) брекети 3,000/KD 0 → /saveti/breketi-ili-alajneri/, PR #452. Brand Gate 90/100 PASS WITH FIXES; Gemini professional 100 (pass). 1,492 words, 8 FAQ, 10 sources, 19 clinical items, 1 SVG. AI draft, not medically reviewed; review stamp and prices left out per the routine's rules. Open question for the clinic: does it place braces or refer. clinic.json outside-hours line still conflicts with author.md 'no emergency service': flagged. Drafts waiting for doctor review: 14.",
   "progress": {
-    "phase": "writing",
-    "article_slug": "breketi-ili-alajneri",
-    "stages": [
-      "Research",
-      "Brief",
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Professional edit",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Infographics",
-      "Verification",
-      "Gemini",
-      "PR"
-    ],
-    "stage_index": 12,
-    "stage": "PR"
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }

@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-15T06:47:04Z",
+  "generated_utc": "2026-12-16T06:54:55Z",
   "buffer": {
-    "count": 13,
+    "count": 14,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 7,
+    "drafted": 8,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -331,6 +331,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0014",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/breketi-ili-alajneri/",
+      "keywords_or_terms": "брекети, брекети или алайнери, невидими брекети, керамични брекети",
+      "volume": "3000",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-16",
+      "posted_date": "",
+      "folder": "2026-12-16-breketi-ili-alajneri",
+      "pr": "#452",
+      "gemini": "human 100",
+      "notes": "Backlog priority 5 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-16. Brand Gate 90/100 (PASS WITH FIXES); Gemini professional 100; 1,492 words, 8 FAQ, 10 sources, 19 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open question: does the clinic place braces or refer; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -416,8 +439,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: брекети 3,000 KD 0 (TP 450); керамични брекети 150 KD 0; криви зъби 250 KD 0.",
-      "status": "open",
-      "notes": "group: Orthodontics. Owner request 2026-12-11 (high-volume topics). Comparison guide: fixed braces vs aligners, who suits which. Do NOT say the clinic places braces unless the doctors confirm it (open question); no prices. Must not target „алайнери“, the main term of /ortodontsko-lechenie-s-alajneri/, and must not repeat /saveti/parvite-dni-s-alajneri/. Related: /ortodontsko-lechenie-s-alajneri/.",
+      "status": "written",
+      "notes": "drafted 2026-12-16, PR #452, awaiting doctor review. group: Orthodontics. Owner request 2026-12-11 (high-volume topics). Comparison guide: fixed braces vs aligners, who suits which. Do NOT say the clinic places braces unless the doctors confirm it (open question); no prices. Must not target „алайнери“, the main term of /ortodontsko-lechenie-s-alajneri/, and must not repeat /saveti/parvite-dni-s-alajneri/. Related: /ortodontsko-lechenie-s-alajneri/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -778,6 +801,42 @@
       "date_researched": "2026-12-15",
       "opportunity": {
         "score": 42,
+        "band": "Moderate",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/podut-venec-prichini/",
+      "researched_keywords": "подут венец около зъб, подут венец, подут венец лечение, подут венец от външната страна, гаргара при подут венец, подут венец домашно лечение",
+      "volume": "250",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 symptoms cluster (подут венец около зъб 250/0; fold-in: подут венец 150/0, подут венец лечение 80/0, подут венец от външната страна 70/KD not returned, гаргара при подут венец 60/0, подут венец домашно лечение 50/0). Guide: common dental causes (gingivitis, a trapped food particle, an erupting wisdom tooth, an abscess), what to do until the visit, when swelling is urgent (spreading swelling, fever, trouble swallowing or breathing: 112). Not added: лекарство за подут венец 200/0 and антибиотик за подут венец 70/0 (medication advice); подут венец мъдрец 100/0 and подут венец бебе 50 are covered by /saveti/madrec-koga-se-vadi/ and the teething candidate. Related: /diagnostika-i-lechenie-na-gingivit-i-parodontit/, /lechenie-na-peridontiti/.",
+      "status": "candidate",
+      "date_researched": "2026-12-16",
+      "opportunity": {
+        "score": 52,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/pochistvane-na-ezika/",
+      "researched_keywords": "почистване на езика, почистване на езика от налепи, уред за почистване на езика, почистване на езика със сода",
+      "volume": "60",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small KD 0 everyday-hygiene cluster (почистване на езика 60/0; fold-in: почистване на езика от налепи 30/KD not returned, уред за почистване на езика 20/0, почистване на езика със сода 20/0). Close to the лош дъх candidate (/saveti/losh-dah-v-ustata-prichini/): better as a fold-in there if that article is written first. Not added: препарат за почистване на езика (product). Related: /profilaktichni-pregledi/, /pochistvane-na-zaben-kamak-i-polirane/.",
+      "status": "candidate",
+      "date_researched": "2026-12-16",
+      "opportunity": {
+        "score": 43,
         "band": "Moderate",
         "winnable": true
       }
