@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T07:37:16Z",
+  "generated_utc": "2026-12-16T13:25:14Z",
   "buffer": {
     "count": 205,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 201,
-    "approved": 4,
+    "drafted": 198,
+    "approved": 7,
     "posted": 158,
     "failed": 1
   },
@@ -7464,7 +7464,7 @@
     },
     {
       "id": "vk-0361",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Манчестър Юнайтед — история, трофеи, стадион и легенди на клуба",
       "keywords_or_terms": "манчестър юнайтед, манчестър юнайтед история, олд трафорд",
@@ -7487,7 +7487,7 @@
     },
     {
       "id": "vk-0362",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Серия А — формат, отбори и как работи италианското първенство",
       "keywords_or_terms": "серия а, серия а отбори, калчо, италианска серия а",
@@ -7510,7 +7510,7 @@
     },
     {
       "id": "vk-0363",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Волейбол — правила, точкуване и позиции за начинаещи",
       "keywords_or_terms": "волейбол, волейбол правила, волейбол точкуване, волейбол позиции",
