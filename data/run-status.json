@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-16T07:14:32Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-16T07:37:55Z",
+  "articles_written": 1,
+  "prs_opened": [
+    453
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFTpEgVJQEEmANZVMZf",
-  "note": "daily run 2026-12-16 — reconcile clean (0 in-progress/HANDOFF/CLAIMED); monthly SEO review 2026-12 done (not due); selected vk-0364 Баскетбол (top open P0 backlog, 5900/kd22 WIN). Writing.",
+  "note": "daily run 2026-12-16 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 live CLAIMED rows. Monthly SEO review 2026-12 already done (full pass 2026-12-01), not due. Buffer 204->205/10. WROTE 1 NEW guide vk-0364 „Баскетбол — правила, точкуване и позиции за начинаещи\" (top open P0 backlog, owner-approved 2026-11-07). Evergreen sports rules guide (guides-only: 0 operator/НАП/affiliate; 0 current standings/results/fixtures/predictions). Ahrefs bg баскетбол 5900/kd22 informational flat WIN winnable (re-verified 2026-12-15). Dedup vs queue (0 basketball-rules rows; only vk-0327 НБА league) + live sitemap (228 URL, only /blog/nba/) clean; anti-cannibal distinct game-rules pillar vs НБА league-format. Facts EN Wikipedia (Basketball / Rules of basketball / Bulgaria women's NT) + FIBA Official Rules 2024/2026: 5 играчи/отбор (10 на терена); кош 3,05 м; терен 28×15 м; точки 1/2/3; тройна линия 6,75 м ФИБА (НБА 7,24 м); 4×10 мин + продължение 5 мин; shot clock 24 сек (14 reset); 8 сек предно поле; 3 сек ракета; 5 сек; 5 лични фала→напуска (НБА 6); отборен бонус от 5-ия фал; позиции 1–5 + безпозиционен тренд; Нейсмит 1891/13 правила; BG жени сребро Москва 1980 + бронз Монреал 1976 + евро титла 1958. Gate PASS 95/100 0-crit. Gemini Step-7 keep-best humaniser pass 1 „Highly likely human-written 90%\" HL90 PASS (initial HL25; 1 of 2 passes). Step-8 img:2 — infographic basketbol-pravila-v-chisla.svg (числа 1:1 от 05b, неутрална палитра 0 лога/лица, Chromium render clean 0 overflow) + decorative hero basketbol-igrishte-hero.webp (9.5KB gemini-3-pro-image, кош+табло+мрежа, 0 лога/лица/текст); image review p1 65 (hero geometry) → hero regenerated → p2 100/100 PASS 0 integrity, best 100. ~1000 думи, 0 surviving [VERIFY], 8 LIVE internal links. PR #453 open; not subscribed (scheduled autopilot ends cleanly; human owns review/merge). Board: queue vk-0364 drafted (human 90, PR #453, img:2 best 100), backlog „Баскетбол\" → written; dashboard buffer 205/10. Keyword research LIGHT pass (throttled; Ahrefs bg reachable): re-verified баскетбол 5900/kd22, бенфика 2300/kd2, роберт левандовски 1200/kd0, монополи 2700/kd0 (up from 2300, backlog metric updated), шампионска лига 49000/kd13 — all winnable; research bank not churned (backlog still deep, 17 open rows). FIX: 00-brief.md was mis-committed to main earlier this run (518a251, pushed) — removed from main this commit (git rm) and placed on the PR branch where article content belongs; no other article files reached main. HUMAN ACTION (standing, repeat): the LIVE feed still carries the forbidden author bio 'Георги Тодоров тества ...' in ~10 approved published articles — author.md Tier 3 forbids тества/тестер; fix on content branches + the nightly job that reintroduces it. Pre-existing committed state, NOT touched this run. NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-16-basketbol-pravila",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }
