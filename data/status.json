@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T13:25:14Z",
+  "generated_utc": "2026-12-16T13:28:40Z",
   "buffer": {
     "count": 205,
     "target": 10,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 198,
-    "approved": 7,
+    "drafted": 188,
+    "approved": 17,
     "posted": 158,
     "failed": 1
   },
@@ -2267,7 +2267,7 @@
     },
     {
       "id": "vk-0110",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Novomatic: профил на доставчика, механики и топ слотове",
       "keywords_or_terms": "novomatic, новоматик, novomatic слотове, greentube",
@@ -2359,7 +2359,7 @@
     },
     {
       "id": "vk-0114",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Gold Party (Pragmatic): RTP, Hold-and-Spin и как се играе",
       "keywords_or_terms": "gold party, gold party pragmatic, gold party rtp",
@@ -2378,7 +2378,7 @@
     },
     {
       "id": "vk-0115",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Le Pharaoh (Hacksaw Gaming): RTP, механики и как се играе",
       "keywords_or_terms": "le pharaoh, le pharaoh hacksaw, le pharaoh rtp",
@@ -2416,7 +2416,7 @@
     },
     {
       "id": "vk-0117",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Thunderkick: профил на доставчика, механики и топ слотове",
       "keywords_or_terms": "thunderkick, тъндъркик, thunderkick слотове",
@@ -2435,7 +2435,7 @@
     },
     {
       "id": "vk-0118",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Wisdom of Athena (Pragmatic): RTP, множители и как се играе",
       "keywords_or_terms": "wisdom of athena, уиздъм ъв атина, pragmatic wisdom of athena",
@@ -2786,7 +2786,7 @@
     },
     {
       "id": "vk-0135",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Clover Chance (EGT Digital): как работи мистерия джакпотът",
       "keywords_or_terms": "clover chance, кловър чанс, egt clover chance, clover chance джакпот",
@@ -5686,7 +5686,7 @@
     },
     {
       "id": "vk-0284",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Казина в България — как работят наземните казина и какво изисква законът",
       "keywords_or_terms": "наземно казино, казино в българия, игрално казино закон",
@@ -6226,7 +6226,7 @@
     },
     {
       "id": "vk-0307",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Казино речник: значение на RTP, волатилност, превъртане и други термини",
       "keywords_or_terms": "казино термини, казино речник, какво означава превъртане на бонус, какво е RTP, волатилност слот значение, какво е wager",
@@ -7441,7 +7441,7 @@
     },
     {
       "id": "vk-0360",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Роналдиньо — кариера, рекорди, трофеи и стил на игра",
       "keywords_or_terms": "роналдиньо, роналдиньо кариера",
@@ -7533,7 +7533,7 @@
     },
     {
       "id": "vk-0364",
-      "status": "drafted",
+      "status": "approved",
       "type": "guide",
       "query": "Баскетбол — правила, точкуване и позиции за начинаещи",
       "keywords_or_terms": "баскетбол, баскетбол правила, правила на баскетбола, точкуване баскетбол, позиции в баскетбола",
