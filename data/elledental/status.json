@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-16T06:54:55Z",
+  "generated_utc": "2026-12-19T07:00:18Z",
   "buffer": {
-    "count": 14,
+    "count": 15,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 8,
+    "drafted": 9,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -354,6 +354,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0015",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/rak-na-ezika-priznaci/",
+      "keywords_or_terms": "рак на езика, рак на устната кухина, левкоплакия",
+      "volume": "2000",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-19",
+      "posted_date": "",
+      "folder": "2026-12-19-rak-na-ezika-priznaci",
+      "pr": "#454",
+      "gemini": "human 100",
+      "notes": "Backlog priority 6 (owner request 2026-12-11, high-volume topics; SENSITIVE). Scheduled daily run 2026-12-19. Brand Gate 92/100 (PASS WITH FIXES, 86 before fixes); Gemini check 1 professional 5 → edit pass 1 → check 2 professional 100; ~1,320–1,380 words, 8 FAQ, 13 sources, 23 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: 2- vs 3-week threshold, clinic referral route, examination steps; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -457,8 +480,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: рак на езика 2,000 KD 0 (TP 500); левкоплакия 500 KD 0; рак на устната кухина 300 KD 0.",
-      "status": "open",
-      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). SENSITIVE: early signs in the mouth that should be shown to a dentist or doctor (a sore or patch that does not heal in about 2–3 weeks, per NHS/WHO), what the dentist checks at an examination. No diagnosis from symptoms, no photos, no survival statistics, no treatment advice; the clinic examines and refers. Related: /profilaktichni-pregledi/.",
+      "status": "written",
+      "notes": "drafted 2026-12-19, PR #454, awaiting doctor review. group: Prevention. Owner request 2026-12-11 (high-volume topics). SENSITIVE: early signs in the mouth that should be shown to a dentist or doctor (a sore or patch that does not heal in about 2–3 weeks, per NHS/WHO), what the dentist checks at an examination. No diagnosis from symptoms, no photos, no survival statistics, no treatment advice; the clinic examines and refers. Related: /profilaktichni-pregledi/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -838,6 +861,24 @@
       "opportunity": {
         "score": 43,
         "band": "Moderate",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/skartsane-sas-zabi/",
+      "researched_keywords": "скърцане със зъби, скърцане със зъби при деца, скърцане със зъби насън, нощно скърцане със зъби при деца, скърцане със зъби при възрастни",
+      "volume": "150",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 symptoms cluster (150; fold-in: скърцане със зъби при деца 100/0, скърцане със зъби насън 80/0, скърцане със зъби дете 70/KD not returned, скърцане със зъби по време на сън 60/KD not returned, нощно скърцане със зъби при деца 50/0, скърцане със зъби при възрастни 40/0). Not a keyword-map main term; related pages mention bruxism (/zabni-koroni/, /faseti/, /bonding/). „глисти скърцане със зъби“ 40/0 not added (non-dental myth/illness). Never link from /botulinov-toksin/ (bruxism banned there).",
+      "status": "candidate",
+      "date_researched": "2026-12-19",
+      "opportunity": {
+        "score": 48,
+        "band": "Good",
         "winnable": true
       }
     }
