@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T07:38:28Z",
+  "generated_utc": "2026-12-19T23:11:55Z",
   "buffer": {
     "count": 204,
     "target": 10,
@@ -7567,17 +7567,15 @@
       "posted_date": "",
       "folder": "2026-12-19-slavia-sofia-istoriya",
       "pr": "#455",
-      "gemini": "ai 65",
-      "notes": "daily run 2026-12-19 (throttled MAX_PER_RUN=1) top open P0 backlog pick (owner-approved 2026-11-07 BG-football sweep). Evergreen club profile; guides-only (0 operator/НАП/affiliate; 0 current standings/results/fixtures/transfers/odds/predictions). Ahrefs bg славия софия 500/kd17 informational WIN winnable (Ahrefs re-verify 2026-12-19; was kd12 on 2026-11-15). Dedup vs queue (0 славия rows) + live sitemap (230 URL, 0 slavia) clean; anti-cannibal distinct club-profile pillar (CSKA София/CSKA 1948 профили + Левски-ЦСКА дерби съществуват; Славия профил липсваше). Facts EN Wikipedia (PFC Slavia Sofia + Stadion Aleksandar Shalamanov) + WebSearch 2026-12-19. Key numbers: основана 10.04.1913 (пръв председател Димитър Благоев „Палю“; пръв мач 11.08.1913 1:0 над „Савата“); най-старият спортен клуб в София; изцяло бели екипи от 1924; 7 титли (1928/1930/1936/1938-39/1941/1943/1995-96); 8 купи (1952/1962-63/1963-64/1965-66/1974-75/1979-80/1995-96/2017-18, последна срещу Левски на Нац. стадион след дузпи); КНК полуфинал 1966-67, четвъртфинал 1980-81; Балканска купа 1986 и 1988; рекорди Андрей Желязков 338 мача/136 гола; стадион „Славия“ 1958-2021 → „Александър Шаламанов“ (обявено 26.10.2021, ден след смъртта му 25.10.2021; роден 1941); капацитет ~25 000 [VERIFY]. Gate PASS 95/100 0-crit. Gemini Step-7 keep-best: initial HL15 → pass1 HL35 (best) → pass2 HL15 (non-monotonic), MAX_GEMINI_PASSES reached, kept pass1; gemini=ai 65 (<80, human owns Step-6). Step-8 img:2 — infographic slavia-sofia-v-chisla.svg (числа 1:1 от 05b, без [VERIFY]-капацитета, Chromium render clean 0 overlap, неутрална палитра 0 лога/лица) + decorative hero slavia-sofia-futbol-hero.webp (7.8KB gemini-3-pro-image, геом. мотив над силует на стадион, 0 лога/лица/текст/хора); image review p1 75 (SVG alignment) → hand-fix → p2 95/100 PASS 0 integrity, best 95. ~604 думи body, 1 surviving [VERIFY] (капацитет), 9 LIVE internal links (0 affiliate, 0 оператори). PR #455 open; review request to GTodorov9 not auto-assignable (non-fatal, PR visible in owner list); not subscribed (scheduled autopilot ends cleanly; human owns review/merge).",
+      "gemini": "human 85",
+      "notes": "daily run 2026-12-19 (throttled MAX_PER_RUN=1) top open P0 backlog pick (owner-approved 2026-11-07 BG-football sweep). Evergreen club profile; guides-only (0 operator/НАП/affiliate; 0 current standings/results/fixtures/transfers/odds/predictions). Ahrefs bg славия софия 500/kd17 informational WIN winnable (Ahrefs re-verify 2026-12-19; was kd12 on 2026-11-15). Dedup vs queue (0 славия rows) + live sitemap (230 URL, 0 slavia) clean; anti-cannibal distinct club-profile pillar (CSKA София/CSKA 1948 профили + Левски-ЦСКА дерби съществуват; Славия профил липсваше). Facts EN Wikipedia (PFC Slavia Sofia + Stadion Aleksandar Shalamanov) + WebSearch 2026-12-19. Key numbers: основана 10.04.1913 (пръв председател Димитър Благоев „Палю“; пръв мач 11.08.1913 1:0 над „Савата“); най-старият спортен клуб в София; изцяло бели екипи от 1924; 7 титли (1928/1930/1936/1938-39/1941/1943/1995-96); 8 купи (1952/1962-63/1963-64/1965-66/1974-75/1979-80/1995-96/2017-18, последна срещу Левски на Нац. стадион след дузпи); КНК полуфинал 1966-67, четвъртфинал 1980-81; Балканска купа 1986 и 1988; рекорди Андрей Желязков 338 мача/136 гола; стадион „Славия“ 1958-2021 → „Александър Шаламанов“ (обявено 26.10.2021, ден след смъртта му 25.10.2021; роден 1941); капацитет ~25 000 [VERIFY]. Gate PASS 95/100 0-crit. Gemini Step-7 keep-best: initial HL15 → pass1 HL35 (best) → pass2 HL15 (non-monotonic), MAX_GEMINI_PASSES reached, kept pass1; gemini=ai 65 (<80, human owns Step-6). Step-8 img:2 — infographic slavia-sofia-v-chisla.svg (числа 1:1 от 05b, без [VERIFY]-капацитета, Chromium render clean 0 overlap, неутрална палитра 0 лога/лица) + decorative hero slavia-sofia-futbol-hero.webp (7.8KB gemini-3-pro-image, геом. мотив над силует на стадион, 0 лога/лица/текст/хора); image review p1 75 (SVG alignment) → hand-fix → p2 95/100 PASS 0 integrity, best 95. ~604 думи body, 1 surviving [VERIFY] (капацитет), 9 LIVE internal links (0 affiliate, 0 оператори). PR #455 open; review request to GTodorov9 not auto-assignable (non-fatal, PR visible in owner list); not subscribed (scheduled autopilot ends cleanly; human owns review/merge). · nightly 2026-12-19: JOB-A flag resolved — [VERIFY] stadium capacity removed (кept hedged ~25 000, public fact EN Wikipedia 25 556/TheSportsDB 25 000); JOB-B humanised historical/bio sections (RG+footer untouched), Gemini ai 65→human 85 in 3 passes (65→75→80→85 keep-best); 0 blocking markers, all facts/dates/9 links preserved",
       "opportunity": {
         "score": 58,
         "band": "Good",
         "winnable": true
       },
-      "verify_flags": 1,
-      "verify_samples": [
-        "[VERIFY]"
-      ]
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
