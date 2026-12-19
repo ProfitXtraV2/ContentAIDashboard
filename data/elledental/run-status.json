@@ -5,6 +5,26 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFTU8xpewNZHNckMhyy",
-  "note": "daily run 2026-12-19",
-  "progress": {"phase": "research", "stage": "Pre-flight", "stage_index": null}
+  "note": "daily run 2026-12-19: seeds скърцане със зъби + коронка или пломба researched (Ahrefs bg, 402 units incl. SERP). Topic: backlog row 6 рак на езика → /saveti/rak-na-ezika-priznaci/.",
+  "progress": {
+    "phase": "writing",
+    "article_slug": "rak-na-ezika-priznaci",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
+  }
 }
