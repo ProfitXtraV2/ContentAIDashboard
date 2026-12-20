@@ -109,6 +109,13 @@ button:disabled { opacity: .45; cursor: default; }
   var result = document.getElementById('result');
   var buttons = box.querySelectorAll('button');
   function lock(on) { for (var i = 0; i < buttons.length; i++) buttons[i].disabled = on; }
+  // The page is rebuilt a minute or two after a decision, and browsers cache it for a while:
+  // until then, remember the decision here so a refresh does not offer the buttons again.
+  var DONE = 'elle-review-done-' + folder;
+  try {
+    var done = JSON.parse(localStorage.getItem(DONE) || 'null');
+    if (done && Date.now() - done.at < 86400000) { lock(true); result.textContent = done.message; return; }
+  } catch (e) {}
   if (!key || !endpoint) {
     lock(true);
     result.textContent = endpoint ? 'За да одобрите, отворете страницата от личния си линк.' : 'Одобрението все още не е включено.';
@@ -123,7 +130,8 @@ button:disabled { opacity: .45; cursor: default; }
       .then(function (r) { return r.json(); })
       .then(function (d) {
         result.textContent = d.message || (d.ok ? 'Готово.' : 'Грешка.');
-        if (!d.ok) lock(false);
+        if (!d.ok) { lock(false); return; }
+        try { localStorage.setItem(DONE, JSON.stringify({ at: Date.now(), message: d.message || 'Решението е записано.' })); } catch (e) {}
       })
       .catch(function () { result.textContent = 'Няма връзка. Опитайте пак след малко.'; lock(false); });
   }
