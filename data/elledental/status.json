@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T19:19:13Z",
+  "generated_utc": "2026-12-20T20:04:33Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 9,
-    "approved": 7,
+    "drafted": 8,
+    "approved": 8,
     "posted": 0,
     "failed": 0
   },
@@ -282,8 +282,8 @@
       "posted_date": "",
       "folder": "2026-12-13-madrec-koga-se-vadi",
       "pr": "#445",
-      "gemini": "human 95",
-      "notes": "Backlog priority 2 (owner request 2026-12-11). Scheduled daily run 2026-12-13. Brand Gate pass 2 91/100 (pass 1 FAIL 79 fixed upstream); Gemini professional 95; 1,326 words, 8 FAQ, 3 sources, 10 clinical items, 1 SVG. AI draft, not medically reviewed; waits for doctor review.",
+      "gemini": "human 98",
+      "notes": "Backlog priority 2 (owner request 2026-12-11). Scheduled daily run 2026-12-13. Brand Gate pass 2 91/100 (pass 1 FAIL 79 fixed upstream); Gemini professional 95; 1,326 words, 8 FAQ, 3 sources, 10 clinical items, 1 SVG. AI draft, not medically reviewed; waits for doctor review. Doctor remark 2026-12-20 („искам малко по-дълъг текст“): lengthened on the PR branch to 1,497 body words (cap 1,500), Gate pass 3 93/100, Gemini 98, 28 facts, 10 clinical items; waits for her re-review.",
       "opportunity": {
         "score": 90,
         "band": "Strong",
@@ -294,7 +294,7 @@
     },
     {
       "id": "ed-0012",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/zaben-dush-kak-se-izpolzva/",
       "keywords_or_terms": "зъбен душ, орален душ, как се използва зъбен душ",
@@ -312,8 +312,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 49,
+      "verify_samples": [
+        "[VERIFY: handheld device that sprays streams of water in steady pulses at teeth and gums; also called oral irrigator — https://www.mouthhealthy.org/all-topics-a",
+        "[VERIFY: water removes food from between teeth; interdental cleaners incl. water flossers clean along the gumline — https://www.mouthhealthy.org/all-topics-a-z/",
+        "[VERIFY: tartar can only be removed through cleaning performed by a dental professional — https://www.ada.org/resources/ada-library/oral-health-topics/floss]",
+        "[VERIFY: toothbrushing can remove plaque on the facial and lingual/palatal surfaces; difficult for toothbrushes to reach interdental areas — https://www.cochran",
+        "[VERIFY: toothbrush bristles alone cannot clean effectively between these tight spaces — https://www.ada.org/resources/ada-library/oral-health-topics/floss]"
+      ]
     },
     {
       "id": "ed-0013",
