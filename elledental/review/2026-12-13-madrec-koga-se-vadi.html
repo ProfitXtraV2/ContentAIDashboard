@@ -161,7 +161,7 @@ button:disabled { opacity: .45; cursor: default; }
 <h2>Често задавани въпроси</h2><details><summary>Трябва ли да се вади мъдрец, който не боли?</summary><p>Мъдрец, който не причинява оплаквания и не е засегнат от заболяване, не винаги се изважда и може да се наблюдава при редовните прегледи. Изваждане се обсъжда, когато зъбът създава проблем като кариес, киста или абсцес, а решението взема лекарят след преглед.</p></details><details><summary>Как да разбера, че ми никне мъдрец?</summary><p>Когато мъдрецът няма място да пробие изцяло, могат да се появят болка или подуване на венеца в дъното на устата, лош дъх, неприятен вкус и болка в челюстта. Понякога устата се отваря трудно или се подуват лимфните възли на шията. Диагнозата поставя лекарят след преглед.</p></details><details><summary>Как да облекча болката от мъдрец до прегледа?</summary><p>Свържете се със зъболекар и запишете час за преглед. Дотогава можете да приемете обезболяващо, препоръчано от лекар или фармацевт, и внимателно да изплаквате устата с топла солена вода. Ако лицето или гърлото отича все повече, подуването затруднява дишането или преглъщането или имате висока температура, незабавно позвънете на 112.</p></details><details><summary>Какво означава възпален мъдрец?</summary><p>Обикновено това е перикоронарит, тоест възпаление на венеца около частично пробил зъб, най-често мъдрец. Около зъба се задържат храна и плака, венецът става възпален и болезнен и може да се появи неприятна миризма от устата.</p></details><details><summary>Защо мъдрецът не може да поникне?</summary><p>Челюстта може да е твърде малка, а зъбът може да се завърти, наклони или измести, докато пробива. Тогава съседният кътник или венецът над него могат да му попречат да излезе изцяло.</p></details><details><summary>Защо ми се струва, че мъдрецът поникна и после се скри?</summary><p>Венецът над непробилия мъдрец може да отече, а след като от него изтече съдържание, отокът спада. Така изглежда, че зъбът е излязъл и после отново се е скрил.</p></details><details><summary>Колко време боли след изваждане на мъдрец?</summary><p>Обикновено болката и подуването започват да отслабват след първия или втория ден, но могат да траят до две седмици. Ако болката започне да се засилва няколко дни след процедурата, свържете се със зъболекаря.</p></details><details><summary>Какво може да се яде след изваждане на мъдрец?</summary><p>Подходяща е мека или течна храна, докато дъвченето стане по-удобно. Изчакайте упойката да престане да действа, преди да се храните, и избягвайте твърдите и хрупкавите храни, както и ядките и семената, които могат да заседнат в раната.</p></details>
 <h2>Източници</h2><ul class="sources"><li><a href="https://medlineplus.gov/ency/article/001057.htm" rel="noopener" target="_blank">MedlinePlus Medical Encyclopedia. Impacted tooth</a></li><li><a href="https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/" rel="noopener" target="_blank">NHS. Wisdom tooth removal</a></li><li><a href="https://www.nice.org.uk/guidance/ta1/chapter/1-Recommendations" rel="noopener" target="_blank">NICE. Guidance on the extraction of wisdom teeth (TA1), 1 Recommendations, 27 March 2000</a></li></ul>
 
-<section class="decide" id="decide" data-folder="2026-12-13-madrec-koga-se-vadi" data-endpoint="https://script.google.com/macros/s/AKfycbzKrgxFeiULBBvjYNpPud0sKVWUTTD66_UQdMT_Hr9GBbJrZG--DHn5XP9i5hgLFTmLlw/exec">
+<section class="decide" id="decide" data-folder="2026-12-13-madrec-koga-se-vadi" data-rev="" data-endpoint="https://script.google.com/macros/s/AKfycbzKrgxFeiULBBvjYNpPud0sKVWUTTD66_UQdMT_Hr9GBbJrZG--DHn5XP9i5hgLFTmLlw/exec">
 <h2>Вашето решение</h2>
 <p class="note">С „Одобрявам“ потвърждавате, че сте прочели статията и че е медицински вярна. Името Ви ще стои под нея в сайта като „Прегледано от“. Одобрената статия се публикува автоматично по график.</p>
 <label for="note">Забележки (по желание при одобрение, задължително при връщане)</label>
@@ -201,7 +201,8 @@ button:disabled { opacity: .45; cursor: default; }
   var DONE = 'elle-review-done-' + folder;
   try {
     var done = JSON.parse(localStorage.getItem(DONE) || 'null');
-    if (done && Date.now() - done.at < 86400000) { lock(true); result.textContent = done.message; return; }
+    var rev = box.getAttribute('data-rev') || '';
+    if (done && done.rev === rev && Date.now() - done.at < 86400000) { lock(true); result.textContent = done.message; return; }
   } catch (e) {}
   if (!key || !endpoint) {
     lock(true);
@@ -218,7 +219,7 @@ button:disabled { opacity: .45; cursor: default; }
       .then(function (d) {
         result.textContent = d.message || (d.ok ? 'Готово.' : 'Грешка.');
         if (!d.ok) { lock(false); return; }
-        try { localStorage.setItem(DONE, JSON.stringify({ at: Date.now(), message: d.message || 'Решението е записано.' })); } catch (e) {}
+        try { localStorage.setItem(DONE, JSON.stringify({ at: Date.now(), rev: box.getAttribute('data-rev') || '', message: d.message || 'Решението е записано.' })); } catch (e) {}
       })
       .catch(function () { result.textContent = 'Няма връзка. Опитайте пак след малко.'; lock(false); });
   }

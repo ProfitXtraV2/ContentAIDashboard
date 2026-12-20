@@ -122,7 +122,8 @@ button:disabled { opacity: .45; cursor: default; }
   var DONE = 'elle-review-done-' + folder;
   try {
     var done = JSON.parse(localStorage.getItem(DONE) || 'null');
-    if (done && Date.now() - done.at < 86400000) { lock(true); result.textContent = done.message; return; }
+    var rev = box.getAttribute('data-rev') || '';
+    if (done && done.rev === rev && Date.now() - done.at < 86400000) { lock(true); result.textContent = done.message; return; }
   } catch (e) {}
   if (!key || !endpoint) {
     lock(true);
@@ -139,7 +140,7 @@ button:disabled { opacity: .45; cursor: default; }
       .then(function (d) {
         result.textContent = d.message || (d.ok ? 'Готово.' : 'Грешка.');
         if (!d.ok) { lock(false); return; }
-        try { localStorage.setItem(DONE, JSON.stringify({ at: Date.now(), message: d.message || 'Решението е записано.' })); } catch (e) {}
+        try { localStorage.setItem(DONE, JSON.stringify({ at: Date.now(), rev: box.getAttribute('data-rev') || '', message: d.message || 'Решението е записано.' })); } catch (e) {}
       })
       .catch(function () { result.textContent = 'Няма връзка. Опитайте пак след малко.'; lock(false); });
   }
