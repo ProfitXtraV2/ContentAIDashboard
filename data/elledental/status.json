@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T20:11:51Z",
+  "generated_utc": "2026-12-20T20:15:28Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 6,
-    "approved": 10,
+    "drafted": 5,
+    "approved": 11,
     "posted": 0,
     "failed": 0
   },
@@ -271,7 +271,7 @@
     },
     {
       "id": "ed-0011",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/madrec-koga-se-vadi/",
       "keywords_or_terms": "мъдрец, мъдреци, никнене на мъдрец, след вадене на мъдрец, болка от мъдрец",
@@ -289,8 +289,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 42,
+      "verify_samples": [
+        "[VERIFY]",
+        "[VERIFY: wisdom teeth are the third set of molars and the last teeth to erupt — https://medlineplus.gov/ency/article/001057.htm]",
+        "[VERIFY: wisdom teeth usually come in between the ages of 17 and 21 — https://medlineplus.gov/ency/article/001057.htm]",
+        "[VERIFY: a tooth that does not come in or emerges only partially is impacted; this most commonly happens with wisdom teeth — https://medlineplus.gov/ency/articl",
+        "[VERIFY: the jaw may be too small to fit the wisdom teeth; teeth may become twisted, tilted or displaced as they try to emerge — https://medlineplus.gov/ency/ar"
+      ]
     },
     {
       "id": "ed-0012",
