@@ -1,0 +1,39 @@
+[
+  {
+    "month": "2026-12",
+    "date": "2026-12-20",
+    "authority": {
+      "dr": 3.2,
+      "organic_keywords": 1,
+      "organic_traffic": 0,
+      "refdomains": 2
+    },
+    "search": {
+      "impressions_90d": 0,
+      "clicks_90d": 0,
+      "avg_position": 0,
+      "pages_indexed": 0,
+      "striking_distance": 0,
+      "impressions_28d": 0,
+      "clicks_28d": 0
+    },
+    "cwv": {
+      "mobile_score": 100,
+      "mobile_lcp_s": 0.9,
+      "desktop_score": 100,
+      "desktop_cls": 0
+    },
+    "indexation": {
+      "sitemap_urls": 46,
+      "pages_with_impressions": 0
+    },
+    "top_queries": [],
+    "tracking_score": 18,
+    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy) · Search Console not readable: rankings and indexation count as 0",
+    "ga4": null,
+    "no_access": [
+      "ga4",
+      "gsc"
+    ]
+  }
+]
