@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T20:04:33Z",
+  "generated_utc": "2026-12-20T20:07:52Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 8,
-    "approved": 8,
+    "drafted": 7,
+    "approved": 9,
     "posted": 0,
     "failed": 0
   },
@@ -323,7 +323,7 @@
     },
     {
       "id": "ed-0013",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/elektricheska-chetka-za-zabi/",
       "keywords_or_terms": "електрическа четка за зъби, четка за зъби, електрическа или обикновена четка",
@@ -341,8 +341,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 49,
+      "verify_samples": [
+        "[VERIFY]",
+        "[VERIFY]",
+        "[VERIFY]",
+        "[VERIFY: both types clean well with all surfaces + fluoride paste; small extra plaque reduction, long-term importance unclear — https://www.nhs.uk/live-well/hea",
+        "[VERIFY: replace every 3–4 months or sooner if frayed; worn bristles clean less well — https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"
+      ]
     },
     {
       "id": "ed-0014",
