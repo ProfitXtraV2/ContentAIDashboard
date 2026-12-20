@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T19:05:25Z",
+  "generated_utc": "2026-12-20T19:19:13Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -709,6 +709,186 @@
         "score": 40,
         "band": "Moderate",
         "winnable": false
+      }
+    },
+    {
+      "priority": "18",
+      "type": "blog-article",
+      "query": "/saveti/hlorheksidin-voda-za-usta-i-gel/",
+      "keywords_or_terms": "хлорхексидин, хлорхексидин вода за уста, хлорхексидин гел",
+      "volume": "2200",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: хлорхексидин 2,200 KD 0 (TP 200); елудрил вода за уста 900 KD 0 (brand, not targeted).",
+      "status": "open",
+      "notes": "group: Prevention. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: what chlorhexidine is, when a dentist recommends it (after surgery, gum inflammation), why only for a short course (staining, taste change), not a replacement for brushing. No brand names, no doses beyond what the cited source states. Overlaps row 8 (вода за уста): link both ways, do not repeat it. Related: /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "19",
+      "type": "blog-article",
+      "query": "/saveti/kamani-v-slivicite-i-losh-dah/",
+      "keywords_or_terms": "тонзилит, камъни в сливиците, сливици и лош дъх",
+      "volume": "2000",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: тонзилит 2,000 KD 0 (TP 1,000); сливици 1,100 KD 0; камъни в сливиците 700 KD 0 (TP 300).",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). SENSITIVE, outside dentistry: write only from the mouth's side (tonsil stones as a cause of bad breath, how they differ from a dental cause, what a dentist can and cannot check). Tonsillitis itself is for a GP or an ENT doctor: say so plainly, no treatment advice for it. Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "20",
+      "type": "blog-article",
+      "query": "/saveti/propolis-za-usta-i-venci/",
+      "keywords_or_terms": "прополис, прополис за венци, прополис за афти",
+      "volume": "1900",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: прополис 1,900 KD 0 (TP 300); head term is general, the article answers the mouth use only.",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: what the evidence says about propolis for mouth ulcers and gums (keep it modest: small studies), allergy risk (bee products), alcohol tinctures on ulcers, not a treatment for gum disease. No brand names. Related: /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "21",
+      "type": "blog-article",
+      "query": "/saveti/geografski-ezik/",
+      "keywords_or_terms": "географски език, петна по езика",
+      "volume": "1200",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: географски език 1,200 KD 0 (TP 400).",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: what geographic tongue looks like, that it is harmless and not contagious, what can irritate it, when a patch on the tongue must be shown to a dentist (does not move or heal in about 3 weeks). Link /saveti/rak-na-ezika-priznaci/ once it is live. Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "22",
+      "type": "blog-article",
+      "query": "/saveti/babini-recepti-za-afti/",
+      "keywords_or_terms": "бабини рецепти за афти в устата, домашни средства за афти",
+      "volume": "1200",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: бабини рецепти за афти в устата 1,200 KD 0 (TP 450).",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: which home measures are reasonable (salt-water rinse, avoiding irritating food) and which harm (alcohol, undiluted substances on the ulcer), when to see a dentist. Distinct from row 13 (афти в устата: what they are); link both ways. Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "23",
+      "type": "blog-article",
+      "query": "/saveti/antibiotik-za-zab/",
+      "keywords_or_terms": "антибиотик за зъб, антибиотик за зъбобол, какъв антибиотик при подуване от зъб",
+      "volume": "1100",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: антибиотик за зъб 1,100 KD 0 (TP 500); антибиотик за зъбобол 100 KD 0.",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). SENSITIVE: NO drug names, NO doses. Message: antibiotics do not treat toothache, the cause is treated by a dentist; they are prescribed only for spreading infection; never self-medicate or use leftovers; swelling of the face, fever or trouble swallowing is urgent. Link /saveti/zabobol-kakvo-da-napravite/ once it is live.",
+      "opportunity": {
+        "score": 95,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "24",
+      "type": "blog-article",
+      "query": "/saveti/lenti-za-izbelvane-na-zabi/",
+      "keywords_or_terms": "ленти за избелване на зъби, избелващи ленти за зъби, избелване на зъби в домашни условия",
+      "volume": "1000",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: ленти за избелване на зъби 1,000 KD 0 (TP 500); избелване на зъби в домашни условия 500 KD 0. „избелване на зъби“ (2,900) is the main term of /izbelvane-na-zabi/ and is not targeted.",
+      "status": "open",
+      "notes": "group: Restorative and cosmetic. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: how whitening strips work, EU limit on peroxide in products sold to consumers, sensitivity and gum irritation, what they cannot whiten (fillings, crowns), when professional whitening is the better choice. No brand names. Related: /izbelvane-na-zabi/, /saveti/chuvstvitelnost-sled-izbelvane/.",
+      "opportunity": {
+        "score": 90,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "25",
+      "type": "blog-article",
+      "query": "/saveti/babini-recepti-za-vazpaleni-venci/",
+      "keywords_or_terms": "бабини рецепти за възпалени венци, възпалени венци",
+      "volume": "1000",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: бабини рецепти за възпалени венци 1,000 KD 0 (TP 400); възпалени венци 700 KD 0 (TP 1,400).",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: what helps at home (thorough cleaning, salt-water rinse) and why rinses and herbs do not remove the cause (plaque and tartar), signs that need a dentist. Related: /diagnostika-i-lechenie-na-gingivit-i-parodontit/, /saveti/karvene-na-vencite/.",
+      "opportunity": {
+        "score": 90,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "26",
+      "type": "blog-article",
+      "query": "/saveti/oblozhen-ezik/",
+      "keywords_or_terms": "обложен език, бял език",
+      "volume": "900",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: обложен език 900 KD 0 (TP 400); бял език 400 KD 0 (same parent).",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: common harmless causes of a coated tongue, how to clean the tongue, when a white patch that does not wipe off must be examined. Overlaps research candidate /saveti/pochistvane-na-ezika/: write one article, not two. Link row 11 (гъбички в устата). Related: /profilaktichni-pregledi/.",
+      "opportunity": {
+        "score": 85,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "priority": "27",
+      "type": "blog-article",
+      "query": "/saveti/gorchiv-vkus-v-ustata/",
+      "keywords_or_terms": "горчив вкус в устата, метален вкус в устата",
+      "volume": "900",
+      "kd": "0",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "Ahrefs bg 2026-12-20: горчив вкус в устата 900 KD 0 (TP 450); метален вкус в устата 450 KD 0.",
+      "status": "open",
+      "notes": "group: none. Owner request 2026-12-20 (highest-volume dental topics available; no dental term above 5,000 exists in bg except зъбен душ). Guide: causes inside the mouth (gum disease, decay, dry mouth, poor cleaning) and outside it (reflux, medicines, pregnancy: refer to a GP), what a dentist checks. No diagnosis of general illness. Related: /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "opportunity": {
+        "score": 85,
+        "band": "Strong",
+        "winnable": true
       }
     }
   ],
