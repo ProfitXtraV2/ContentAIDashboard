@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T20:07:52Z",
+  "generated_utc": "2026-12-20T20:11:51Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 7,
-    "approved": 9,
+    "drafted": 6,
+    "approved": 10,
     "posted": 0,
     "failed": 0
   },
@@ -398,7 +398,7 @@
     },
     {
       "id": "ed-0016",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/herpes-na-ustata/",
       "keywords_or_terms": "херпес на устата, херпес на устната, херпес и посещение при зъболекар",
@@ -416,8 +416,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 73,
+      "verify_samples": [
+        "[VERIFY]",
+        "[VERIFY …]",
+        "[VERIFY …]",
+        "[VERIFY]",
+        "[VERIFY: oral herpes is an infection of the lips, mouth or gums, usually caused by HSV-1; painful, fluid-filled blisters on or around the lips — https://medline"
+      ]
     }
   ],
   "backlog": [
