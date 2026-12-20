@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1586" width="1200" height="1586" font-family="Montserrat, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="1586" fill="#FFFFFF"/>
+<text x="64" y="124" font-family="Montserrat, Arial, sans-serif" font-size="60" font-weight="700" fill="#363738" text-anchor="start">Кога да се обадите</text>
+<text x="64" y="190" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#5B5C5E" text-anchor="start">С нова подвижна протеза</text>
+<rect x="64" y="250" width="1072" height="408" rx="20" fill="#F7F2E9" stroke="#986E00" stroke-width="4"/>
+<rect x="64" y="250" width="16" height="408" rx="8" fill="#986E00"/>
+<text x="112" y="334" font-family="Montserrat, Arial, sans-serif" font-size="48" font-weight="700" fill="#7A5A12" text-anchor="start">Обичайно в началото</text>
+<circle cx="124" cy="392" r="9" fill="#986E00"/>
+<text x="152" y="406" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">временно променен говор</text>
+<circle cx="124" cy="460" r="9" fill="#986E00"/>
+<text x="152" y="474" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">повече слюнка</text>
+<circle cx="124" cy="528" r="9" fill="#986E00"/>
+<text x="152" y="542" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">болезнени места по венците</text>
+<circle cx="124" cy="596" r="9" fill="#986E00"/>
+<text x="152" y="610" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">по-трудно дъвчене</text>
+<rect x="64" y="698" width="1072" height="466" rx="20" fill="#FFFFFF" stroke="#986E00" stroke-width="4"/>
+<rect x="64" y="698" width="16" height="466" rx="8" fill="#986E00"/>
+<text x="112" y="782" font-family="Montserrat, Arial, sans-serif" font-size="48" font-weight="700" fill="#7A5A12" text-anchor="start">Свържете се с клиниката</text>
+<circle cx="124" cy="840" r="9" fill="#986E00"/>
+<text x="152" y="854" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">протезата притиска или се клати</text>
+<circle cx="124" cy="908" r="9" fill="#986E00"/>
+<text x="152" y="922" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">протезата е счупена</text>
+<circle cx="124" cy="976" r="9" fill="#986E00"/>
+<text x="152" y="990" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">болезнена рана</text>
+<circle cx="124" cy="1044" r="9" fill="#986E00"/>
+<text x="152" y="1058" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">рана, която не е заздравяла</text>
+<text x="152" y="1116" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#363738" text-anchor="start">за две седмици</text>
+<rect x="64" y="1204" width="1072" height="272" rx="20" fill="#363738" stroke="#363738" stroke-width="4"/>
+<rect x="64" y="1204" width="16" height="272" rx="8" fill="#986E00"/>
+<text x="112" y="1288" font-family="Montserrat, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF" text-anchor="start">Обадете се на 112</text>
+<circle cx="124" cy="1346" r="9" fill="#986E00"/>
+<text x="152" y="1360" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#FFFFFF" text-anchor="start">подуване на лицето или гърлото</text>
+<circle cx="124" cy="1414" r="9" fill="#986E00"/>
+<text x="152" y="1428" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="400" fill="#FFFFFF" text-anchor="start">затруднено дишане или преглъщане</text>
+<text x="64" y="1546" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="400" fill="#7A5A12" text-anchor="start">ELLE Dental Clinic</text>
+</svg>

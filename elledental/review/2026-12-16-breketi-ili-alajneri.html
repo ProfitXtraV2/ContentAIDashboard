@@ -36,10 +36,20 @@ button:disabled { opacity: .45; cursor: default; }
 .list li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 0 0 10px; }
 .list a { font-weight: 700; font-size: 18px; text-decoration: none; }
 .list span { display: block; font-size: 14px; color: var(--soft); }
+.stats { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 8px 0 0; padding: 0; list-style: none; font: 13px/1.4 system-ui, sans-serif; }
+.stats li { background: #f3ecdc; border: 0; border-radius: 999px; padding: 3px 10px; margin: 0; }
+.stats li.kw { background: none; padding: 3px 0; flex-basis: 100%; color: var(--soft); }
+.stats b { font-weight: 700; }
+.tabs { display: flex; gap: 8px; margin: 20px 0 16px; font-family: system-ui, sans-serif; }
+.tabs button { margin: 0; padding: 10px 18px; font-size: 15px; background: #fff; color: var(--ink); border: 1px solid #cfc6b2; }
+.tabs button[aria-selected="true"] { background: var(--gold); border-color: var(--gold); color: #fff; }
+.tabs button:disabled { opacity: 1; }
+[hidden] { display: none !important; }
 </style></head>
 <body><main><p class="top"><a href="./">ELLE Dental · статии за преглед</a></p>
 <h1>Брекети или алайнери: как се различават и кое е подходящо за Вас</h1>
 <p class="meta">Чернова за адрес /saveti/breketi-ili-alajneri/</p>
+<ul class="stats"><li>Търсения/месец: <b>3000</b></li><li>KD: <b>0</b></li><li>Opportunity: <b>100 (Strong)</b></li><li class="kw">Ключови думи: брекети, брекети или алайнери, невидими брекети, керамични брекети</li></ul>
 
 <p>Дали са по-подходящи брекети или алайнери, зависи от конкретния случай, защото нито един от двата апарата не е по-добър за всички. Двата апарата изправят зъбите постепенно, с лек натиск. При леки до умерени случаи алайнерите дават най-предвидим резултат, а при част от сложните случаи лекарят може да препоръча фиксирани брекети. Кой апарат е подходящ за Вас, лекарят решава след преглед.</p>
 <p>Алайнерите са индивидуално изработени прозрачни шини, които се свалят, а брекетите са фиксиран апарат, залепен върху зъбите. Как протича <a href="/ortodontsko-lechenie-s-alajneri/">ортодонтското лечение с прозрачни шини</a> в клиниката и за кого е подходящо, е описано на отделна страница.</p>
@@ -177,6 +187,16 @@ button:disabled { opacity: .45; cursor: default; }
   }
   var key = m ? m[1] : '';
   try { key = key || localStorage.getItem(KEY) || ''; } catch (e) {}
+  var tabs = document.querySelectorAll('.tabs button');
+  function pick(name) {
+    for (var i = 0; i < tabs.length; i++) {
+      var on = tabs[i].getAttribute('data-tab') === name;
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+      document.getElementById('tab-' + tabs[i].getAttribute('data-tab')).hidden = !on;
+    }
+  }
+  for (var t = 0; t < tabs.length; t++) tabs[t].addEventListener('click', function () { pick(this.getAttribute('data-tab')); });
+  if (tabs.length) pick(location.hash === '#approved' ? 'approved' : 'waiting');
   var box = document.getElementById('decide');
   if (!box) return;
   var endpoint = box.getAttribute('data-endpoint');

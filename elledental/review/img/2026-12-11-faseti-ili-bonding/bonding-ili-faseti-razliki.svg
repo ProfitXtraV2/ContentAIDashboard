@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1630" width="1200" height="1630" font-family="Montserrat, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="1630" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="250" fill="#F7F2E9"/>
+<text x="64" y="118" font-family="Montserrat, Arial, sans-serif" font-size="64" font-weight="700" fill="#363738">Бондинг или фасети</text>
+<text x="64" y="190" font-family="Montserrat, Arial, sans-serif" font-size="40" fill="#5B5C5E">Пет основни разлики</text>
+<rect x="64" y="226" width="120" height="6" fill="#986E00"/>
+<text x="64" y="356" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="700" fill="#7A5A12">Каква промяна</text>
+<rect x="64" y="390" width="28" height="28" rx="6" fill="#986E00"/>
+<text x="112" y="420" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#986E00">Бондинг:</tspan> малка до умерена корекция</text>
+<rect x="64" y="456" width="28" height="28" rx="6" fill="#363738"/>
+<text x="112" y="486" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#363738">Фасети:</tspan> по-голяма промяна</text>
+<line x1="64" y1="522" x2="1136" y2="522" stroke="#E4D9C3" stroke-width="3"/>
+<text x="64" y="592" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="700" fill="#7A5A12">Изпиляване на емайла</text>
+<rect x="64" y="626" width="28" height="28" rx="6" fill="#986E00"/>
+<text x="112" y="656" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#986E00">Бондинг:</tspan> обикновено не</text>
+<rect x="64" y="692" width="28" height="28" rx="6" fill="#363738"/>
+<text x="112" y="722" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#363738">Фасети:</tspan> обикновено да, необратимо</text>
+<line x1="64" y1="758" x2="1136" y2="758" stroke="#E4D9C3" stroke-width="3"/>
+<text x="64" y="828" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="700" fill="#7A5A12">Посещения</text>
+<rect x="64" y="862" width="28" height="28" rx="6" fill="#986E00"/>
+<text x="112" y="892" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#986E00">Бондинг:</tspan> обикновено едно</text>
+<rect x="64" y="928" width="28" height="28" rx="6" fill="#363738"/>
+<text x="112" y="958" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#363738">Фасети:</tspan> порцеланови поне две</text>
+<line x1="64" y1="994" x2="1136" y2="994" stroke="#E4D9C3" stroke-width="3"/>
+<text x="64" y="1064" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="700" fill="#7A5A12">Издръжливост</text>
+<rect x="64" y="1098" width="28" height="28" rx="6" fill="#986E00"/>
+<text x="112" y="1128" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#986E00">Бондинг:</tspan> често 3–7 години</text>
+<rect x="64" y="1164" width="28" height="28" rx="6" fill="#363738"/>
+<text x="112" y="1194" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#363738">Фасети:</tspan> порцеланови по-дълго</text>
+<line x1="64" y1="1230" x2="1136" y2="1230" stroke="#E4D9C3" stroke-width="3"/>
+<text x="64" y="1300" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="700" fill="#7A5A12">При отчупване</text>
+<rect x="64" y="1334" width="28" height="28" rx="6" fill="#986E00"/>
+<text x="112" y="1364" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#986E00">Бондинг:</tspan> поправка на композита</text>
+<rect x="64" y="1400" width="28" height="28" rx="6" fill="#363738"/>
+<text x="112" y="1430" font-family="Montserrat, Arial, sans-serif" font-size="46" fill="#363738"><tspan font-weight="700" fill="#363738">Фасети:</tspan> обикновено нова фасета</text>
+<line x1="64" y1="1466" x2="1136" y2="1466" stroke="#E4D9C3" stroke-width="3"/>
+<text x="64" y="1530" font-family="Montserrat, Arial, sans-serif" font-size="38" fill="#5B5C5E">Решението се взема след преглед.</text>
+<text x="64" y="1592" font-family="Montserrat, Arial, sans-serif" font-size="28" fill="#7A5A12">ELLE Dental Clinic</text>
+</svg>
