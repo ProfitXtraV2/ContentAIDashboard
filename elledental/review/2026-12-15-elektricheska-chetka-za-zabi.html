@@ -35,6 +35,7 @@ button:disabled { opacity: .45; cursor: default; }
 .list { list-style: none; padding: 0; }
 .list li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 0 0 10px; }
 .list a { font-weight: 700; font-size: 18px; text-decoration: none; }
+.list strong { font: 700 18px/1.4 system-ui, sans-serif; }
 .list span { display: block; font-size: 14px; color: var(--soft); }
 .stats { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 8px 0 0; padding: 0; list-style: none; font: 13px/1.4 system-ui, sans-serif; }
 .stats li { background: #f3ecdc; border: 0; border-radius: 999px; padding: 3px 10px; margin: 0; }
@@ -166,7 +167,7 @@ button:disabled { opacity: .45; cursor: default; }
     }
   }
   for (var t = 0; t < tabs.length; t++) tabs[t].addEventListener('click', function () { pick(this.getAttribute('data-tab')); });
-  if (tabs.length) pick(location.hash === '#approved' ? 'approved' : 'waiting');
+  if (tabs.length) pick({ '#approved': 'approved', '#topics': 'topics' }[location.hash] || 'waiting');
   var box = document.getElementById('decide');
   if (!box) return;
   var endpoint = box.getAttribute('data-endpoint');
