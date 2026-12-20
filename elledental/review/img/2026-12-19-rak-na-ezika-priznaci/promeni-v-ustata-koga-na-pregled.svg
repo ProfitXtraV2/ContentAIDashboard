@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" role="img" aria-labelledby="t">
+  <title id="t">Промени в устата: кои обикновено заздравяват сами, кои налагат записан час за преглед и кога веднага да се обадите на 112</title>
+  <rect x="0" y="0" width="1200" height="1500" fill="#fbf8f2"/>
+  <text x="600" y="92" text-anchor="middle" font-size="52" font-weight="700" fill="#363738">Кои промени в устата</text>
+  <text x="600" y="152" text-anchor="middle" font-size="52" font-weight="700" fill="#363738">да покажете на зъболекар?</text>
+
+  <rect x="40" y="200" width="1120" height="232" rx="22" fill="#ffffff" stroke="#986E00" stroke-width="3"/>
+  <path d="M40,222 a22,22 0 0 1 22,-22 h1076 a22,22 0 0 1 22,22 v62 h-1120 z" fill="#F7F2E9" stroke="#986E00" stroke-width="3"/>
+  <text x="72" y="257" font-size="44" font-weight="700" fill="#363738">Обикновено заздравява сама</text>
+  <text x="72" y="344" font-size="40" fill="#363738">Повечето рани в устата заздравяват сами</text>
+  <text x="72" y="398" font-size="40" fill="#363738">за седмица или две.</text>
+
+  <rect x="40" y="472" width="1120" height="458" rx="22" fill="#ffffff" stroke="#986E00" stroke-width="3"/>
+  <path d="M40,494 a22,22 0 0 1 22,-22 h1076 a22,22 0 0 1 22,22 v62 h-1120 z" fill="#F7F2E9" stroke="#986E00" stroke-width="3"/>
+  <text x="72" y="529" font-size="44" font-weight="700" fill="#363738">Запишете час за преглед</text>
+  <circle cx="84" cy="603" r="8" fill="#986E00"/>
+  <text x="108" y="616" font-size="40" fill="#363738">Рана, която не е заздравяла до две седмици</text>
+  <circle cx="84" cy="659" r="8" fill="#986E00"/>
+  <text x="108" y="672" font-size="40" fill="#363738">Бяло или червено петно, което не изчезва</text>
+  <circle cx="84" cy="715" r="8" fill="#986E00"/>
+  <text x="108" y="728" font-size="40" fill="#363738">Бучка или удебеляване</text>
+  <circle cx="84" cy="771" r="8" fill="#986E00"/>
+  <text x="108" y="784" font-size="40" fill="#363738">Изтръпване на езика или устната</text>
+  <text x="108" y="832" font-size="40" fill="#363738">без връзка с упойка</text>
+  <circle cx="84" cy="875" r="8" fill="#986E00"/>
+  <text x="108" y="888" font-size="40" fill="#363738">Затруднено преглъщане, което не отминава</text>
+
+  <rect x="40" y="970" width="1120" height="400" rx="22" fill="#ffffff" stroke="#363738" stroke-width="4"/>
+  <path d="M40,992 a22,22 0 0 1 22,-22 h1076 a22,22 0 0 1 22,22 v62 h-1120 z" fill="#363738"/>
+  <text x="72" y="1027" font-size="44" font-weight="700" fill="#ffffff">Веднага се обадете на 112</text>
+  <text x="72" y="1114" font-size="40" fill="#363738">Подуване на лицето или гърлото, което</text>
+  <text x="72" y="1168" font-size="40" fill="#363738">се увеличава или затруднява дишането</text>
+  <text x="72" y="1222" font-size="40" fill="#363738">или преглъщането</text>
+  <text x="72" y="1290" font-size="36" fill="#5B5C5E">Всички случаи за 112 вижте в раздела</text>
+  <text x="72" y="1338" font-size="36" fill="#5B5C5E">„Кога да се обадите веднага“.</text>
+
+  <text x="600" y="1440" text-anchor="middle" font-size="38" fill="#5B5C5E">Каква е причината, може да покаже само преглед.</text>
+</svg>

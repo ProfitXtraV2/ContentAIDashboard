@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1480" viewBox="0 0 1200 1480" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Херпес на устата: пет етапа</title>
+  <desc id="d">Изтръпване или парене един-два дни преди мехурчетата; мехурчета в рамките на около 48 часа; раничка, когато мехурчетата се спукват; коричка, когато раничката изсъхва; заздравяване, обикновено без белег, когато рискът е най-нисък. Херпесът е заразен от първото изтръпване до пълното заздравяване и обикновено трае около седмица до две.</desc>
+  <rect x="0" y="0" width="1200" height="1480" fill="#FFFFFF"/>
+  <text x="600" y="96" font-size="58" font-weight="700" text-anchor="middle" fill="#363738">Етапи на херпеса на устата</text>
+  <line x1="540" y1="136" x2="660" y2="136" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="180" width="1104" height="160" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <circle cx="118" cy="260" r="38" fill="#986E00"/>
+  <text x="118" y="275" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+  <text x="184" y="248" font-size="48" font-weight="700" fill="#363738">Изтръпване или парене</text>
+  <text x="184" y="304" font-size="40" fill="#5B5C5E">един-два дни преди мехурчетата</text>
+  <rect x="48" y="368" width="1104" height="160" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <circle cx="118" cy="448" r="38" fill="#986E00"/>
+  <text x="118" y="463" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+  <text x="184" y="436" font-size="48" font-weight="700" fill="#363738">Мехурчета</text>
+  <text x="184" y="492" font-size="40" fill="#5B5C5E">в рамките на около 48 часа</text>
+  <rect x="48" y="556" width="1104" height="160" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <circle cx="118" cy="636" r="38" fill="#986E00"/>
+  <text x="118" y="651" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+  <text x="184" y="624" font-size="48" font-weight="700" fill="#363738">Раничка</text>
+  <text x="184" y="680" font-size="40" fill="#5B5C5E">мехурчетата се спукват</text>
+  <rect x="48" y="744" width="1104" height="160" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <circle cx="118" cy="824" r="38" fill="#986E00"/>
+  <text x="118" y="839" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">4</text>
+  <text x="184" y="812" font-size="48" font-weight="700" fill="#363738">Коричка</text>
+  <text x="184" y="868" font-size="40" fill="#5B5C5E">раничката изсъхва</text>
+  <rect x="48" y="932" width="1104" height="160" rx="24" fill="#986E00"/>
+  <text x="600" y="998" font-size="40" font-weight="700" text-anchor="middle" fill="#FFFFFF">Заразен е от първото изтръпване</text>
+  <text x="600" y="1052" font-size="40" font-weight="700" text-anchor="middle" fill="#FFFFFF">до пълното заздравяване</text>
+  <rect x="48" y="1120" width="1104" height="210" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <circle cx="118" cy="1225" r="38" fill="#363738"/>
+  <text x="118" y="1240" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">5</text>
+  <text x="184" y="1186" font-size="48" font-weight="700" fill="#363738">Заздравяване</text>
+  <text x="184" y="1244" font-size="40" fill="#5B5C5E">обикновено без белег</text>
+  <text x="184" y="1296" font-size="40" fill="#5B5C5E">рискът е най-нисък</text>
+  <text x="600" y="1394" font-size="42" font-weight="700" text-anchor="middle" fill="#363738">Обикновено трае около седмица до две</text>
+  <text x="600" y="1452" font-size="36" text-anchor="middle" fill="#5B5C5E">ELLE Dental Clinic</text>
+</svg>

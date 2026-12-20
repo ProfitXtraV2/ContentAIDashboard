@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1220" viewBox="0 0 1200 1220" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Херпес и час при зъболекар</title>
+  <desc id="d">Планов преглед или почистване: преместете часа, докато херпесът заздравее напълно, и се обадете възможно най-рано, още при първото изтръпване. Зъбна болка, подуване на венеца или счупен зъб: не отлагайте лечението, обадете се в клиниката и кажете, че имате херпес. Спешни случаи и 112: раздел „Кога да се обадите веднага“.</desc>
+  <defs>
+    <clipPath id="ca"><rect x="48" y="180" width="1104" height="380" rx="24"/></clipPath>
+    <clipPath id="cb"><rect x="48" y="600" width="1104" height="380" rx="24"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1220" fill="#FFFFFF"/>
+  <text x="600" y="96" font-size="58" font-weight="700" text-anchor="middle" fill="#363738">Херпес и час при зъболекар</text>
+  <line x1="540" y1="136" x2="660" y2="136" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="180" width="1104" height="380" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="180" width="16" height="380" fill="#986E00" clip-path="url(#ca)"/>
+  <text x="104" y="254" font-size="48" font-weight="700" fill="#363738">Планов преглед или почистване</text>
+  <text x="104" y="332" font-size="40" fill="#363738">Преместете часа, докато херпесът</text>
+  <text x="104" y="384" font-size="40" fill="#363738">заздравее напълно.</text>
+  <text x="104" y="460" font-size="40" fill="#363738">Обадете се възможно най-рано,</text>
+  <text x="104" y="512" font-size="40" fill="#363738">още при първото изтръпване.</text>
+  <rect x="48" y="600" width="1104" height="380" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="600" width="16" height="380" fill="#363738" clip-path="url(#cb)"/>
+  <text x="104" y="674" font-size="48" font-weight="700" fill="#363738">Зъбна болка, подуване на венеца</text>
+  <text x="104" y="732" font-size="48" font-weight="700" fill="#363738">или счупен зъб</text>
+  <text x="104" y="808" font-size="40" fill="#363738">Не отлагайте лечението.</text>
+  <text x="104" y="884" font-size="40" fill="#363738">Обадете се в клиниката</text>
+  <text x="104" y="936" font-size="40" fill="#363738">и кажете, че имате херпес.</text>
+  <text x="600" y="1056" font-size="40" font-weight="700" text-anchor="middle" fill="#363738">Спешни случаи и 112: вижте раздела</text>
+  <text x="600" y="1110" font-size="40" font-weight="700" text-anchor="middle" fill="#7A5A12">„Кога да се обадите веднага“</text>
+  <text x="600" y="1190" font-size="36" text-anchor="middle" fill="#5B5C5E">ELLE Dental Clinic</text>
+</svg>

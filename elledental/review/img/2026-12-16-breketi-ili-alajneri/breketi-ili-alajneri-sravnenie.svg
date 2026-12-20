@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1622" width="1200" height="1622" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" role="img" aria-labelledby="t">
+  <title id="t">Сравнение на фиксирани брекети и алайнери: прикрепване, носене, хранене, хигиена и ретейнър след лечението</title>
+  <rect x="0" y="0" width="1200" height="1622" fill="#fbf8f2"/>
+  <text x="600" y="92" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622">Брекети или алайнери:</text>
+  <text x="600" y="152" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622">основните разлики</text>
+  <rect x="40" y="202" width="540" height="84" rx="20" fill="#2f7d8c"/>
+  <text x="310" y="258" text-anchor="middle" font-size="44" font-weight="700" fill="#ffffff">Фиксирани брекети</text>
+  <rect x="620" y="202" width="540" height="84" rx="20" fill="#7a5c99"/>
+  <text x="890" y="258" text-anchor="middle" font-size="44" font-weight="700" fill="#ffffff">Алайнери</text>
+  <text x="600" y="362" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622">Как се прикрепят</text>
+  <rect x="40" y="384" width="540" height="144" rx="22" fill="#ffffff" stroke="#2f7d8c" stroke-width="3"/>
+  <text x="68" y="444" font-size="38" fill="#2b2622">Залепени върху зъбите</text>
+  <text x="68" y="494" font-size="38" fill="#2b2622">и свързани с дъга</text>
+  <rect x="620" y="384" width="540" height="144" rx="22" fill="#ffffff" stroke="#7a5c99" stroke-width="3"/>
+  <text x="648" y="444" font-size="38" fill="#2b2622">Прозрачни шини, които</text>
+  <text x="648" y="494" font-size="38" fill="#2b2622">се поставят и свалят</text>
+  <text x="600" y="598" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622">Носене</text>
+  <rect x="40" y="620" width="540" height="144" rx="22" fill="#ffffff" stroke="#2f7d8c" stroke-width="3"/>
+  <text x="68" y="680" font-size="38" fill="#2b2622">Постоянно, пациентът</text>
+  <text x="68" y="730" font-size="38" fill="#2b2622">не ги сваля</text>
+  <rect x="620" y="620" width="540" height="144" rx="22" fill="#ffffff" stroke="#7a5c99" stroke-width="3"/>
+  <text x="648" y="680" font-size="38" fill="#2b2622">Поне 22 часа на ден,</text>
+  <text x="648" y="730" font-size="38" fill="#2b2622">денем и нощем</text>
+  <text x="600" y="834" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622">Хранене</text>
+  <rect x="40" y="856" width="540" height="194" rx="22" fill="#ffffff" stroke="#2f7d8c" stroke-width="3"/>
+  <text x="68" y="916" font-size="38" fill="#2b2622">Твърдите, хрупкавите</text>
+  <text x="68" y="966" font-size="38" fill="#2b2622">и лепкавите храни</text>
+  <text x="68" y="1016" font-size="38" fill="#2b2622">се избягват</text>
+  <rect x="620" y="856" width="540" height="194" rx="22" fill="#ffffff" stroke="#7a5c99" stroke-width="3"/>
+  <text x="648" y="916" font-size="38" fill="#2b2622">Шините се свалят</text>
+  <text x="648" y="966" font-size="38" fill="#2b2622">за хранене</text>
+  <text x="600" y="1120" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622">Хигиена</text>
+  <rect x="40" y="1142" width="540" height="194" rx="22" fill="#ffffff" stroke="#2f7d8c" stroke-width="3"/>
+  <text x="68" y="1202" font-size="38" fill="#2b2622">Почистване около</text>
+  <text x="68" y="1252" font-size="38" fill="#2b2622">пластинките и под</text>
+  <text x="68" y="1302" font-size="38" fill="#2b2622">дъгата всеки ден</text>
+  <rect x="620" y="1142" width="540" height="194" rx="22" fill="#ffffff" stroke="#7a5c99" stroke-width="3"/>
+  <text x="648" y="1202" font-size="38" fill="#2b2622">Зъбите се измиват</text>
+  <text x="648" y="1252" font-size="38" fill="#2b2622">преди всяко</text>
+  <text x="648" y="1302" font-size="38" fill="#2b2622">поставяне на шините</text>
+  <text x="600" y="1406" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622">След лечението</text>
+  <rect x="40" y="1428" width="1120" height="94" rx="22" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+  <text x="600" y="1488" text-anchor="middle" font-size="38" fill="#2b2622">Ретейнър и след брекети, и след алайнери</text>
+  <text x="600" y="1582" text-anchor="middle" font-size="34" fill="#5a524a">Кой апарат е подходящ, лекарят решава след преглед.</text>
+</svg>

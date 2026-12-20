@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1290" width="1200" height="1290" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" role="img" aria-labelledby="t">
+  <title id="t">Болка в зъба: три нива на действие</title>
+  <rect x="0" y="0" width="1200" height="1290" fill="#fbf8f2"/>
+  <text x="600" y="92" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622">Болка в зъба: колко бързо</text>
+  <text x="600" y="152" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622">да потърсите лекар</text>
+
+  <rect x="40" y="200" width="1120" height="300" rx="28" fill="#ffffff" stroke="#c9a96e" stroke-width="4"/>
+  <rect x="40" y="200" width="24" height="300" rx="12" fill="#c9a96e"/>
+  <text x="100" y="270" font-size="46" font-weight="700" fill="#7a5c22">1. Запишете час за преглед</text>
+  <text x="100" y="340" font-size="38" fill="#2b2622">• Болката продължава повече от ден-два</text>
+  <text x="100" y="400" font-size="38" fill="#2b2622">• Болката се появява и изчезва</text>
+  <text x="100" y="460" font-size="38" fill="#2b2622">• Зъбът е чувствителен към студено или сладко</text>
+
+  <rect x="40" y="530" width="1120" height="360" rx="28" fill="#ffffff" stroke="#d9822b" stroke-width="4"/>
+  <rect x="40" y="530" width="24" height="360" rx="12" fill="#d9822b"/>
+  <text x="100" y="600" font-size="46" font-weight="700" fill="#8a4a0e">2. Потърсете лекар още същия ден</text>
+  <text x="100" y="670" font-size="38" fill="#2b2622">• Болката се появява сама или Ви буди нощем</text>
+  <text x="100" y="730" font-size="38" fill="#2b2622">• Болката се усилва или е силна и пулсираща</text>
+  <text x="100" y="790" font-size="38" fill="#2b2622">• Венецът е подут или имате температура</text>
+  <text x="100" y="850" font-size="38" fill="#2b2622">• Паднала е временна пломба</text>
+
+  <rect x="40" y="920" width="1120" height="330" rx="28" fill="#fff4f2" stroke="#b3261e" stroke-width="4"/>
+  <rect x="40" y="920" width="24" height="330" rx="12" fill="#b3261e"/>
+  <text x="100" y="990" font-size="46" font-weight="700" fill="#b3261e">3. Веднага се обадете на 112</text>
+  <text x="100" y="1060" font-size="38" fill="#2b2622">• Подуване на бузата, лицето или шията</text>
+  <text x="100" y="1120" font-size="38" fill="#2b2622">• Затруднено дишане или преглъщане</text>
+  <text x="100" y="1180" font-size="38" fill="#2b2622">• Подуване на устните или езика след упойка</text>
+  <text x="100" y="1234" font-size="34" fill="#4a423b">При висока температура: 112 или спешна помощ</text>
+</svg>
