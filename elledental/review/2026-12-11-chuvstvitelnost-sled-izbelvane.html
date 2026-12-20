@@ -95,6 +95,15 @@ button:disabled { opacity: .45; cursor: default; }
   }
   var key = m ? m[1] : '';
   try { key = key || localStorage.getItem(KEY) || ''; } catch (e) {}
+  // Some in-app browsers (Viber, Messenger) keep no storage between pages: carry the key along
+  // in the links between review pages, so it survives without storage.
+  if (key) {
+    var links = document.querySelectorAll('a[href]');
+    for (var n = 0; n < links.length; n++) {
+      var href = links[n].getAttribute('href');
+      if (href === './' || /^[0-9a-z-]+[.]html$/.test(href)) links[n].setAttribute('href', href + '#k=' + key);
+    }
+  }
   var tabs = document.querySelectorAll('.tabs button');
   function pick(name) {
     for (var i = 0; i < tabs.length; i++) {
