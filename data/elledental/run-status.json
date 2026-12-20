@@ -1,16 +1,30 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-19T06:13:51Z",
-  "run_finished_utc": "2026-12-19T07:00:18Z",
-  "articles_written": 1,
-  "prs_opened": [
-    454
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFTU8xpewNZHNckMhyy",
-  "note": "daily run 2026-12-19: seeds скърцане със зъби (candidate 150/KD 0) + коронка или пломба (below MIN_VOLUME, not added) researched with Ahrefs bg (402 units incl. 108 SERP overview). Topic: backlog row 6 (open, priority 6, owner request, SENSITIVE) рак на езика 2,000/KD 0 → /saveti/rak-na-ezika-priznaci/, PR #454. Brand Gate 92/100 PASS WITH FIXES; Gemini check 1 professional 5 → edit pass 1 → check 2 professional 100 (pass). ~1,320–1,380 words, 8 FAQ, 13 sources, 23 clinical items, 1 SVG. AI draft, not medically reviewed; review stamp and prices left out per the routine's rules. Open for the doctors: 2- vs 3-week threshold, clinic referral route, examination steps. WebPortals feature/elledental-hero-split is merged; read main @ 7e358c5. Drafts waiting for doctor review: 15.",
+  "state": "running",
+  "run_started_utc": "2026-12-20T06:14:10Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFUHazAwMZuw8cPeXFo",
+  "note": "daily run 2026-12-20",
   "progress": {
-    "phase": "done",
-    "stage": null,
-    "stage_index": null
+    "phase": "research",
+    "article_slug": null,
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Research"
   }
 }
