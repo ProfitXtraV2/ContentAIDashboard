@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T07:33:28Z",
+  "generated_utc": "2026-12-20T23:08:18Z",
   "buffer": {
     "count": 203,
     "target": 10,
@@ -7597,11 +7597,8 @@
         "band": "Good",
         "winnable": true
       },
-      "verify_flags": 2,
-      "verify_samples": [
-        "[VERIFY]",
-        "[VERIFY]"
-      ]
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
