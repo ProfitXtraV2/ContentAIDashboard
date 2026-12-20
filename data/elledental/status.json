@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-19T07:00:18Z",
+  "generated_utc": "2026-12-20T06:58:52Z",
   "buffer": {
-    "count": 15,
+    "count": 16,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 9,
+    "drafted": 10,
     "approved": 6,
     "posted": 0,
     "failed": 0
@@ -377,6 +377,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0016",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/herpes-na-ustata/",
+      "keywords_or_terms": "херпес на устата, херпес на устната, херпес и посещение при зъболекар",
+      "volume": "1800",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-20",
+      "posted_date": "",
+      "folder": "2026-12-20-herpes-na-ustata",
+      "pr": "#456",
+      "gemini": "human 100",
+      "notes": "Backlog priority 7 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-20. Brand Gate 93/100 (PASS WITH FIXES, 87 before fixes); Gemini check 1 calls 0/95/0 → edit pass 1 → check 2 professional 100; 1,265 words, 8 FAQ, 15 sources, 25 clinical items, 2 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: clinic rule for visits during a cold sore, 24 h cancellation exception, advice for frequent cold sores after dental work; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -498,8 +521,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: херпес на устата 1,800 KD 0 (TP 1,400); херпес на устната 350 KD 0.",
-      "status": "open",
-      "notes": "group: none. Owner request 2026-12-11 (high-volume topics). Guide: what a cold sore is, how long it lasts, hygiene, whether to keep a dental appointment during an outbreak, when to see a doctor. No medicine names or doses beyond „по препоръка на лекар или фармацевт“. Related: /profilaktichni-pregledi/.",
+      "status": "written",
+      "notes": "drafted 2026-12-20, PR #456, awaiting doctor review. group: none. Owner request 2026-12-11 (high-volume topics). Guide: what a cold sore is, how long it lasts, hygiene, whether to keep a dental appointment during an outbreak, when to see a doctor. No medicine names or doses beyond „по препоръка на лекар или фармацевт“. Related: /profilaktichni-pregledi/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -879,6 +902,24 @@
       "opportunity": {
         "score": 48,
         "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/miene-na-zabi/",
+      "researched_keywords": "миене на зъби, миене на зъби деца, правилно миене на зъби, миене на зъби бебе",
+      "volume": "80",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Rejected as a separate article: adult brushing technique is already covered by ed-0013 /saveti/elektricheska-chetka-za-zabi/ (how to brush). Children's variants (миене на зъби деца 30/KD not returned, миене на зъби бебе 20/0, миене на зъби на бебе 10) are a fold-in for the teething candidate /saveti/niknene-na-zabi-pri-bebeta/ or the млечни зъби candidate. Not added: пясъчен часовник / силиконов накрайник / игри за миене на зъби (products), миене на зъби със сода (home remedy), миене на зъби на куче (non-dental).",
+      "status": "rejected",
+      "date_researched": "2026-12-20",
+      "opportunity": {
+        "score": 44,
+        "band": "Moderate",
         "winnable": true
       }
     }
