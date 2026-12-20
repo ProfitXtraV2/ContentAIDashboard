@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T06:58:52Z",
+  "generated_utc": "2026-12-20T19:05:25Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 10,
-    "approved": 6,
+    "drafted": 9,
+    "approved": 7,
     "posted": 0,
     "failed": 0
   },
@@ -242,7 +242,7 @@
     },
     {
       "id": "ed-0010",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/zabobol-kakvo-da-napravite/",
       "keywords_or_terms": "зъбобол, силен зъбобол, моментално спиране на зъбобол, зъбобол през нощта",
@@ -260,8 +260,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 47,
+      "verify_samples": [
+        "[VERIFY: зъбоболът често е резултат от кариес или от инфекция или дразнене на зъба — https://medlineplus.gov/ency/article/003067.htm]",
+        "[VERIFY: независимо дали болката идва и си отива или продължава, трябва да посетите зъболекар възможно най-скоро — https://my.clevelandclinic.org/health/symptom",
+        "[VERIFY: фармацевт може да посъветва за обезболяващо, докато чакате часа си — https://www.nhs.uk/conditions/toothache/]",
+        "[VERIFY: торбичка с лед или замразени зеленчуци, увита в чиста кърпа, се държи отвън на челюстта около 20 минути, няколко пъти дневно — https://my.clevelandclin",
+        "[VERIFY: половин чаена лъжичка сол в чаша топла вода, изплакване и изплюване без гълтане; децата не бива да го правят, защото могат да го погълнат — https://www"
+      ]
     },
     {
       "id": "ed-0011",
