@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-21T07:14:47Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-21T07:35:51Z",
+  "articles_written": 1,
+  "prs_opened": [
+    469
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFVf2rg3ZB6uXttgbFx",
-  "note": "daily run 2026-12-21 — writing vk-0367 Ботев Пловдив (Step 7 PASS human 85); images next",
+  "note": "daily run 2026-12-21 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 live CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 201->202/10. WROTE 1 NEW guide vk-0367 „Ботев Пловдив — история, стадион и легенди на клуба“ (top open P0 backlog, owner-approved 2026-11-07). Evergreen club profile (guides-only: 0 operator/НАП/affiliate; 0 current standings/results/fixtures/transfers/odds/predictions). Ahrefs bg ботев пловдив re-verify 2026-12-21 = 29000/kd21 (winnable <40; was kd15 on 2026-12-19) — written. Dedup vs queue (0 ботев пловдив; „ботев“ hit = стадионът на Пирин, друг клуб) + live sitemap (234 URL, 0 botev) + bank = clean; anti-cannibal distinct club pillar. Facts cross-verified BG+EN Wikipedia (2026-12-21): основан 1912, жълто-черни 1917 „Канарчетата“, 2 титли (1929, 1966/67), 4 купи (1962/1981/2017/2024), Суперкупа 2017 (5:4 над Лудогорец), Балканска купа 1972, Европа КНК 1962/63 четвъртфинал (Атлетико 1:5) + 1:0 над Барселона (1981) + 2:0 над Байерн (1984), стадион „Христо Ботев“ 1961 18 777 рекорд ~40 000 срещу Атлетико 1963, Дерменджиев 447/194, Славков Златна обувка 1980/81 (31 гола). Gate 95 PASS 0-crit. Gemini Step-7 keep-best: baseline HL20 (Shows AI patterns 80%) → humaniser pass 1 → HL85 (Likely human-written 85%) PASS, kept pass 1; gemini=human 85. Step-8 img:1 infographic botev-plovdiv-v-chisla.svg (всички числа 1:1 от 05b, жълто-черна палитра 0 лога/лица, Chromium render clean 0 overlap/clip); image review 100/100 PASS 0-integrity first pass; no hero (data profile). ~690 думи, 0 surviving flags, 8 LIVE internal links (0 affiliate, 0 оператори). PR #469 open; review request to GTodorov9 not auto-assignable (non-fatal, PR visible in owner list); scheduled autopilot ends cleanly, human owns Step-6 review/approval/merge. Step-6 keyword research LIGHT pass: Ahrefs units healthy (~83k remaining, reset 2027-01-15); re-verified 4 writable open P0 backlog keywords (шампионска лига 49000/kd13, бенфика 2300/kd2, роберт левандовски 1200/kd0 [drift from 1900/kd1, row updated], монополи 2700/kd0) — all winnable, enriched; all NV Casino open rows correctly held open with blocked notes (out-of-scope operator reviews under guides-only); research bank healthy (273 rows). Board: content-queue vk-0367 drafted (PR #469, human 85, img:1 review 100); backlog Ботев Пловдив row -> written; dashboard rebuilt (buffer 202/10). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-21-botev-plovdiv",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 7,
-    "stage": "Images"
+    "stage_index": null,
+    "stage": null
   }
 }
