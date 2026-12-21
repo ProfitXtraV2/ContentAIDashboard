@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-21T06:14:51Z",
+  "generated_utc": "2026-12-21T17:09:23Z",
   "buffer": {
-    "count": 16,
+    "count": 9,
     "target": 3,
     "deficit": 0,
     "ok": true
@@ -9,8 +9,8 @@
   "counts": {
     "in-progress": 0,
     "drafted": 5,
-    "approved": 11,
-    "posted": 0,
+    "approved": 4,
+    "posted": 7,
     "failed": 0
   },
   "rows": [
@@ -74,7 +74,7 @@
     },
     {
       "id": "ed-0003",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/faseti-ili-bonding/",
       "keywords_or_terms": "фасети или бондинг, разлика между фасети и бондинг",
@@ -82,7 +82,7 @@
       "kd": "",
       "source": "none",
       "drafted_date": "2026-12-11",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-11-faseti-ili-bonding",
       "pr": "",
       "gemini": "skipped",
@@ -96,7 +96,7 @@
     },
     {
       "id": "ed-0004",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/chuvstvitelnost-sled-izbelvane/",
       "keywords_or_terms": "чувствителност след избелване, избелване на зъби чувствителност",
@@ -104,7 +104,7 @@
       "kd": "",
       "source": "none",
       "drafted_date": "2026-12-11",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-11-chuvstvitelnost-sled-izbelvane",
       "pr": "",
       "gemini": "skipped",
@@ -144,7 +144,7 @@
     },
     {
       "id": "ed-0006",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/suha-alveola-sled-vadene-na-zab/",
       "keywords_or_terms": "суха алвеола, след вадене на зъб, след вадене на мъдрец",
@@ -152,7 +152,7 @@
       "kd": "",
       "source": "ahrefs",
       "drafted_date": "2026-12-11",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-11-suha-alveola-sled-vadene-na-zab",
       "pr": "",
       "gemini": "skipped",
@@ -169,7 +169,7 @@
     },
     {
       "id": "ed-0007",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/sled-korenovo-lechenie/",
       "keywords_or_terms": "след кореново лечение, болка след кореново лечение",
@@ -177,7 +177,7 @@
       "kd": "",
       "source": "none",
       "drafted_date": "2026-12-11",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-11-sled-korenovo-lechenie",
       "pr": "",
       "gemini": "skipped",
@@ -194,7 +194,7 @@
     },
     {
       "id": "ed-0008",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/",
       "keywords_or_terms": "първо посещение на дете при зъболекар, кога първи преглед при зъболекар дете",
@@ -202,7 +202,7 @@
       "kd": "",
       "source": "none",
       "drafted_date": "2026-12-11",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-11-parvo-poseshtenie-na-deteto-pri-zabolekar",
       "pr": "",
       "gemini": "skipped",
@@ -218,7 +218,7 @@
     },
     {
       "id": "ed-0009",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/svikvane-s-podvizhna-proteza/",
       "keywords_or_terms": "свикване с протеза, първите дни с подвижна протеза",
@@ -226,7 +226,7 @@
       "kd": "",
       "source": "none",
       "drafted_date": "2026-12-11",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-11-svikvane-s-podvizhna-proteza",
       "pr": "",
       "gemini": "skipped",
@@ -242,7 +242,7 @@
     },
     {
       "id": "ed-0010",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/zabobol-kakvo-da-napravite/",
       "keywords_or_terms": "зъбобол, силен зъбобол, моментално спиране на зъбобол, зъбобол през нощта",
@@ -250,7 +250,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-12-12",
-      "posted_date": "",
+      "posted_date": "2026-12-21",
       "folder": "2026-12-12-zabobol-kakvo-da-napravite",
       "pr": "#443",
       "gemini": "human 100",
