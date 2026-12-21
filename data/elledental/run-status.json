@@ -1,15 +1,13 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-20T06:14:10Z",
-  "run_finished_utc": "2026-12-20T06:58:59Z",
-  "articles_written": 1,
-  "prs_opened": [
-    456
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFUHazAwMZuw8cPeXFo",
-  "note": "daily run 2026-12-20: seeds избит зъб (0 volume, not added) + миене на зъби (80/KD 0, rejected: covered by ed-0013; children's variants fold-in) researched with Ahrefs bg (384 units incl. 124 SERP overview). Topic: backlog row 7 (open, priority 7, owner request) херпес на устата 1,800/KD 0 → /saveti/herpes-na-ustata/, PR #456. Brand Gate 93/100 PASS WITH FIXES (87 before); Gemini check 1 calls 0/95/0 → edit pass 1 → check 2 professional 100 (pass). 1,265 words, 8 FAQ, 15 sources, 25 clinical items, 2 SVG. AI draft, not medically reviewed; review stamp and prices left out per the routine's rules. Open for the doctors: clinic rule for visits during a cold sore, 24 h cancellation exception, advice for frequent cold sores after dental work. Drafts waiting for doctor review: 16.",
+  "state": "running",
+  "run_started_utc": "2026-12-21T06:14:09Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFV2PTcBKS6PTHo3G6p",
+  "note": "daily run 2026-12-21 (off day: remarks + research only)",
   "progress": {
-    "phase": "done",
+    "phase": "research",
     "stage": null,
     "stage_index": null
   }
