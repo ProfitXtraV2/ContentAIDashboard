@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T17:09:23Z",
+  "generated_utc": "2026-12-21T17:30:42Z",
   "buffer": {
     "count": 9,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 5,
-    "approved": 4,
+    "drafted": 4,
+    "approved": 5,
     "posted": 7,
     "failed": 0
   },
@@ -358,7 +358,7 @@
     },
     {
       "id": "ed-0014",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/breketi-ili-alajneri/",
       "keywords_or_terms": "брекети, брекети или алайнери, невидими брекети, керамични брекети",
@@ -376,8 +376,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 38,
+      "verify_samples": [
+        "[VERIFY]",
+        "[VERIFY: one appliance is not inherently better than another; the choice is based on treatment goals and lifestyle — https://aaoinfo.org/whats-trending/braces-v",
+        "[VERIFY: braces use mild, constant pressure; clear aligners, like braces, gently move the teeth — https://my.clevelandclinic.org/health/treatments/24601-teeth-b",
+        "[VERIFY: metal or see-through ceramic brackets glued to each tooth and linked with wires; the wire applies a small amount of pressure which over time moves the ",
+        "[VERIFY: braces are non-removable, affixed to the teeth throughout treatment — https://aaoinfo.org/whats-trending/braces-vs-clear-aligners/]"
+      ]
     },
     {
       "id": "ed-0015",
