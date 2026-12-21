@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T17:30:42Z",
+  "generated_utc": "2026-12-21T17:34:37Z",
   "buffer": {
     "count": 9,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 4,
-    "approved": 5,
+    "drafted": 3,
+    "approved": 6,
     "posted": 7,
     "failed": 0
   },
@@ -387,7 +387,7 @@
     },
     {
       "id": "ed-0015",
-      "status": "drafted",
+      "status": "approved",
       "type": "blog-article",
       "query": "/saveti/rak-na-ezika-priznaci/",
       "keywords_or_terms": "рак на езика, рак на устната кухина, левкоплакия",
@@ -405,8 +405,14 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 65,
+      "verify_samples": [
+        "[VERIFY]",
+        "[VERIFY: any of these symptoms for more than two weeks, see a dentist or a doctor; call your dentist if any of these issues last longer than two weeks — https:/",
+        "[VERIFY: a long-lasting mouth ulcer is sometimes a sign of mouth cancer; in some cases the patches may be an early sign of cancer — https://www.nhs.uk/condition",
+        "[VERIFY: mouth ulcers are common and should clear up on their own within a week or 2 — https://www.nhs.uk/conditions/mouth-ulcers/]",
+        "[VERIFY: these symptoms are very common and can be caused by other conditions; having them does not definitely mean you have mouth cancer; most people with thes"
+      ]
     },
     {
       "id": "ed-0016",
