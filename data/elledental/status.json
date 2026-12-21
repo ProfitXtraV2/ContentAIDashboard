@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T20:15:28Z",
+  "generated_utc": "2026-12-21T06:14:51Z",
   "buffer": {
     "count": 16,
     "target": 3,
@@ -1130,6 +1130,42 @@
       "opportunity": {
         "score": 44,
         "band": "Moderate",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/afti-v-ustata/",
+      "researched_keywords": "афти в устата, афти в устата лечение, упорити афти в устата, афти в устата причини",
+      "volume": "1500",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 symptoms cluster (1,500; fold-in: афти в устата лечение 500/0, упорити афти в устата 200/0, афти в устата причини 150/0, снимки на афти в устата 300/KD not returned → describe appearance, no photos). Distinct from ed-0016 /saveti/herpes-na-ustata/ (that article names aphthae only as a differential; cross-link both ways). Not a keyword-map main term; related pages /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/. Write as recognise / when it heals / when to see a dentist or doctor (ulcer > 2–3 weeks); no medication or dose advice. Not folded in: ефикасно лекарство за афти в устата 600/0, лекарство за афти в устата 250/0 (medication advice); бабини рецепти за афти в устата 1,200/0, канела при афти в устата 400/0 (home remedies: at most a sourced caution, never a recommendation).",
+      "status": "candidate",
+      "date_researched": "2026-12-21",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/detska-pasta-za-zabi/",
+      "researched_keywords": "детска паста за зъби, детска паста за зъби без флуор, детска паста за зъби с флуор, паста за зъби детска",
+      "volume": "300",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Good KD 0 children's-teeth cluster (300; fold-in: детска паста за зъби без флуор 80/0, детска паста за зъби с флуор 30/KD not returned, паста за зъби детска 30/KD not returned, детска паста за зъби без флуорид 20, най добрата детска паста за зъби 20). Guide angle: fluoride amount by age (grain-of-rice / pea size), why fluoride-free is not recommended by dental bodies; also fold-in for /saveti/miene-na-zabi/ children's variants. Not a keyword-map main term; related page /profilaktika-i-obuchenie/ (head term „детска дентална профилактика“, not targeted), /lechenie-na-karies-pri-deca/. Brand/product rows not added (елгидиум, nordics).",
+      "status": "candidate",
+      "date_researched": "2026-12-21",
+      "opportunity": {
+        "score": 55,
+        "band": "Good",
         "winnable": true
       }
     }

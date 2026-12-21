@@ -1,13 +1,13 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-21T06:14:09Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2026-12-21T06:14:57Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFV2PTcBKS6PTHo3G6p",
-  "note": "daily run 2026-12-21 (off day: remarks + research only)",
+  "note": "daily run 2026-12-21 — off day: next article 2026-12-22 (newest drafted_date 2026-12-20). Remarks addressed: 0 (none open). Seeds researched with Ahrefs bg: афти в устата (1,500/KD 0 cluster, candidate) + детска паста за зъби (300/KD 0 cluster, candidate); 420 units spent (20 rows at 21 units/row), no overview/SERP call. WebPortals pre-flight: feature/elledental-hero-split is gone (merged), publisher files read from main. Gemini not run (no article). Drafts waiting for doctor review: 16.",
   "progress": {
-    "phase": "research",
+    "phase": "done",
     "stage": null,
     "stage_index": null
   }
