@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-22T07:13:00Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-22T07:41:08Z",
+  "articles_written": 1,
+  "prs_opened": [
+    471
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFUp3YsfzKgL7CUzckD",
-  "note": "daily run 2026-12-22 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN. Monthly SEO review 2026-12 not due. Writing vk-0368 Шампионска лига (top P0 backlog, 49000/kd14 STRONG, completes European-competitions cluster).",
+  "note": "daily run 2026-12-22 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 live CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 200->201/10. WROTE 1 NEW guide vk-0368 „Шампионска лига — формат, история и как се класират отборите“ (top open P0 backlog, owner-approved sports-guide batch). Evergreen tournament-format guide (guides-only: 0 operator/НАП/affiliate; 0 current standings/results/draws/fixtures/winner/odds/predictions). TOP-TIER PILLAR completing the European-competitions cluster — siblings Лига Европа vk-0319 / Лига на конференциите vk-0322 / Лига на нациите vk-0324 all live; distinct primary keyword. Ahrefs bg шампионска лига 49000/kd14 STRONG winnable (re-verified 2026-12-22; EN 'champions league' 12000/kd72 above cap — not the target). Dedup vs queue (0 champions/шампионска) + live sitemap (236 URL, 0 champions/shampion slug) + bank = clean; anti-cannibal distinct pillar. Facts cross-verified EN Wikipedia + UEFA.com official format explainer (2026-12-22): основан 1955 (Купа на европейските шампиони, L'Équipe), първи сезон 1955/56 (16 отбора), финал 13.06.1956 Реал Мадрид 4:3 Реймс, групова фаза 1991, име „Шампионска лига“ 1992, по неск. клуба/държава от 1997/98; швейцарски модел от 2024/25: 36 отбора обща класация, 3/1 т., 8 мача (4+4), 4 урни по 9 по коефициент; 1-8 директно 1/8-финал, 9-24 плейоф, 25-36 отпадат (без слизане в ЛЕ); елиминации по 2 срещи, финал единичен мач неутрален стадион; влизане = домашни класирания + коефициент, шампионски/лигов път, 2 European Performance Spots (механизъм); рекорди Реал Мадрид 15 (първите 5 подред 1955-60), Милан 7, Ливърпул/Байерн 6, Барселона 5, Аякс 4, Интер/Ман Юнайтед 3, 13 клуба >1 титла. Актуален носител НЕ печатан (евъргрийн). Recalc 06: 8+16+12=36 ✓, 4×9=36 ✓, 7+29=36 ✓. Gate 95 PASS 0-crit. Gemini Step-7 keep-best: HL 25→humaniser p1→35→humaniser p2→35 (MAX_GEMINI_PASSES=2 reached), kept pass 2 (highest HL + best text: removed calque 'започва живота си', split fact-stacking, word→digit, dropped signpost); ai 65 (<80 след капа) → MARKED FOR HUMAN; style-only, 0 факти/числа/линкове/RG пипнати (detector anchors ~65% AI on dense factual BG, same as sibling turnir guides). Step-8 img:2 — infographic shampionska-liga-format.svg (всички числа 1:1 от 05b, Chromium render clean 0 overlap/clip) + decorative hero shampionska-liga-stadion-hero.webp 21.8KB (празен стадион вечер, 0 лога/лица/текст/трофеи); Gemini image review 100/100 PASS pass 1, 0 integrity. ~771 думи, 0 surviving flags, 7 LIVE internal links вкл. 3 сиблинг турнира + футболен хъб (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #471 open; review request to GTodorov9 N/A (owner е author of PR — visible in owner list); scheduled autopilot ends cleanly, human owns Step-6 review/approval/merge. Step-6 keyword research LIGHT pass: Ahrefs units healthy (~82.8k remaining, reset 2027-01-15); re-verified 4 open P0 backlog keywords — шампионска лига 49000/kd14 (written), бенфика 2300/kd1 (drift kd 2→1, row updated), роберт левандовски 2500/kd0 (vol up from 1200, row updated), монополи 2700/kd0 (unchanged) — all winnable; NV Casino open rows correctly held open with blocked notes (out-of-scope operator reviews under guides-only); research bank healthy. Board: content-queue vk-0368 drafted (gemini ai 65, PR #471, img:2 review 100); backlog Шампионска лига row -> written; dashboard rebuilt (buffer 201/10); feed refreshed (approved-only; vk-0368 drafted, not exposed). NO flags resolved, nothing posted/merged/fabricated.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-22-shampionska-liga",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 6,
-    "stage": "Light re-check"
+    "stage_index": null,
+    "stage": null
   }
 }
