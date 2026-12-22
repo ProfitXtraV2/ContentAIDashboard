@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFUp3YsfzKgL7CUzckD",
-  "note": "daily run 2026-12-22 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Starting topic selection.",
+  "note": "daily run 2026-12-22 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN. Monthly SEO review 2026-12 not due. Writing vk-0368 Шампионска лига (top P0 backlog, 49000/kd14 STRONG, completes European-competitions cluster).",
   "progress": {
-    "phase": "selecting",
+    "phase": "writing",
     "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
+    "article_slug": "2026-12-22-shampionska-liga",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
