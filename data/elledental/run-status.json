@@ -6,5 +6,25 @@
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSYAmprdS3igvqFWHt",
   "note": "daily run 2026-12-22",
-  "progress": {"phase": "research", "stage": null, "stage_index": null}
+  "progress": {
+    "phase": "writing",
+    "article_slug": "voda-za-usta-koga-e-nuzhna",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
+  }
 }
