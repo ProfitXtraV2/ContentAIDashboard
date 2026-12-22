@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1380" viewBox="0 0 1200 1380" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Кога да използвате водата за уста</title>
+  <desc id="d">Два пъти дневно: мийте зъбите около 2 минути с паста с флуор, после само изплюйте пастата, без да изплаквате устата. Всеки ден: почиствайте между зъбите с конец или междузъбни четки. По друго време, например след обяд: вода за уста, ако Ви е нужна, а не веднага след миенето. След вода за уста с флуор: не яжте и не пийте 30 минути.</desc>
+  <defs>
+    <clipPath id="c1"><rect x="48" y="180" width="1104" height="302" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="48" y="514" width="1104" height="250" rx="24"/></clipPath>
+    <clipPath id="c3"><rect x="48" y="796" width="1104" height="250" rx="24"/></clipPath>
+    <clipPath id="c4"><rect x="48" y="1078" width="1104" height="198" rx="24"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1380" fill="#FFFFFF"/>
+  <text x="600" y="96" font-size="58" font-weight="700" text-anchor="middle" fill="#363738">Кога да използвате водата за уста</text>
+  <line x1="540" y1="136" x2="660" y2="136" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+
+  <rect x="48" y="180" width="1104" height="302" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="180" width="16" height="302" fill="#986E00" clip-path="url(#c1)"/>
+  <text x="104" y="254" font-size="48" font-weight="700" fill="#7A5A12">Два пъти дневно</text>
+  <text x="104" y="332" font-size="40" fill="#363738">Мийте зъбите около 2 минути с паста с флуор.</text>
+  <text x="104" y="384" font-size="40" fill="#363738">После само изплюйте пастата,</text>
+  <text x="104" y="436" font-size="40" fill="#363738">без да изплаквате устата.</text>
+
+  <rect x="48" y="514" width="1104" height="250" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="514" width="16" height="250" fill="#986E00" clip-path="url(#c2)"/>
+  <text x="104" y="588" font-size="48" font-weight="700" fill="#7A5A12">Всеки ден</text>
+  <text x="104" y="666" font-size="40" fill="#363738">Почиствайте между зъбите</text>
+  <text x="104" y="718" font-size="40" fill="#363738">с конец или междузъбни четки.</text>
+
+  <rect x="48" y="796" width="1104" height="250" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="796" width="16" height="250" fill="#986E00" clip-path="url(#c3)"/>
+  <text x="104" y="870" font-size="48" font-weight="700" fill="#7A5A12">По друго време, например след обяд</text>
+  <text x="104" y="948" font-size="40" fill="#363738">Вода за уста, ако Ви е нужна,</text>
+  <text x="104" y="1000" font-size="40" fill="#363738">а не веднага след миенето.</text>
+
+  <rect x="48" y="1078" width="1104" height="198" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="1078" width="16" height="198" fill="#363738" clip-path="url(#c4)"/>
+  <text x="104" y="1152" font-size="48" font-weight="700" fill="#363738">След вода за уста с флуор</text>
+  <text x="104" y="1230" font-size="40" fill="#363738">Не яжте и не пийте 30 минути.</text>
+
+  <text x="600" y="1346" font-size="36" text-anchor="middle" fill="#5B5C5E">ELLE Dental Clinic</text>
+</svg>

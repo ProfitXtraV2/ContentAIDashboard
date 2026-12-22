@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21T17:34:37Z",
+  "generated_utc": "2026-12-22T07:03:16Z",
   "buffer": {
-    "count": 9,
+    "count": 10,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 3,
+    "drafted": 4,
     "approved": 6,
     "posted": 7,
     "failed": 0
@@ -442,6 +442,29 @@
         "[VERIFY]",
         "[VERIFY: oral herpes is an infection of the lips, mouth or gums, usually caused by HSV-1; painful, fluid-filled blisters on or around the lips — https://medline"
       ]
+    },
+    {
+      "id": "ed-0017",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/voda-za-usta-koga-e-nuzhna/",
+      "keywords_or_terms": "вода за уста, кога се използва вода за уста",
+      "volume": "1700",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-22",
+      "posted_date": "",
+      "folder": "2026-12-22-voda-za-usta-koga-e-nuzhna",
+      "pr": "#470",
+      "gemini": "human 100",
+      "notes": "Backlog priority 8 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-22. Brand Gate 94/100 (PASS WITH FIXES, 86 before fixes); Gemini professional 100; 1,247 words, 8 FAQ, 21 sources, 32 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: routine mouthwash advice, child age for fluoride rinse, rinsing from day 2 after extraction; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -581,8 +604,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: вода за уста 1,700 KD 0 (TP 300).",
-      "status": "open",
-      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: when a mouthwash helps and when it does not, fluoride vs antiseptic rinses, not a replacement for brushing, when not to use right after brushing (NHS). No brand names. Related: /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
+      "status": "written",
+      "notes": "drafted 2026-12-22, PR #470, awaiting doctor review. group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: when a mouthwash helps and when it does not, fluoride vs antiseptic rinses, not a replacement for brushing, when not to use right after brushing (NHS). No brand names. Related: /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -1178,6 +1201,24 @@
       "opportunity": {
         "score": 55,
         "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/sled-postavyane-na-koronka/",
+      "researched_keywords": "дискомфорт след поставяне на коронка, хранене след поставяне на коронка, болка след поставяне на коронка",
+      "volume": "30",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small KD 0 after-treatment cluster (30/0, at MIN_VOLUME; fold-in: хранене след поставяне на коронка 10/KD not returned, болка след поставяне на коронка 0). Guide: what is usual in the first days after a crown, bite check, eating, when to call the clinic. Related: /zabni-koroni/. Weak volume: write only when nothing stronger is open.",
+      "status": "candidate",
+      "date_researched": "2026-12-22",
+      "opportunity": {
+        "score": 42,
+        "band": "Moderate",
         "winnable": true
       }
     }
