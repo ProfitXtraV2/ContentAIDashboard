@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-23T06:13:53Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2026-12-23T06:14:41Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFV8yqxLEKdmhBsoXRj",
-  "note": "daily run 2026-12-23 — off day (newest drafted_date 2026-12-22): remarks + research only",
+  "note": "daily run 2026-12-23 — off day: next article 2026-12-24 (newest drafted_date 2026-12-22). Remarks addressed: 0 (none open). Seeds researched with Ahrefs bg: клатещ се зъб (стабилизиране на клатещ се зъб 70/KD 0, candidate) + смучене на палец (40, KD not returned, candidate, not yet eligible); 428 units spent (378 matching-terms for 18 rows + 50 one overview). No topic chosen (off day); strongest open work remains the backlog. Gemini: not run (no article). WebPortals publisher read from main @ 61548acf. Drafts waiting for doctor review: 10.",
   "progress": {
-    "phase": "research",
-    "stage": "Research",
-    "stage_index": 0
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }

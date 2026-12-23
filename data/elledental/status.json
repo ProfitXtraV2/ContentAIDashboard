@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T07:03:16Z",
+  "generated_utc": "2026-12-23T06:14:33Z",
   "buffer": {
     "count": 10,
     "target": 3,
@@ -1221,6 +1221,38 @@
         "band": "Moderate",
         "winnable": true
       }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/klatesht-se-zab/",
+      "researched_keywords": "стабилизиране на клатещ се зъб, клатещ се зъб, клатещ се зъб лечение",
+      "volume": "70",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Modest KD 0 symptoms cluster (70/0; fold-in: клатещ се зъб 20/0, клатещ се зъб лечение 10/KD not returned). Guide: why an adult tooth loosens (gum disease, injury, grinding), why it needs an examination soon, what splinting/stabilisation is in general terms, when to seek urgent care after a blow. Not added: „как да извадим клатещ се зъб“ 10 (DIY extraction; at most a children's baby-tooth fold-in, never adult advice), съновник and dog rows. Not a keyword-map main term; related /diagnostika-i-lechenie-na-gingivit-i-parodontit/ (head term „пародонтоза“, not targeted).",
+      "status": "candidate",
+      "date_researched": "2026-12-23",
+      "opportunity": {
+        "score": 44,
+        "band": "Moderate",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/smuchene-na-palets/",
+      "researched_keywords": "смучене на палец, против смучене на палец",
+      "volume": "40",
+      "kd": "",
+      "intent": "informational (Ahrefs overview intents)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small children's-teeth cluster (40, KD not returned even by overview; fold-in: против смучене на палец 20/KD not returned). Guide: when thumb-sucking affects the bite, gentle ways to stop, when to ask a dentist. Not eligible under the selection rule until a KD is measured. Not added: хомеопатия, лак/ръкавичка product rows (0 volume). Related /profilaktika-i-obuchenie/ (head term not targeted).",
+      "status": "candidate",
+      "date_researched": "2026-12-23",
+      "opportunity": null
     }
   ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",
