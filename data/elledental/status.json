@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-23T06:14:33Z",
+  "generated_utc": "2026-12-23T15:09:05Z",
   "buffer": {
-    "count": 10,
+    "count": 9,
     "target": 3,
     "deficit": 0,
     "ok": true
@@ -9,8 +9,8 @@
   "counts": {
     "in-progress": 0,
     "drafted": 4,
-    "approved": 6,
-    "posted": 7,
+    "approved": 5,
+    "posted": 8,
     "failed": 0
   },
   "rows": [
@@ -271,7 +271,7 @@
     },
     {
       "id": "ed-0011",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/madrec-koga-se-vadi/",
       "keywords_or_terms": "мъдрец, мъдреци, никнене на мъдрец, след вадене на мъдрец, болка от мъдрец",
@@ -279,7 +279,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-12-13",
-      "posted_date": "",
+      "posted_date": "2026-12-23",
       "folder": "2026-12-13-madrec-koga-se-vadi",
       "pr": "#445",
       "gemini": "human 98",
