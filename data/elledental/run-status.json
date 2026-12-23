@@ -1,16 +1,14 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-22T06:13:59Z",
-  "run_finished_utc": "2026-12-22T07:03:23Z",
-  "articles_written": 1,
-  "prs_opened": [
-    470
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFSYAmprdS3igvqFWHt",
-  "note": "daily run 2026-12-22 — article day (newest drafted_date 2026-12-20). Remarks addressed: 0 (none open). Seeds researched with Ahrefs bg: след поставяне на коронка (дискомфорт след поставяне на коронка 30/KD 0, candidate) + мост или протеза (0 volume, none recorded); 328 units spent (116 matching-terms for 5 rows + 212 one SERP check of „вода за уста“). Topic: backlog row 8 /saveti/voda-za-usta-koga-e-nuzhna/ (вода за уста 1,700 KD 0; open backlog rows go first, lowest priority number). Brand Gate 94/100 PASS WITH FIXES; Gemini professional 100 (check 1, PASS). 1,247 words, 8 FAQ, 21 sources, 32 clinical items, 1 SVG. PR #470, no review stamp (routine rule). WebPortals publisher read from main @ bc58f60. Drafts waiting for doctor review: 10.",
+  "state": "running",
+  "run_started_utc": "2026-12-23T06:13:53Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFV8yqxLEKdmhBsoXRj",
+  "note": "daily run 2026-12-23 — off day (newest drafted_date 2026-12-22): remarks + research only",
   "progress": {
-    "phase": "done",
-    "stage": null,
-    "stage_index": null
+    "phase": "research",
+    "stage": "Research",
+    "stage_index": 0
   }
 }
