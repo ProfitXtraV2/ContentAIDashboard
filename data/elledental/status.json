@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-23T15:09:05Z",
+  "generated_utc": "2026-12-24T07:20:10Z",
   "buffer": {
-    "count": 9,
+    "count": 10,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 4,
+    "drafted": 5,
     "approved": 5,
     "posted": 8,
     "failed": 0
@@ -465,6 +465,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0018",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/hialuronova-kiselina/",
+      "keywords_or_terms": "хиалуронова киселина, хиалуронова киселина за устни, филъри за устни",
+      "volume": "1700",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-24",
+      "posted_date": "",
+      "folder": "2026-12-24-hialuronova-kiselina",
+      "pr": "#474",
+      "gemini": "human 100",
+      "notes": "Backlog priority 9 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-24. Brand Gate 93/100 (PASS WITH FIXES, 89 before fixes); Gemini professional 100; 1,474 words, 8 FAQ, 12 sources, 27 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: clinic zones/lip filler, who performs + control visit, minimum age, swelling duration, hyaluronidase plan; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -622,8 +645,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: хиалуронова киселина 1,700 KD 0 (TP 250); филъри за устни 350 KD 0; уголемяване на устни 150 KD 0.",
-      "status": "open",
-      "notes": "group: Injectables. Owner request 2026-12-11 (high-volume topics). Guide: what hyaluronic acid is, cosmetic creams vs injected fillers vs skin boosters, risks and who should not have injections. Must not target „дермални филъри“ or „мезотерапия“ (main terms of the two pages); no product names, no before/after promises, no prices. Related: /dermalni-filari/, /mezoterapija-i-biorevitalizacija/.",
+      "status": "written",
+      "notes": "drafted 2026-12-24, PR #474, awaiting doctor review. group: Injectables. Owner request 2026-12-11 (high-volume topics). Guide: what hyaluronic acid is, cosmetic creams vs injected fillers vs skin boosters, risks and who should not have injections. Must not target „дермални филъри“ or „мезотерапия“ (main terms of the two pages); no product names, no before/after promises, no prices. Related: /dermalni-filari/, /mezoterapija-i-biorevitalizacija/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -1252,6 +1275,38 @@
       "suggestion": "Small children's-teeth cluster (40, KD not returned even by overview; fold-in: против смучене на палец 20/KD not returned). Guide: when thumb-sucking affects the bite, gentle ways to stop, when to ask a dentist. Not eligible under the selection rule until a KD is measured. Not added: хомеопатия, лак/ръкавичка product rows (0 volume). Related /profilaktika-i-obuchenie/ (head term not targeted).",
       "status": "candidate",
       "date_researched": "2026-12-23",
+      "opportunity": null
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/interdentalna-chetka/",
+      "researched_keywords": "интердентална четка, интердентална четка за зъби, интердентална четка за брекети, колко време се използва интердентална четка",
+      "volume": "200",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Good KD 0 everyday-hygiene cluster (200/0; fold-in: интердентална четка за зъби 150/KD not returned, интердентална четка за брекети 30, колко време се използва интердентална четка 10). Close to the конец за зъби candidate: write one cleaning-between-teeth guide, not two. Price, „мнения“ and brand (gum) rows not added.",
+      "status": "candidate",
+      "date_researched": "2026-12-24",
+      "opportunity": {
+        "score": 50,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/pochistvane-na-proteza/",
+      "researched_keywords": "почистване на протези",
+      "volume": "30",
+      "kd": "",
+      "intent": "informational + commercial + local (Ahrefs overview intents)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Rejected: small (30, KD not returned), partly local/commercial intent, and denture cleaning is already a section of the posted article /saveti/svikvane-s-podvizhna-proteza/ (ed-0009); a near-duplicate, at most a fold-in there. Recorded so later runs do not pick it up again.",
+      "status": "rejected",
+      "date_researched": "2026-12-24",
       "opportunity": null
     }
   ],

@@ -1,30 +1,16 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-24T06:14:37Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-24T07:20:18Z",
+  "articles_written": 1,
+  "prs_opened": [
+    474
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFVuxne834nyHrs1biY",
-  "note": "daily run 2026-12-24: 2 seeds researched (310 units); writing backlog row 9",
+  "note": "daily run 2026-12-24 — article day (newest drafted_date was 2026-12-22). Remarks addressed: 0 (none open). Seeds researched with Ahrefs bg: интердентална четка (200/KD 0, candidate) + почистване на протеза (почистване на протези 30, KD not returned, rejected: covered by ed-0009); 450 units spent (260 matching-terms for 12 rows + 50 overview + 140 SERP overview for хиалуронова киселина). Topic: backlog row 9 /saveti/hialuronova-kiselina/ (хиалуронова киселина 1,700/KD 0), the lowest-priority open backlog row. Brand Gate 93/100 PASS WITH FIXES; Gemini professional 100 (PASS); 1,474 words, 8 FAQ, 12 sources, 27 clinical items, 1 SVG; PR #474 (no review stamp, per routine). WebPortals publisher read from main @ 42aec83 (hero-split branch gone). Drafts waiting for doctor review: 10.",
   "progress": {
-    "phase": "writing",
-    "article_slug": "hialuronova-kiselina",
-    "stages": [
-      "Research",
-      "Brief",
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Professional edit",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Infographics",
-      "Verification",
-      "Gemini",
-      "PR"
-    ],
-    "stage_index": 12,
-    "stage": "PR"
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }
