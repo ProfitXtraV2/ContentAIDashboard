@@ -1,30 +1,17 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-23T07:14:21Z",
-  "run_finished_utc": "2026-12-23T07:36:27Z",
-  "articles_written": 1,
-  "prs_opened": [
-    472
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFU5tmSuycq8toEoRWb",
-  "note": "daily run 2026-12-23 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 live CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 199->200/10. WROTE 1 NEW guide vk-0369 „Бенфика — история, трофеи и легенди на клуба“ (top open P0 backlog, owner-approved 2026-11-07). Evergreen European-giant club profile (guides-only: 0 operator/НАП/affiliate; 0 standings/results/fixtures/transfers/odds/predictions). Ahrefs bg бенфика 2300/kd2 WIN winnable (re-verified 2026-12-23; kd drift 1->2). Dedup vs queue (0 benfica) + live sitemap (238 URL, 0 benfik) + bank = clean; anti-cannibal distinct pillar, sibling European-giant profiles live (Реал/Барса/Ювентус/Ливърпул/Атлетико). Facts cross-verified EN Wikipedia (Бенфика + Еузебио) + WebSearch (2026-12-23): основан 28.02.1904 (Sport Lisboa), сливане 13.09.1908 -> Sport Lisboa e Benfica; прякори Орлите/Червените/Славният, част от „Тримата големи“; „Ещадио да Луш“ сегашен 2003 ~64 000, стар 1954 ~120 000 в средата на 80-те; 2 поредни КЕШ 1961 (3:2 Барселона) + 1962 (5:3 Реал Мадрид), треньор Бела Гутман; проклятието на Гутман (легенда/спорни думи) -> загубени финали 1963/1965/1968/1988/1990 КЕШ-ШЛ + 1983/2013/2014 УЕФА-ЛЕ; рекордьор Португалия 38 титли (към 2026); клубен рекорд 103 гола 1963/64 (26 мача); Еузебио „Черната пантера“/„краля“, 473 гола/440 мача, Златна топка 1965, голмайстор СП 1966 с 9 гола, в клуба 1961-1975, роден 1942 Мозамбик/починал 2014, статуя пред стадиона; Гинес 2006 — 160 398 членове. Recalc 06: КЕШ 1961+1962=2 ✓. Gate 95 PASS 0-crit. Gemini Step-7 keep-best: HL 25 (AI patterns 75%) -> humaniser p1 -> HL 95 (Likely human-written 95%) PASS in 1 pass; kept pass 1; human 95; style-only (кратна грандиозна увертюра/поетичен пълнеж/сигнпостинг/forced casino bridge изрязани), 0 факти/числа/линкове/RG/byline/brand пипнати. Step-8 img:2 — infographic benfika-v-chisla.svg (10 числа 1:1 от 05b, Chromium render clean 0 overlap/clip) + decorative hero benfika-hero.webp 18.2KB (абстрактен геометричен орел над силует на трибуна при залез, 0 лога/лица/текст/крест/хазарт); Gemini image review 100/100 PASS pass 1, 0 integrity. ~765 думи, 0 surviving flags, 8 LIVE internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #472 open; review request to GTodorov9 N/A (owner е author на PR); scheduled autopilot ends cleanly, human owns Step-6 review/approval/merge. Step-6 keyword research LIGHT pass (wrote from backlog): Ahrefs re-verified open P0 backlog — бенфика 2300/kd2 (written), роберт левандовски 1200/kd0, монополи 2700/kd0 (unchanged); остават open P0 Левандовски (2500/kd0) + Монополи (2700/kd0) за следващите фири; NV Casino open rows correctly held open with blocked notes (out-of-scope operator reviews под guides-only); research bank healthy (no churn this light run). Board: content-queue vk-0369 drafted (gemini human 95, PR #472, img:2 review 100); backlog Бенфика row -> written; dashboard rebuilt (buffer 200/10); feed refreshed (approved-only; vk-0369 drafted, not exposed). NO flags resolved, nothing posted/merged/fabricated.",
+  "state": "running",
+  "run_started_utc": "2026-12-24T07:14:44Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFVvkAh5NAdNS6i4JEZ",
+  "note": "daily run 2026-12-24 — throttled MAX_PER_RUN=1. Entry reconcile: 0 in-progress rows (all 369 queue rows terminal: 193 drafted / 5 approved / 170 posted / 1 failed). Monthly SEO review 2026-12 already done (not due). Buffer 198/10. Selecting topic.",
   "progress": {
-    "phase": "done",
-    "article_index": 1,
+    "phase": "reconcile",
+    "article_index": null,
     "article_total": 1,
-    "article_slug": "2026-12-23-benfika-istoriya-trofei",
-    "stages": [
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Humaniser",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Images",
-      "Verification",
-      "PR"
-    ],
+    "article_slug": null,
+    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
     "stage_index": null,
     "stage": null
   }
