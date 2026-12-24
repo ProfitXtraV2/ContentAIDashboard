@@ -5,10 +5,26 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFVuxne834nyHrs1biY",
-  "note": "daily run 2026-12-24",
+  "note": "daily run 2026-12-24: 2 seeds researched (310 units); writing backlog row 9",
   "progress": {
-    "phase": "preflight",
-    "stage": null,
-    "stage_index": null
+    "phase": "writing",
+    "article_slug": "hialuronova-kiselina",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
   }
 }
