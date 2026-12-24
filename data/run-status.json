@@ -5,14 +5,14 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFVvkAh5NAdNS6i4JEZ",
-  "note": "daily run 2026-12-24 — throttled MAX_PER_RUN=1. Entry reconcile: 0 in-progress rows (all 369 queue rows terminal: 193 drafted / 5 approved / 170 posted / 1 failed). Monthly SEO review 2026-12 already done (not due). Buffer 198/10. Selecting topic.",
+  "note": "daily run 2026-12-24 — throttled MAX_PER_RUN=1. Reconcile CLEAN (0 in-progress). Monthly SEO review 2026-12 done (not due). Buffer 198/10. Writing 1 NEW guide vk-0370 „Роберт Левандовски — кариера, рекорди, трофеи и стил на игра“ (top open P0 backlog, owner-approved 2026-11-07). Evergreen player profile; guides-only (0 operator/НАП/affiliate).",
   "progress": {
-    "phase": "reconcile",
-    "article_index": null,
+    "phase": "writing",
+    "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
+    "article_slug": "2026-12-24-robert-levandovski-kariera-rekordi-stil",
     "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
