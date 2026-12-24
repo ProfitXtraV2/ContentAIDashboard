@@ -5,14 +5,25 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFVvkAh5NAdNS6i4JEZ",
-  "note": "daily run 2026-12-24 — throttled MAX_PER_RUN=1. Reconcile CLEAN (0 in-progress). Monthly SEO review 2026-12 done (not due). Buffer 198/10. Writing 1 NEW guide vk-0370 „Роберт Левандовски — кариера, рекорди, трофеи и стил на игра“ (top open P0 backlog, owner-approved 2026-11-07). Evergreen player profile; guides-only (0 operator/НАП/affiliate).",
+  "note": "daily run 2026-12-24 — vk-0370 Левандовски: Brand Gate PASS 95; Step-7 Gemini keep-best initial 15 -> p2 85 PASS (human 85). Now Step-8 images.",
   "progress": {
     "phase": "writing",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-24-robert-levandovski-kariera-rekordi-stil",
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 7,
+    "stage": "Images"
   }
 }
