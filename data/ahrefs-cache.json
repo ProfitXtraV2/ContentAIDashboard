@@ -3047,7 +3047,7 @@
 }
 },
 "bg|дартс": {
-"fetched": "2026-11-16",
+"fetched": "2026-12-25",
 "row": {
 "cpc": 7,
 "difficulty": 0,
@@ -3062,7 +3062,7 @@
 "keyword": "дартс",
 "volume": 800
 },
-"trend": "down"
+"trend": "flat"
 },
 "bg|дартс правила": {
 "fetched": "2026-10-31",
@@ -4108,9 +4108,45 @@
 },
 "trend": "up"
 },
+"bg|монополи игра": {
+"fetched": "2026-12-25",
+"row": {
+"cpc": 6,
+"difficulty": 0,
+"intents": {
+"branded": true,
+"commercial": true,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": true
+},
+"keyword": "монополи игра",
+"volume": 350
+},
+"trend": "down"
+},
 "bg|монополи лайв": {
 "fetched": "2026-10-31",
 "row": {}
+},
+"bg|монополи правила": {
+"fetched": "2026-12-25",
+"row": {
+"cpc": 1,
+"difficulty": 0,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "монополи правила",
+"volume": 90
+},
+"trend": "up"
 },
 "bg|мохамед салах": {
 "fetched": "2026-12-07",
@@ -4436,10 +4472,10 @@
 }
 },
 "bg|реми": {
-"fetched": "2026-11-16",
+"fetched": "2026-12-25",
 "row": {
 "cpc": 10,
-"difficulty": 27,
+"difficulty": 0,
 "intents": {
 "branded": false,
 "commercial": true,
