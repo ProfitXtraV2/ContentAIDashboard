@@ -5,14 +5,25 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFT7fA7eG3V98TrLFWC",
-  "note": "daily run 2026-12-25 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 pending HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 198/10. Selecting top open P0 backlog: Монополи (board-game guide).",
+  "note": "daily run 2026-12-25 — throttled MAX_PER_RUN=1. Reconcile CLEAN. Writing vk-0371 Монополи (board-game guide, 2700/kd0 WIN).",
   "progress": {
-    "phase": "reconcile",
-    "article_index": null,
+    "phase": "writing",
+    "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "article_slug": "2026-12-25-monopoli-pravila-strategii",
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
