@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T07:20:10Z",
+  "generated_utc": "2026-12-25T06:15:23Z",
   "buffer": {
     "count": 10,
     "target": 3,
@@ -1307,6 +1307,38 @@
       "suggestion": "Rejected: small (30, KD not returned), partly local/commercial intent, and denture cleaning is already a section of the posted article /saveti/svikvane-s-podvizhna-proteza/ (ed-0009); a near-duplicate, at most a fold-in there. Recorded so later runs do not pick it up again.",
       "status": "rejected",
       "date_researched": "2026-12-24",
+      "opportunity": null
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/zhalti-zabi-prichini/",
+      "researched_keywords": "жълти зъби, как да се отървем от жълти зъби, жълти зъби при деца, жълти зъби при дете",
+      "volume": "90",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "KD 0 practical-guide cluster (90/0; fold-in: как да се отървем от жълти зъби 10, жълти зъби при деца 10, жълти зъби при дете 10, all KD not returned). Guide: why teeth turn yellow (stains, tartar, enamel thinning, medicines in childhood), what helps at home, when to see a dentist. Must not target „избелване на зъби“ (/izbelvane-na-zabi/ head term): link it, plus /pochistvane-na-zaben-kamak-i-polirane/. Not added: бг мама (forum/navigational), червило (cosmetics), съновник (non-dental), 0-volume variants.",
+      "status": "candidate",
+      "date_researched": "2026-12-25",
+      "opportunity": {
+        "score": 44,
+        "band": "Moderate",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/implant-ili-most/",
+      "researched_keywords": "имплант или мост, мост или имплант, зъбен мост или имплант",
+      "volume": "60",
+      "kd": "",
+      "intent": "informational (Ahrefs overview intents)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Comparison cluster (60, KD not returned by matching-terms or overview; fold-in: мост или имплант 30, зъбен мост или имплант 20). Not eligible until a KD is measured. Caution: the clinic has no implant page among the 28 (related /zabni-mostove/ only), so the article would need the clinic's own answer on whether it places implants or refers; do not write without that fact. Not added: Russian-language rows, отзиви / мнения / форум (0 volume).",
+      "status": "candidate",
+      "date_researched": "2026-12-25",
       "opportunity": null
     }
   ],

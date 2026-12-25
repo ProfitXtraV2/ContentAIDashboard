@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-25T06:14:18Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2026-12-25T06:15:32Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFVP6eTUVS37weoP1Wx",
-  "note": "daily run 2026-12-25 — off day (newest drafted_date 2026-12-24): remarks + keyword research only",
+  "note": "daily run 2026-12-25 — off day: next article 2026-12-26 (newest drafted_date 2026-12-24). Remarks addressed: 0 (none open). No in-progress row. Seeds researched with Ahrefs bg: жълти зъби (90/KD 0, candidate /saveti/zhalti-zabi-prichini/) + имплант или мост (60, KD not returned even by overview, candidate not yet eligible; clinic has no implant page). 470 units spent (420 matching-terms for 20 rows + 50 overview); workspace usage 124,562 → 125,032. WebPortals publisher read from main @ 353aca0 (hero-split branch gone). Drafts waiting for doctor review: 10.",
   "progress": {
-    "phase": "research",
-    "stage": "Research",
-    "stage_index": 0
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }
