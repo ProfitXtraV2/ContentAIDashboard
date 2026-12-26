@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-26T07:14:55Z",
+  "generated_utc": "2026-12-26T07:41:27Z",
   "buffer": {
-    "count": 199,
+    "count": 200,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 195,
+    "drafted": 196,
     "approved": 4,
     "posted": 171,
     "failed": 1
@@ -7714,6 +7714,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0372",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Дартс — правила, точкуване и как се играе (501, чекаут)",
+      "keywords_or_terms": "дартс, дартс правила, как се играе дартс, правила на дартс 501, дартс точкуване",
+      "volume": "800",
+      "kd": "0",
+      "source": "research",
+      "drafted_date": "2026-12-26",
+      "posted_date": "",
+      "folder": "2026-12-26-darts-pravila",
+      "pr": "#478",
+      "gemini": "skipped",
+      "notes": "daily run 2026-12-26 (throttled MAX_PER_RUN=1); research-bank top candidate (Opportunity 80 Strong, winnable). Ahrefs bg re-verified 2026-12-26: дартс 800/kd0 (informational+commercial+transactional) WIN; дартс правила 90/kd0; как се играе дартс vol0 fold-in. Evergreen sport/game-rules guide (guides-only scope: 0 operator/НАП/affiliate; universal rules from WDF/PDC + game DB). Dedup clean: 0 darts in queue (any status) + backlog; site:vsichkikazina.bg дартс = 0 indexed pages (live sitemap.xml itself anti-bot-blocked this run). Anti-cannibal: distinct darts pillar, siblings снукър/тенис/баскетбол live. Facts en.wikipedia Darts/Dartboard + PDC + DRA: 501 (301; 701/1001 отборни), 3 стрели/ход, double-out (центърът брои за двойно), double-in вариант, бюст (<0/=1/0 без двойно → ход анулиран, връщане на старта); мишена 20 сектора, тройно ×3/двойно ×2, външно ябълко 25/център 50, тройка 20=60, макс 180, най-висок чекаут 170 (Т20+Т20+център), nine-darter 180+180+141; подредба 20,1,18,4,... (високо до ниско, Гамлин по традиция/недоказано); диаметър 451 мм, център 1,73 м, оче 2,37 м; PDC/WDF (WDF година умишлено пропусната — 1974/1976 конфликт). Recalc 60+60+50=170 ✓; 180+180+141=501 ✓. Gate 96→PASS 97/100 0-crit. Gemini Step-7 TEXT = GEMINI_ERROR HTTP 402 (credits depleted, същото като 2026-11-10/11/12) → skipped per daily-run; keep-best = initial 05b (0 em-dash, varied, асиметричен финал); gemini=skipped. Step-8 img:1 (инфографика darts-pravila-v-chisla.svg, 10 числа 1:1 от 05b, Chromium render clean 0 overlap/clip; AI hero skipped HTTP 402 → hero ref removed from 05b, ships infographic alone; Gemini image review skipped HTTP 402 → manual integrity PASS, 0 logos/faces/fabricated numbers/glamorised winning). ~813 думи, 0 surviving flags, 7 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #478 open; review request to owner N/A (owner=author на PR). Autopilot ends cleanly, human owns Step-6. NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: top up Gemini/AI Studio prepayment credits (blocks Step-7 text + Step-8 image reviews).",
+      "opportunity": {
+        "score": 80,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -9959,8 +9982,8 @@
       "trend": "down",
       "checked": "ahrefs",
       "suggestion": "RE-VERIFY 2026-11-16 (Ahrefs bg): base „дартс\" 800/kd0 (↑ значително от 90 — силен long-tail head, trend ↓ сезонно но стабилен); winnable, остава кандидат, подсилен. NEW candidate (discovery 2026-10-31, Ahrefs bg): „дартс правила\" 90/kd0 (informational, ↓ сезонно). DISTINCT sport/game-rules pillar (darts) — 0 hits in queue+backlog+bank+live sitemap (151 URLs, 2026-10-31; no dart slug). Sibling на sports-rules sweep (снукър vk-0320, тенис vk-0310, формула 1 vk-0318). Winnable (kd0<40), guides-only scope OK (универсални правила: 501, удвояване за финиш, точкуване 20/тройки, bull 50 — публични източници, 0 operator/НАП). Слаб-среден обем (90) → long-tail; write when it tops the writable backlog (sports sweep има приоритет). Refills bank after Казино Холдем skipped (cannibal vs vk-0189). · RE-VERIFY 2026-11-28 (Ahrefs bg, 111k units): base дартс 800/kd0 unchanged, winnable, still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass, 111k units): дартс 800/kd0 unchanged, winnable, still candidate.",
-      "status": "candidate",
-      "date_researched": "2026-12-01 · RE-VERIFY 2026-12-06 (Ahrefs bg, daily-run light pass): дартс 800/kd0 unchanged, transactional, winnable, still top writable candidate. · RE-VERIFY 2026-12-25 (Ahrefs bg, daily-run light pass): дартс 800/kd0 unchanged (transactional, flat), winnable, still TOP writable candidate (human backlog's remaining open rows are all blocked NV Casino).",
+      "status": "used",
+      "date_researched": "2026-12-01 · RE-VERIFY 2026-12-06 (Ahrefs bg, daily-run light pass): дартс 800/kd0 unchanged, transactional, winnable, still top writable candidate. · RE-VERIFY 2026-12-25 (Ahrefs bg, daily-run light pass): дартс 800/kd0 unchanged (transactional, flat), winnable, still TOP writable candidate (human backlog's remaining open rows are all blocked NV Casino). · USED 2026-12-26 → vk-0372 (PR #478), Ahrefs re-verify дартс 800/kd0 WIN; дартс правила 90/kd0, как се играе дартс vol0 (fold-in).",
       "opportunity": {
         "score": 80,
         "band": "Strong",
@@ -13863,30 +13886,16 @@
       }
     ],
     "bands": {
-      "Moderate": 2,
-      "Strong": 1
+      "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 2,
+        "winnable": 1,
         "pillar": 0,
-        "total": 3
+        "total": 2
       }
     },
     "winnable": [
-      {
-        "query": "Дартс — правила, точкуване и как се играе (501, чекаут)",
-        "keywords": "дартс правила, дартс точкуване, как се играе дартс, правила на дартс 501",
-        "volume": "800",
-        "kd": "0",
-        "intent": "informational",
-        "band": "Strong",
-        "score": 80,
-        "winnable": true,
-        "cluster": "uncategorised",
-        "status": "candidate",
-        "src": "research"
-      },
       {
         "query": "Реми (rummy): правила и как се играе (теглене, подреждане, сваляне)",
         "keywords": "реми правила, как се играе реми, реми карти, правила на реми",
@@ -13945,7 +13954,7 @@
       }
     ],
     "counts": {
-      "winnable": 2,
+      "winnable": 1,
       "pillars": 0
     }
   }

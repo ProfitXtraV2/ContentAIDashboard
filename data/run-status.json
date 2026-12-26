@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-26T07:13:45Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-26T07:42:00Z",
+  "articles_written": 1,
+  "prs_opened": [
+    478
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFWLmHivNh1uHHQYPTj",
-  "note": "daily run 2026-12-26 — writing vk-0372 Дартс (research top candidate, 800/kd0 WIN); reconcile clean; SEO review not due (2026-12)",
+  "note": "daily run 2026-12-26 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 199->200/10. WROTE 1 NEW guide vk-0372 „Как се играе дартс: правила, точкуване и играта 501\" — research-bank TOP candidate (all 10 open human-backlog rows are blocked NV-Casino, out of guides-only scope). Ahrefs bg re-verified дартс 800/kd0 (informational+commercial+transactional) WIN winnable (Opportunity 80 Strong); cluster дартс правила 90/kd0, как се играе дартс/дартс 501/дартс игра vol0-20 fold-in. Dedup CLEAN: 0 darts in queue (any status)+backlog; site:vsichkikazina.bg дартс=0 indexed pages (live sitemap.xml itself anti-bot-blocked this run — headless Chromium stuck on the 'One moment' challenge; dedup confirmed via queue+backlog+site: search). Anti-cannibal: distinct darts pillar, siblings снукър/тенис/баскетбол live. Evergreen sport/game-rules guide (0 operator/НАП/affiliate; 0 rankings/results/odds/predictions). Facts en.wikipedia Darts/Dartboard + PDC + DRA: 501 (301; 701/1001 отборни), 3 стрели/ход, double-out (центърът=двойно), double-in, бюст; мишена 20 сектора, тройно ×3/двойно ×2, външно ябълко 25/център 50, тройка20=60, макс 180, чекаут 170 (Т20+Т20+център), nine-darter 180+180+141; подредба 20,1,18,4,... (високо до ниско; Гамлин по традиция/недоказано); диаметър 451 мм, център 1,73 м, оче 2,37 м; PDC/WDF (WDF година умишлено пропусната: 1974/1976 конфликт). Recalc 60+60+50=170, 180+180+141=501 (script 10/10). Gate PASS 97/100 0-crit. Gemini Step-7 TEXT=GEMINI_ERROR HTTP 402 (prepayment credits depleted — same recurring as 2026-11-10/11/12; was funded 12-23..25) -> skipped per daily-run, keep-best=initial 05b (0 em-dash, varied, асиметричен финал); gemini=skipped. Step-8 img:1 (hand-authored infographic darts-pravila-v-chisla.svg 4.9KB, 10 числа 1:1 vs 05b, Chromium render clean 0 overlap/clip; AI hero skipped HTTP 402 -> hero ref removed from 05b, ships infographic alone; Gemini image review skipped HTTP 402 -> manual integrity PASS, 0 logos/faces/fabricated numbers/glamorised winning). ~813 думи, 0 surviving flags, 7 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #478 open; review request to owner N/A (owner=author). Step-6 keyword LIGHT pass: Ahrefs online (~73.6k units), дартс row -> used; bank re-verified видео покер онлайн 150 + реми 250/kd0 (0 zero-vol skips, bank=2 candidates); no padding (supply saturated per 2026-12-01 full review). Board: content-queue vk-0372 drafted (gemini skipped, PR #478, img:1); research дартс -> used; dashboard rebuilt (buffer 200/10); feed refreshed (approved-only; 4 approved, vk-0372 drafted/not exposed; published/index.json only re-timestamped, NO forbidden-bio regression this run). NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: top up Gemini/AI Studio prepayment credits (HTTP 402 blocks Step-7 text + Step-8 image reviews).",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-26-darts-pravila",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 5,
-    "stage": "Brand Gate"
+    "stage_index": null,
+    "stage": null
   }
 }
