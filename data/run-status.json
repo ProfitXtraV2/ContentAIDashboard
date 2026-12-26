@@ -5,14 +5,25 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWLmHivNh1uHHQYPTj",
-  "note": "daily run 2026-12-26 — started; reconcile clean (0 in-progress/HANDOFF/CLAIMED)",
+  "note": "daily run 2026-12-26 — writing vk-0372 Дартс (research top candidate, 800/kd0 WIN); reconcile clean; SEO review not due (2026-12)",
   "progress": {
-    "phase": "setup",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
-    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
-    "stage_index": null,
-    "stage": null
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-26-darts-pravila",
+    "stages": [
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Humaniser",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Images",
+      "Verification",
+      "PR"
+    ],
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
