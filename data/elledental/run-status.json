@@ -1,30 +1,16 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-26T06:13:50Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-26T06:45:56Z",
+  "articles_written": 1,
+  "prs_opened": [
+    477
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFSkcNrqzQHfXKGPhJq",
-  "note": "daily run 2026-12-26",
+  "note": "daily run 2026-12-26 — article day (newest drafted_date 2026-12-24). Remarks addressed: 0 (none open). No in-progress row. Seeds researched with Ahrefs bg: никнене на кътници (30/0, fold-in of the existing teething candidate) + след избелване на зъби (10 rows, all volume 0, nothing recorded). 420 units spent (matching-terms, 20 rows); workspace usage 125,944 → 126,364. Topic: backlog row 10 (lowest open priority) → ed-0019 /saveti/ksilitol-i-zabite/ (ксилитол 1,700/KD 0), PR #477: Brand Gate 86→93 PASS WITH FIXES, 1,341 words, 8 FAQ, 9 sources, 12 clinical items, 1 SVG. Gemini check skipped: API HTTP 402 (prepayment credits depleted). WebPortals publisher read from main @ 8e73282e. Drafts waiting for doctor review: 10.",
   "progress": {
-    "phase": "writing",
-    "article_slug": "ksilitol-i-zabite",
-    "stages": [
-      "Research",
-      "Brief",
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Professional edit",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Infographics",
-      "Verification",
-      "Gemini",
-      "PR"
-    ],
-    "stage_index": 12,
-    "stage": "PR"
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }

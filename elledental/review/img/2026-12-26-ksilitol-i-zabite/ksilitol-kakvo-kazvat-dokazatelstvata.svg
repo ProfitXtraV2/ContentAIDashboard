@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1570" viewBox="0 0 1200 1570" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Ксилитол: какво казват доказателствата</title>
+  <desc id="d">Паста за зъби с флуор и ксилитол: при деца е възможно по-малко кариес, доказателствата са с ниско качество. Таблетки, бонбони, сиропи и кърпички с ксилитол: доказателствата не позволяват извод дали предпазват от кариес. Дъвка без захар: около 20 минути след хранене може да помогне, като допълнение към миенето. Подсладители без калории: могат да намалят риска от кариес, ако продуктът не съдържа захар. Нищо от това не замества миенето с паста с флуор и прегледите при зъболекар.</desc>
+  <defs>
+    <clipPath id="c0"><rect x="48" y="180" width="1104" height="260" rx="24"/></clipPath>
+    <clipPath id="c1"><rect x="48" y="480" width="1104" height="260" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="48" y="780" width="1104" height="260" rx="24"/></clipPath>
+    <clipPath id="c3"><rect x="48" y="1080" width="1104" height="260" rx="24"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1570" fill="#FFFFFF"/>
+  <text x="600" y="96" font-size="52" font-weight="700" text-anchor="middle" fill="#363738">Ксилитол: какво казват доказателствата</text>
+  <line x1="540" y1="136" x2="660" y2="136" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="180" width="1104" height="260" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="180" width="16" height="260" fill="#986E00" clip-path="url(#c0)"/>
+  <text x="104" y="252" font-size="46" font-weight="700" fill="#363738">Паста за зъби с флуор и ксилитол</text>
+  <text x="104" y="330" font-size="40" fill="#363738">При деца е възможно по-малко кариес.</text>
+  <text x="104" y="386" font-size="40" fill="#363738">Доказателствата са с ниско качество.</text>
+  <rect x="48" y="480" width="1104" height="260" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="480" width="16" height="260" fill="#363738" clip-path="url(#c1)"/>
+  <text x="104" y="552" font-size="46" font-weight="700" fill="#363738">Таблетки, бонбони, сиропи, кърпички</text>
+  <text x="104" y="630" font-size="40" fill="#363738">Доказателствата не позволяват извод</text>
+  <text x="104" y="686" font-size="40" fill="#363738">дали предпазват от кариес.</text>
+  <rect x="48" y="780" width="1104" height="260" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="780" width="16" height="260" fill="#986E00" clip-path="url(#c2)"/>
+  <text x="104" y="852" font-size="46" font-weight="700" fill="#363738">Дъвка без захар</text>
+  <text x="104" y="930" font-size="40" fill="#363738">Около 20 минути след хранене може да</text>
+  <text x="104" y="986" font-size="40" fill="#363738">помогне, като допълнение към миенето.</text>
+  <rect x="48" y="1080" width="1104" height="260" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="1080" width="16" height="260" fill="#363738" clip-path="url(#c3)"/>
+  <text x="104" y="1152" font-size="46" font-weight="700" fill="#363738">Подсладители без калории</text>
+  <text x="104" y="1230" font-size="40" fill="#363738">Могат да намалят риска от кариес,</text>
+  <text x="104" y="1286" font-size="40" fill="#363738">ако продуктът не съдържа захар.</text>
+  <text x="600" y="1420" font-size="40" font-weight="700" text-anchor="middle" fill="#986E00">Нищо от това не замества миенето</text>
+  <text x="600" y="1476" font-size="40" font-weight="700" text-anchor="middle" fill="#986E00">с паста с флуор и прегледите.</text>
+</svg>

@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-25T15:07:24Z",
+  "generated_utc": "2026-12-26T06:45:47Z",
   "buffer": {
-    "count": 9,
+    "count": 10,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 5,
+    "drafted": 6,
     "approved": 4,
     "posted": 9,
     "failed": 0
@@ -488,6 +488,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0019",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/ksilitol-i-zabite/",
+      "keywords_or_terms": "ксилитол, ксилитол и зъбите, дъвка с ксилитол",
+      "volume": "1700",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-26",
+      "posted_date": "",
+      "folder": "2026-12-26-ksilitol-i-zabite",
+      "pr": "#477",
+      "gemini": "skipped",
+      "notes": "Backlog priority 10 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-26. Brand Gate 93/100 (PASS WITH FIXES, 86 before fixes); Gemini check skipped (API HTTP 402, credits depleted); 1,341 words, 8 FAQ, 9 sources, 12 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: clinic advice on gum with braces/aligners; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -663,8 +686,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: ксилитол 1,700 KD 0 (TP 500).",
-      "status": "open",
-      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: what xylitol is, what the evidence says about caries (keep it modest: Cochrane finds low-quality evidence), safe amounts, danger for dogs. No brand names. Related: /lechenie-na-karies/, /profilaktika-i-obuchenie/.",
+      "status": "written",
+      "notes": "drafted 2026-12-26, PR #477, awaiting doctor review. group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: what xylitol is, what the evidence says about caries (keep it modest: Cochrane finds low-quality evidence), safe amounts, danger for dogs. No brand names. Related: /lechenie-na-karies/, /profilaktika-i-obuchenie/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -1020,7 +1043,7 @@
       "intent": "informational (judged; matching-terms returns no intent)",
       "trend": "",
       "checked": "ahrefs",
-      "suggestion": "Strong KD 0 children's cluster (400; fold-in: никнене на зъби 250/0, венец при никнене на зъби 200/0, никнене на зъби при бебета 150/0, никнене на зъби при бебе 150/0, температура при никнене на зъби 100/0). Guide: signs, order of eruption, gum care, first brushing, when to see a doctor. No gels, painkillers or doses (гел / обезболяващи при никнене на зъби 100/0 each: medication advice, not added). Must not repeat /saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies-pri-deca/.",
+      "suggestion": "Strong KD 0 children's cluster (400; fold-in: никнене на зъби 250/0, венец при никнене на зъби 200/0, никнене на зъби при бебета 150/0, никнене на зъби при бебе 150/0, температура при никнене на зъби 100/0). Guide: signs, order of eruption, gum care, first brushing, when to see a doctor. No gels, painkillers or doses (гел / обезболяващи при никнене на зъби 100/0 each: medication advice, not added). Must not repeat /saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies-pri-deca/. Fold-in (2026-12-26 seed „никнене на кътници“): никнене на кътници 30/0, никнене на кътници при деца 20/KD not returned, никнене на кътници при бебе 10/KD not returned.",
       "status": "candidate",
       "date_researched": "2026-12-12",
       "opportunity": {
