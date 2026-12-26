@@ -1,30 +1,17 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-25T07:14:36Z",
-  "run_finished_utc": "2026-12-25T07:39:33Z",
-  "articles_written": 1,
-  "prs_opened": [
-    476
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFT7fA7eG3V98TrLFWC",
-  "note": "daily run 2026-12-25 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 pending HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 198->199/10. WROTE 1 NEW guide vk-0371 „Монополи — правила на играта, полета и стратегии“ (top open P0 backlog, owner-approved 2026-11-07; board-game guide). Ahrefs bg монополи 2700/kd0 transactional↑ WIN winnable (re-verified; cluster монополи игра 350, монополи правила 90). Dedup clean vs queue (0 board-game Монополи; vk-0025=Monopoly Live casino game-show, distinct intent) + live sitemap (241 URL, 0 monopol slug) + bank; anti-cannibal distinct board-game pillar, siblings шах/табла/пасианс live. Facts en.wikipedia Monopoly + Hasbro C1009 (25.12.2026): 40 полета (28 имота=22 улици/8 групи+4 гари+2 комунални, 4 ъгъла, 6 карти-полета, 2 данъчни); 32 карти (16+16); 32 къщи/12 хотела; 2–6 играчи; старт 1500 (играчки пари); Старт +200; чифт→пак, 3 чифта→затвор; монопол преди строеж + равномерно; гари 25/50/100/200; комунални 4×/10×; ипотека. Recalc 28+4+6+2=40, 22+4+2=28, 2×2+6×3=22, 16+16=32. Gate 96 PASS 0-crit. Gemini Step-7 baseline HL90 PASS (0 humaniser, keep-best=baseline; human 90; style-only recs left for human). Step-8 img:2 — infographic monopoli-v-chisla.svg (числа 1:1 от 05b, Chromium render clean 0 overlap) + decorative hero monopoli-nastolna-igra-hero.webp 14.1KB (абстрактна дъска+зарове+къщичка, 0 Monopoly лого/марка/текст/лица); image review 100/100 PASS pass 1, 0 integrity, best 100. ~1065 думи, 0 surviving flags, 5 LIVE internal links (0 affiliate) + /otgovorna-igra/ footer; disambig vs vk-0025. PR #476 open; review request N/A (owner=author); autopilot ends cleanly, human owns Step-6. Step-6 LIGHT keyword pass: Ahrefs re-verified монополи 2700/kd0 + bank candidates дартс 800/kd0 (TOP writable), видео покер онлайн 150, реми 250/kd0 — all winnable/measurable, 0 zero-vol skips, bank healthy. NOTE: all 10 remaining open human-backlog rows are blocked NV Casino (operator source pack / guides-only scope) — next writable pick will come from the research bank (дартс). Board: content-queue vk-0371 drafted (gemini human 90, PR #476, img:2 review 100); backlog Монополи->written (10 open remain, all blocked NV); dashboard rebuilt (buffer 199/10); feed refreshed (approved-only; vk-0371 drafted, not exposed). NO flags resolved, nothing posted/merged/fabricated.",
+  "state": "running",
+  "run_started_utc": "2026-12-26T07:13:45Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFWLmHivNh1uHHQYPTj",
+  "note": "daily run 2026-12-26 — started; reconcile clean (0 in-progress/HANDOFF/CLAIMED)",
   "progress": {
-    "phase": "done",
-    "article_index": 1,
-    "article_total": 1,
-    "article_slug": "2026-12-25-monopoli-pravila-strategii",
-    "stages": [
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Humaniser",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Images",
-      "Verification",
-      "PR"
-    ],
+    "phase": "setup",
+    "article_index": null,
+    "article_total": null,
+    "article_slug": null,
+    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
     "stage_index": null,
     "stage": null
   }
