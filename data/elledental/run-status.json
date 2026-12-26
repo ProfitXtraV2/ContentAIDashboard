@@ -6,5 +6,25 @@
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSkcNrqzQHfXKGPhJq",
   "note": "daily run 2026-12-26",
-  "progress": {"phase": "research", "stage": "Research", "stage_index": 0}
+  "progress": {
+    "phase": "writing",
+    "article_slug": "ksilitol-i-zabite",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
+  }
 }
