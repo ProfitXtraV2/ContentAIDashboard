@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-27T06:14:42Z",
+  "generated_utc": "2026-12-27T14:46:05Z",
   "buffer": {
-    "count": 10,
+    "count": 6,
     "target": 3,
     "deficit": 0,
     "ok": true
@@ -9,8 +9,8 @@
   "counts": {
     "in-progress": 0,
     "drafted": 6,
-    "approved": 4,
-    "posted": 9,
+    "approved": 0,
+    "posted": 13,
     "failed": 0
   },
   "rows": [
@@ -329,7 +329,7 @@
     },
     {
       "id": "ed-0013",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/elektricheska-chetka-za-zabi/",
       "keywords_or_terms": "електрическа четка за зъби, четка за зъби, електрическа или обикновена четка",
@@ -337,7 +337,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-12-15",
-      "posted_date": "",
+      "posted_date": "2026-12-27",
       "folder": "2026-12-15-elektricheska-chetka-za-zabi",
       "pr": "#450",
       "gemini": "human 99",
@@ -358,7 +358,7 @@
     },
     {
       "id": "ed-0014",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/breketi-ili-alajneri/",
       "keywords_or_terms": "брекети, брекети или алайнери, невидими брекети, керамични брекети",
@@ -366,7 +366,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-12-16",
-      "posted_date": "",
+      "posted_date": "2026-12-27",
       "folder": "2026-12-16-breketi-ili-alajneri",
       "pr": "#452",
       "gemini": "human 100",
@@ -387,7 +387,7 @@
     },
     {
       "id": "ed-0015",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/rak-na-ezika-priznaci/",
       "keywords_or_terms": "рак на езика, рак на устната кухина, левкоплакия",
@@ -395,7 +395,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-12-19",
-      "posted_date": "",
+      "posted_date": "2026-12-27",
       "folder": "2026-12-19-rak-na-ezika-priznaci",
       "pr": "#454",
       "gemini": "human 100",
@@ -416,7 +416,7 @@
     },
     {
       "id": "ed-0016",
-      "status": "approved",
+      "status": "posted",
       "type": "blog-article",
       "query": "/saveti/herpes-na-ustata/",
       "keywords_or_terms": "херпес на устата, херпес на устната, херпес и посещение при зъболекар",
@@ -424,7 +424,7 @@
       "kd": "0",
       "source": "backlog",
       "drafted_date": "2026-12-20",
-      "posted_date": "",
+      "posted_date": "2026-12-27",
       "folder": "2026-12-20-herpes-na-ustata",
       "pr": "#456",
       "gemini": "human 100",
