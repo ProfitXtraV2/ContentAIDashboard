@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-27T06:13:57Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2026-12-27T06:14:49Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFVRVm454EsBqZCToyV",
-  "note": "daily run 2026-12-27 — off day (newest drafted_date 2026-12-26): doctor's remarks + keyword research only",
+  "note": "daily run 2026-12-27 — off day: next article 2026-12-28 (newest drafted_date 2026-12-26). Remarks addressed: 0 (none open). No in-progress row. Seeds researched with Ahrefs bg: болка в челюстта (candidate 150/0, 9 long-tail fold-ins; symptom guide needs urgent-care block) + паста за зъби с флуор (candidate 60/0; детска variant folded into the детска паста candidate). 294 units spent (matching-terms, 14 rows = 21 units/row); workspace usage 126,612 → 126,906. No overview or SERP call (off day). WebPortals publisher read from main @ 8e73282 (feature/elledental-hero-split merged/removed). Drafts waiting for doctor review: 10.",
   "progress": {
-    "phase": "research",
-    "stage": "Research",
-    "stage_index": 0
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }

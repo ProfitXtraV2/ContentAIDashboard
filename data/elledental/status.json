@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T06:45:47Z",
+  "generated_utc": "2026-12-27T06:14:42Z",
   "buffer": {
     "count": 10,
     "target": 3,
@@ -1363,6 +1363,42 @@
       "status": "candidate",
       "date_researched": "2026-12-25",
       "opportunity": null
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/bolka-v-chelyustta/",
+      "researched_keywords": "болка в челюстта, болка в челюстта до ухото, болка в челюстта при отваряне на устата, болка в челюстта при дъвчене, болка в зъбите и челюстта",
+      "volume": "150",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "KD 0 symptoms cluster (150/0; fold-in: болка в челюстта до ухото 70/KD not returned, при отваряне на устата 50/0, болка в челюстта лечение 40, болка в зъбите и челюстта 30, болка в челюстта и ухото 30, при дъвчене 30, KD not returned for these). Write only as a \"possible causes and whom to see\" guide: dental causes (pulpitis, periodontitis, erupting wisdom tooth, clenching) linked to /lechenie-na-pulpiti/, /lechenie-na-peridontiti/, /profilaktichni-pregledi/; jaw-joint, ear and especially chest-related causes need the urgent-care block (jaw pain with chest pain or breathlessness → 112) and no diagnosis at a distance; no TMJ treatment claimed for the clinic.",
+      "status": "candidate",
+      "date_researched": "2026-12-27",
+      "opportunity": {
+        "score": 48,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/pasta-za-zabi-s-fluor/",
+      "researched_keywords": "паста за зъби с флуор, паста за зъби с флуор или без",
+      "volume": "60",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small KD 0 everyday-hygiene cluster (60/0; паста за зъби с флуор или без 0). Adult guide: what fluoride does, how much ppm and how much paste, spit-don't-rinse; related /profilaktika-i-obuchenie/, /lechenie-na-karies/. детска паста за зъби с флуор 30 is a fold-in of the existing /saveti/detska-pasta-za-zabi/ candidate, not a new row; the brand row (colgate) is not added.",
+      "status": "candidate",
+      "date_researched": "2026-12-27",
+      "opportunity": {
+        "score": 43,
+        "band": "Moderate",
+        "winnable": true
+      }
     }
   ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",
