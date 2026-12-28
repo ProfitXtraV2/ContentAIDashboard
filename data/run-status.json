@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSaeqonhM8XSQwYHrk",
-  "note": "daily run 2026-12-28 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Selecting topic.",
+  "note": "daily run 2026-12-28 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Sole research candidate (видео покер онлайн) = cannibalizing dup of vk-0173 → fold-in. Discovery found 100 супер хот 80/kd7 winnable, dedup CLEAN vs queue/backlog/research/sitemap(241). Writing vk-0374 100 Super Hot (EGT/Amusnet).",
   "progress": {
-    "phase": "selecting",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-28-100-super-hot",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
