@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T07:35:46Z",
+  "generated_utc": "2026-12-28T23:04:44Z",
   "buffer": {
     "count": 202,
     "target": 10,
@@ -7775,16 +7775,14 @@
       "folder": "2026-12-28-100-super-hot",
       "pr": "#482",
       "gemini": "skipped",
-      "notes": "daily run 2026-12-28 (throttled MAX_PER_RUN=1); fresh Ahrefs discovery — only distinct writable topic after dedup (sole research candidate видео покер онлайн folds into vk-0173). „100 супер хот\" 80/kd7 informational+commercial↑ (Ahrefs bg 28.12). EGT/Amusnet 100-line Super Hot-family slot explainer; NOT covered (queue+sitemap have 20-super-hot vk-0020 + 40-super-hot vk-0023 + base super-hot but NO 100-line version; 100 Burning Hot vk-0085 is a different family). Dedup CLEAN vs queue(any status)+backlog+research + live sitemap 241 URL (0 100-super-hot). Mirrors separate 20/40 Super Hot pillars. Guides-only scope OK (public game data: amusnet.com + slotcatalog + slotsmate; 0 operator/НАП facts). No specific operator → no affiliate link. · OUTCOME: drafted → PR #482. Gate PASS 96/100 0-crit. Gemini Step-7 TEXT=GEMINI_ERROR HTTP 402 (credits depleted, recurring) → skipped per daily-run; keep-best=initial 05b (0 em-dash, вариран, асиметричен финал); gemini=skipped. img:1 (инфографика 100-super-hot-rtp.svg, числа 1:1 от 05b: RTP 95.76%/house 4.24%/€1000→€957.60/€42.40, Chromium render clean; AI hero skipped HTTP 402 → ships инфографиката сама; Gemini image review skipped HTTP 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~1069 думи, 1 surviving [VERIFY] (година на издаване), 4 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #482 open; review request to owner N/A (owner=author). Research discovery row → used. NO flags resolved, nothing posted/merged/fabricated.",
+      "notes": "daily run 2026-12-28 (throttled MAX_PER_RUN=1); fresh Ahrefs discovery — only distinct writable topic after dedup (sole research candidate видео покер онлайн folds into vk-0173). „100 супер хот\" 80/kd7 informational+commercial↑ (Ahrefs bg 28.12). EGT/Amusnet 100-line Super Hot-family slot explainer; NOT covered (queue+sitemap have 20-super-hot vk-0020 + 40-super-hot vk-0023 + base super-hot but NO 100-line version; 100 Burning Hot vk-0085 is a different family). Dedup CLEAN vs queue(any status)+backlog+research + live sitemap 241 URL (0 100-super-hot). Mirrors separate 20/40 Super Hot pillars. Guides-only scope OK (public game data: amusnet.com + slotcatalog + slotsmate; 0 operator/НАП facts). No specific operator → no affiliate link. · OUTCOME: drafted → PR #482. Gate PASS 96/100 0-crit. Gemini Step-7 TEXT=GEMINI_ERROR HTTP 402 (credits depleted, recurring) → skipped per daily-run; keep-best=initial 05b (0 em-dash, вариран, асиметричен финал); gemini=skipped. img:1 (инфографика 100-super-hot-rtp.svg, числа 1:1 от 05b: RTP 95.76%/house 4.24%/€1000→€957.60/€42.40, Chromium render clean; AI hero skipped HTTP 402 → ships инфографиката сама; Gemini image review skipped HTTP 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~1069 думи, 1 surviving [VERIFY] (година на издаване), 4 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #482 open; review request to owner N/A (owner=author). Research discovery row → used. NO flags resolved, nothing posted/merged/fabricated. · nightly 2026-12-28 (JOB-A): [VERIFY: година на издаване] resolved by rephrase only — prose already hedges the release year (cited differently across sources, mid-2010s) and notes the catalogue date does not change play; no figure invented/changed; 0 blocking markers, publish-ready; committed 62a998d5 on content branch, PR #482 updated",
       "opportunity": {
         "score": 41,
         "band": "Moderate",
         "winnable": true
       },
-      "verify_flags": 1,
-      "verify_samples": [
-        "[VERIFY: година на издаване]"
-      ]
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
