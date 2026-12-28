@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-27T23:12:34Z",
+  "generated_utc": "2026-12-28T07:35:46Z",
   "buffer": {
-    "count": 201,
+    "count": 202,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 197,
+    "drafted": 198,
     "approved": 4,
     "posted": 171,
     "failed": 1
@@ -7760,6 +7760,31 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0374",
+      "status": "drafted",
+      "type": "guide",
+      "query": "100 Super Hot (Amusnet/EGT): RTP, характеристики и Jackpot Cards",
+      "keywords_or_terms": "100 super hot, 100 супер хот, egt 100 super hot, amusnet 100 super hot, jackpot cards",
+      "volume": "80",
+      "kd": "7",
+      "source": "research",
+      "drafted_date": "2026-12-28",
+      "posted_date": "",
+      "folder": "2026-12-28-100-super-hot",
+      "pr": "#482",
+      "gemini": "skipped",
+      "notes": "daily run 2026-12-28 (throttled MAX_PER_RUN=1); fresh Ahrefs discovery — only distinct writable topic after dedup (sole research candidate видео покер онлайн folds into vk-0173). „100 супер хот\" 80/kd7 informational+commercial↑ (Ahrefs bg 28.12). EGT/Amusnet 100-line Super Hot-family slot explainer; NOT covered (queue+sitemap have 20-super-hot vk-0020 + 40-super-hot vk-0023 + base super-hot but NO 100-line version; 100 Burning Hot vk-0085 is a different family). Dedup CLEAN vs queue(any status)+backlog+research + live sitemap 241 URL (0 100-super-hot). Mirrors separate 20/40 Super Hot pillars. Guides-only scope OK (public game data: amusnet.com + slotcatalog + slotsmate; 0 operator/НАП facts). No specific operator → no affiliate link. · OUTCOME: drafted → PR #482. Gate PASS 96/100 0-crit. Gemini Step-7 TEXT=GEMINI_ERROR HTTP 402 (credits depleted, recurring) → skipped per daily-run; keep-best=initial 05b (0 em-dash, вариран, асиметричен финал); gemini=skipped. img:1 (инфографика 100-super-hot-rtp.svg, числа 1:1 от 05b: RTP 95.76%/house 4.24%/€1000→€957.60/€42.40, Chromium render clean; AI hero skipped HTTP 402 → ships инфографиката сама; Gemini image review skipped HTTP 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~1069 думи, 1 surviving [VERIFY] (година на издаване), 4 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #482 open; review request to owner N/A (owner=author). Research discovery row → used. NO flags resolved, nothing posted/merged/fabricated.",
+      "opportunity": {
+        "score": 41,
+        "band": "Moderate",
+        "winnable": true
+      },
+      "verify_flags": 1,
+      "verify_samples": [
+        "[VERIFY: година на издаване]"
+      ]
     }
   ],
   "backlog": [
@@ -10022,10 +10047,28 @@
       "intent": "informational",
       "trend": "up",
       "checked": "ahrefs",
-      "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „видео покер онлайн\" 150/мес ↑ (informational); „видео покер\" 30 commercial flat; „video poker\" 40/kd78 → above winnable cap (Pillar, skip head). Game-mechanics explainer for the MACHINE game (теглиш/задържаш карти, покер комбинации на автомат, paytable Jacks or Better, разлика от маса) — DISTINCT from table-poker guide vk-0008 „Как се играе покер в казино\" (only a mention there, no dedicated video-poker page in queue+backlog+live sitemap 2026-10-27). Winnable (low kd on BG terms), guides-only scope OK (public game-DB Wizard of Odds + Wikipedia, 0 operator/НАП facts). Слаб обем (150) → long-tail; write when it tops the writable queue, link poker-kombinacii + kak-se-igrae-poker-kazino. Refills bank after Онлайн машини (vk-0294) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „видео покер\" 30 commercial flat (stored primary „видео покер онлайн\" 150 ↑ kept); measurable, distinct (no video-poker page in queue/sitemap), still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): видео покер онлайн 150 unchanged (informational), still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass): видео покер онлайн 150 unchanged, winnable, still candidate.",
-      "status": "candidate",
-      "date_researched": "2026-12-01 · RE-VERIFY 2026-12-06 (Ahrefs bg, light pass): видео покер онлайн 150 (informational, ↑) unchanged, winnable, still candidate. · RE-VERIFY 2026-12-25 (Ahrefs bg, light pass): видео покер онлайн 150 (informational, ↑) unchanged, winnable, still candidate.",
+      "suggestion": "NEW candidate (fresh discovery 2026-10-27, Ahrefs bg): „видео покер онлайн\" 150/мес ↑ (informational); „видео покер\" 30 commercial flat; „video poker\" 40/kd78 → above winnable cap (Pillar, skip head). Game-mechanics explainer for the MACHINE game (теглиш/задържаш карти, покер комбинации на автомат, paytable Jacks or Better, разлика от маса) — DISTINCT from table-poker guide vk-0008 „Как се играе покер в казино\" (only a mention there, no dedicated video-poker page in queue+backlog+live sitemap 2026-10-27). Winnable (low kd on BG terms), guides-only scope OK (public game-DB Wizard of Odds + Wikipedia, 0 operator/НАП facts). Слаб обем (150) → long-tail; write when it tops the writable queue, link poker-kombinacii + kak-se-igrae-poker-kazino. Refills bank after Онлайн машини (vk-0294) used. · RE-VERIFY 2026-10-31 (Ahrefs bg): „видео покер\" 30 commercial flat (stored primary „видео покер онлайн\" 150 ↑ kept); measurable, distinct (no video-poker page in queue/sitemap), still candidate. · RE-VERIFY 2026-11-28 (Ahrefs bg): видео покер онлайн 150 unchanged (informational), still candidate. · RE-VERIFY 2026-11-30 (Ahrefs bg, daily-run light pass): видео покер онлайн 150 unchanged, winnable, still candidate. · FOLD-IN 2026-12-28: DROPPED as live candidate — cluster ALREADY covered by **vk-0173** „Видеопокер: правила, вариации (Jacks or Better, Deuces Wild) и базова стратегия“ (drafted 2026-09-25, PR #190, slug 2026-09-25-videopoker-pravila-variatsii). Same video-poker MACHINE intent (hold/draw, Jacks or Better paytable, combinations, payouts). The 2026-10-27 bank note „no dedicated video-poker page“ was a DEDUP ERROR — it missed vk-0173 (one-word spelling „видеопокер“ vs „видео покер“). Anti-cannibalization: fold „видео покер онлайн“ 150 into vk-0173 as a target-keyword variant, NOT a separate page.",
+      "status": "used",
+      "date_researched": "2026-12-01 · FOLDED 2026-12-28 → covered by vk-0173 (PR #190); removed from candidate pool (anti-cannibalization, bank dedup error corrected).",
       "opportunity": null
+    },
+    {
+      "type": "guide",
+      "query": "100 Super Hot (Amusnet/EGT): RTP, характеристики и Jackpot Cards",
+      "researched_keywords": "100 super hot, 100 супер хот, egt 100 super hot, amusnet 100 super hot, jackpot cards",
+      "volume": "80",
+      "kd": "7",
+      "intent": "informational",
+      "trend": "up",
+      "checked": "ahrefs",
+      "suggestion": "NEW winnable (fresh discovery 2026-12-28, Ahrefs bg): „100 супер хот“ 80/kd7 informational+commercial ↑ (trend 96→64/мес). EGT/Amusnet 100-line Super Hot-family slot explainer — DISTINCT from 20 Super Hot (vk-0020) + 40 Super Hot (vk-0023) + base super-hot; 100 Burning Hot (vk-0085) = друго семейство. Dedup CLEAN vs queue(any status)+backlog+research + live sitemap 241 URL (0 100-super-hot). Mirrors the separate 20/40 Super Hot pillars. Guides-only scope OK (public game data: amusnet sheet + slotcatalog + slotsmate; 0 operator/НАП facts). RTP 95.76% default (low vol 1/5; 5×4/100 fixed lines; Lucky 7 wild; Gold Star scatter 5=500×; Jackpot Cards 4-level; gamble; max ~1000×). · USED 2026-12-28: written as **vk-0374** (PR #482); gate PASS 96/100; Gemini Step-7 TEXT HTTP 402 → skipped (keep-best initial 05b); gemini=skipped; img:1 (RTP infographic SVG, manual integrity PASS, Gemini image review 402 → skipped; AI hero 402 → ship infographic alone); 1 [VERIFY] (година на издаване).",
+      "status": "used",
+      "date_researched": "2026-12-28",
+      "opportunity": {
+        "score": 41,
+        "band": "Moderate",
+        "winnable": true
+      }
     },
     {
       "type": "guide",

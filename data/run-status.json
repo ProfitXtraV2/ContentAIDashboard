@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-28T07:14:53Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2026-12-28T07:36:05Z",
+  "articles_written": 1,
+  "prs_opened": [
+    482
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFSaeqonhM8XSQwYHrk",
-  "note": "daily run 2026-12-28 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Sole research candidate (видео покер онлайн) = cannibalizing dup of vk-0173 → fold-in. Discovery found 100 супер хот 80/kd7 winnable, dedup CLEAN vs queue/backlog/research/sitemap(241). Writing vk-0374 100 Super Hot (EGT/Amusnet).",
+  "note": "daily run 2026-12-28 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Buffer 201->202/10. BANK DEDUP CORRECTION: sole research candidate „видео покер онлайн\" 150 FOLDED into vk-0173 „Видеопокер: правила, вариации (Jacks or Better, Deuces Wild)\" (drafted 2026-09-25, PR #190) — same video-poker machine intent; the 2026-10-27 bank note „no video-poker page\" was a dedup error (missed vk-0173, one-word spelling); status -> used. WROTE 1 NEW guide vk-0374 „100 Super Hot (Amusnet/EGT): RTP, характеристики и Jackpot Cards\" (PR #482) — the ONLY distinct volume-bearing winnable in-scope gap uncovered by fresh Ahrefs discovery. Ahrefs bg: 100 супер хот 80/kd7 (informational+commercial, trend 96->64) winnable (<<40 cap). Dedup CLEAN: 0 „100 super hot\"/„100 супер хот\" in queue(any status)+backlog+research; live sitemap 241 URL (WebFetch; curl got JS-challenge) has 20-super-hot+40-super-hot but NO 100-super-hot; 100 Burning Hot (vk-0085) is a different family. Anti-cannibal: distinct branded pillar mirroring the separate 20/40 Super Hot pages (vk-0020/vk-0023). guides-only scope OK (public game data: amusnet sheet + slotcatalog + slotsmate; 0 operator/НАП/affiliate). Facts: RTP 95.76% default (one src 95.53%; EGT ships multiple certified builds -> info-panel), low vol (official 1/5), 5x4 / 100 fixed lines (stake = base x 100), Lucky 7 wild, Gold Star scatter (5=500x), Jackpot Cards 4-level mystery, gamble, max ~1000x; release year conflicting 2015/2017 -> [VERIFY] (not asserted). Honest angle: 100 lines raise frequency + total stake, NOT RTP — more lines != better odds. Recalc 1000x0.9576=957.60; 1000-957.60=42.40; 100-95.76=4.24 ✓. Gate PASS 96/100 0-crit. Gemini Step-7 TEXT=GEMINI_ERROR HTTP 402 (prepayment credits depleted — recurring since 2026-11-10) -> skipped per daily-run; keep-best=initial 05b (0 em-dash, varied, асиметричен финал); gemini=skipped. Step-8 img:1 (hand-authored infographic 100-super-hot-rtp.svg, числа 1:1 от 05b, Chromium render clean 14 text nodes 0 overlap/clip; AI hero skipped HTTP 402 -> ships инфографиката сама; Gemini image review skipped HTTP 402 -> ръчен integrity PASS, 0 лога/имена/скрийншоти/измислени числа/лица/глорифициране). ~1069 думи, 1 surviving [VERIFY] (година на издаване), 4 internal links (20/40 Super Hot + Amusnet profile + methodology) + otgovorna-igra footer, 0 affiliate (0 оператори). PR #482 open; review request to owner N/A (owner=author). Step-6 keyword pass: Ahrefs online (workspace ~70.6k units, API key ~32.2k, reset 2027-01-15). Discovery probe confirmed SATURATION — EVERY other term resolves to covered/fold-in/Pillar/zero-vol: le bandit 150=covered vk-0079, fishin frenzy 90=folds Blueprint vk-0136, крипто казино 350=covered vk-0233 + head kd60 Pillar, mega joker kd72 Pillar, rainbow riches/mental thin, fruit shop/9 lions/john hunter/chaos crew/казино стратегия zero-vol. ADDED 0 candidates (no padding). Bank now 0 CANDIDATES (video-poker folded; no clean distinct winnable in-scope term left). Human backlog: all 10 open rows blocked NV-Casino (operator/НАП-dependent, out of guides-only scope), enriched + carry blocked: notes, left untouched. Board: content-queue vk-0374 drafted (gemini skipped, PR #482, img:1); research video-poker->used (fold-in vk-0173), 100 Super Hot->used; dashboard rebuilt (buffer 202/10); feed refreshed (approved-only, 4 articles; vk-0374 drafted/not exposed; no forbidden author-bio regression this run — only index.json timestamp changed). NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION (urgent): (1) research bank is now EMPTY and human backlog fully blocked — future writable intake needs a human discovery/approval batch, raising SITE_MAX_WINNABLE_KD as DR improves, or unblocking operator sourcing (BG route); (2) top up Gemini/AI Studio prepayment credits (HTTP 402 blocks Step-7 text + Step-8 image reviews).",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2026-12-28-100-super-hot",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }
