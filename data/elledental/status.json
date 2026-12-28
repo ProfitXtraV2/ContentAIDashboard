@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-27T14:46:05Z",
+  "generated_utc": "2026-12-28T06:49:36Z",
   "buffer": {
-    "count": 6,
+    "count": 7,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 6,
+    "drafted": 7,
     "approved": 0,
     "posted": 13,
     "failed": 0
@@ -511,6 +511,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0020",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/gabichki-v-ustata/",
+      "keywords_or_terms": "гъбички в устата, кандида в устата, бял налеп в устата",
+      "volume": "1600",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-28",
+      "posted_date": "",
+      "folder": "2026-12-28-gabichki-v-ustata",
+      "pr": "#481",
+      "gemini": "skipped",
+      "notes": "Backlog priority 11 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-28. Brand Gate 94/100 (PASS WITH FIXES, 88 before fixes); Gemini check skipped (API HTTP 402, credits depleted); 1,314 words, 8 FAQ, 10 sources, 13 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: does the clinic treat adult thrush or refer to the GP, recurrence wording, swallowing → 112; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -704,8 +727,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: гъбички в устата 1,600 KD 0 (TP 600); кандида в устата 150 KD 0; „афти лечение“ and „афти при деца“ share this parent.",
-      "status": "open",
-      "notes": "group: none. Owner request 2026-12-11 (high-volume topics). Guide: oral thrush signs, who gets it (dentures, inhalers, antibiotics, babies), denture hygiene, when to see a dentist or doctor. No medicine names or doses. Related: /protezi/, /profilaktichni-pregledi/.",
+      "status": "written",
+      "notes": "drafted 2026-12-28, PR #481, awaiting doctor review. group: none. Owner request 2026-12-11 (high-volume topics). Guide: oral thrush signs, who gets it (dentures, inhalers, antibiotics, babies), denture hygiene, when to see a dentist or doctor. No medicine names or doses. Related: /protezi/, /profilaktichni-pregledi/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -1396,6 +1419,38 @@
       "date_researched": "2026-12-27",
       "opportunity": {
         "score": 43,
+        "band": "Moderate",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/podut-a-buza-ot-zab/",
+      "researched_keywords": "подута буза от зъб, подута буза",
+      "volume": "70",
+      "kd": "",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small symptoms cluster (подута буза от зъб 70/KD not returned; fold-in: подута буза 10; 8 other variants at 0: при дете, без болка, отвътре, причини, лечение). Not selectable until KD is measured. Write only as a \"when facial swelling is urgent and whom to call\" guide: swelling of the cheek from a tooth can mean a spreading infection; urgent-care block mandatory (swelling spreading to eye or neck, difficulty swallowing or breathing, fever → 112 / спешна помощ), no antibiotic or dose advice, clinic has no emergency service; related /lechenie-na-peridontiti/, /lechenie-na-pulpiti/. Could also be a fold-in of /saveti/podut-venec-prichini/.",
+      "status": "candidate",
+      "date_researched": "2026-12-28",
+      "opportunity": null
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/faseti-ili-koronki/",
+      "researched_keywords": "фасети или коронки, коронки или фасети, фасети или циркониеви коронки",
+      "volume": "40",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small KD 0 comparison cluster (фасети или коронки 40/0; коронки или фасети, криви зъби фасети или коронки, фасети или циркониеви коронки at 0). Comparison guide: how much tooth is prepared, when each is used, care; must not target the head terms of /faseti/ or /koronki/ and must not repeat the posted /saveti/faseti-ili-bonding/; no prices beyond prices.json.",
+      "status": "candidate",
+      "date_researched": "2026-12-28",
+      "opportunity": {
+        "score": 42,
         "band": "Moderate",
         "winnable": true
       }

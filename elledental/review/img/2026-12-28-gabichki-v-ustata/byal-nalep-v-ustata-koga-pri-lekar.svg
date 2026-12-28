@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1452" viewBox="0 0 1200 1452" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Бял налеп в устата: кога към лекар</title>
+  <desc id="d">Запишете час при зъболекар или лекар: бели петна, които се изтриват; зачервена лигавица под протезата; бяло петно, което не изчезва; рана, незаздравяла за две седмици; без подобрение след седмица лечение. Лекар без отлагане: болка при преглъщане; оплаквания при отслабен имунитет; Бебе с бял налеп: личен лекар или педиатър. Веднага 112: затруднено дишане или преглъщане; подуване на лицето или гърлото; висока температура.</desc>
+  <defs>
+    <clipPath id="c0"><rect x="48" y="180" width="1104" height="460" rx="24"/></clipPath>
+    <clipPath id="c1"><rect x="48" y="680" width="1104" height="336" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="48" y="1056" width="1104" height="336" rx="24"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1452" fill="#FFFFFF"/>
+  <text x="600" y="96" font-size="52" font-weight="700" text-anchor="middle" fill="#363738">Бял налеп в устата: кога към лекар</text>
+  <line x1="540" y1="136" x2="660" y2="136" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="180" width="1104" height="460" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="180" width="16" height="460" fill="#986E00" clip-path="url(#c0)"/>
+  <text x="104" y="252" font-size="46" font-weight="700" fill="#363738">Запишете час при зъболекар или лекар</text>
+  <circle cx="116" cy="317" r="7" fill="#986E00"/>
+  <text x="140" y="330" font-size="38" fill="#363738">Бели петна, които се изтриват</text>
+  <circle cx="116" cy="379" r="7" fill="#986E00"/>
+  <text x="140" y="392" font-size="38" fill="#363738">Зачервена лигавица под протезата</text>
+  <circle cx="116" cy="441" r="7" fill="#986E00"/>
+  <text x="140" y="454" font-size="38" fill="#363738">Бяло петно, което не изчезва</text>
+  <circle cx="116" cy="503" r="7" fill="#986E00"/>
+  <text x="140" y="516" font-size="38" fill="#363738">Рана, незаздравяла за две седмици</text>
+  <circle cx="116" cy="565" r="7" fill="#986E00"/>
+  <text x="140" y="578" font-size="38" fill="#363738">Без подобрение след седмица лечение</text>
+  <rect x="48" y="680" width="1104" height="336" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="680" width="16" height="336" fill="#363738" clip-path="url(#c1)"/>
+  <text x="104" y="752" font-size="46" font-weight="700" fill="#363738">Лекар без отлагане</text>
+  <circle cx="116" cy="817" r="7" fill="#363738"/>
+  <text x="140" y="830" font-size="38" fill="#363738">Болка при преглъщане</text>
+  <circle cx="116" cy="879" r="7" fill="#363738"/>
+  <text x="140" y="892" font-size="38" fill="#363738">Оплаквания при отслабен имунитет</text>
+  <circle cx="116" cy="941" r="7" fill="#363738"/>
+  <text x="140" y="954" font-size="38" fill="#363738">Бебе с бял налеп: личен лекар или педиатър</text>
+  <rect x="48" y="1056" width="1104" height="336" rx="24" fill="#FBEEEE" stroke="#A4262C" stroke-width="3"/>
+  <rect x="48" y="1056" width="16" height="336" fill="#A4262C" clip-path="url(#c2)"/>
+  <text x="104" y="1128" font-size="46" font-weight="700" fill="#A4262C">Веднага 112</text>
+  <circle cx="116" cy="1193" r="7" fill="#A4262C"/>
+  <text x="140" y="1206" font-size="38" fill="#363738">Затруднено дишане или преглъщане</text>
+  <circle cx="116" cy="1255" r="7" fill="#A4262C"/>
+  <text x="140" y="1268" font-size="38" fill="#363738">Подуване на лицето или гърлото</text>
+  <circle cx="116" cy="1317" r="7" fill="#A4262C"/>
+  <text x="140" y="1330" font-size="38" fill="#363738">Висока температура</text>
+</svg>
