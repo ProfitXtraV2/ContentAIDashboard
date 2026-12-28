@@ -7,9 +7,24 @@
   "run_url": "https://claude.ai/code/session_01AwuYFVq1dXecCSZXfgmmt3",
   "note": "daily run 2026-12-28",
   "progress": {
-    "phase": "research",
-    "article_slug": null,
-    "stage": "Research",
-    "stage_index": 0
+    "phase": "writing",
+    "article_slug": "gabichki-v-ustata",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
   }
 }
