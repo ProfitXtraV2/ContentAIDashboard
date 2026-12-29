@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T06:49:36Z",
+  "generated_utc": "2026-12-29T06:14:46Z",
   "buffer": {
     "count": 7,
     "target": 3,
@@ -1454,6 +1454,38 @@
         "band": "Moderate",
         "winnable": true
       }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/detska-chetka-za-zabi/",
+      "researched_keywords": "детска четка за зъби, детска електрическа четка за зъби, електрическа четка за зъби детска, електрическа детска четка за зъби, детска ел четка за зъби, детска четка за зъби 360",
+      "volume": "250",
+      "kd": "0",
+      "intent": "informational + commercial (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 children's-hygiene cluster: детска четка за зъби 250/0; fold-in: детска електрическа четка за зъби 500/0, електрическа четка за зъби детска 150/0, електрическа детска четка за зъби 80/0, детска ел четка за зъби 70/0, детска четка за зъби 360 70/0. Brand rows (philips, филипс, philips sonicare, nordics) not added. Write as a guide to choosing and using a toothbrush by the child's age (size, soft bristles, manual or electric, who brushes, when to replace), never a product comparison or brand list; must not repeat /saveti/elektricheska-chetka-za-zabi/ (ed-0013 has one FAQ on children and electric brushes: link it, do not duplicate) and must not target /profilaktika-i-obuchenie/'s head term (детска дентална профилактика); related /profilaktika-i-obuchenie/, /lechenie-na-karies-pri-deca/.",
+      "status": "candidate",
+      "date_researched": "2026-12-29",
+      "opportunity": {
+        "score": 52,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/padnala-plomba/",
+      "researched_keywords": "паднала пломба",
+      "volume": "30",
+      "kd": "",
+      "intent": "informational + commercial (Ahrefs overview intents)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small practical-guide cluster (паднала пломба 30, KD not returned by matching-terms or overview; паднала пломба болка, паднала временна пломба, какво се прави при паднала пломба, паднала пломба на умъртвен зъб at 0; съновник and водомер rows not added). Not selectable until KD is measured. Write only as a \"what to do until your appointment\" guide: no home-repair or medication advice, urgent-care block (swelling, fever, severe pain → doctor / 112), clinic has no emergency service; related /lechenie-na-karies/, /lechenie-na-pulpiti/. Could be a fold-in of /saveti/schupen-zab-kakvo-da-pravite/.",
+      "status": "candidate",
+      "date_researched": "2026-12-29",
+      "opportunity": null
     }
   ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",

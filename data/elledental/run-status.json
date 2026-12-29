@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-29T06:13:42Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2026-12-29T06:14:46Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSdUGFfijA5ZcDXAux",
-  "note": "daily run 2026-12-29 (off day: newest draft 2026-12-28; remarks + research only)",
+  "note": "daily run 2026-12-29 — off day: next article 2026-12-30 (newest draft ed-0020 on 2026-12-28). Remarks addressed: 0 (none open). No in-progress row. Seeds researched with Ahrefs bg: детска четка за зъби (candidate 250/0; fold-in детска електрическа четка за зъби 500/0) + паднала пломба (candidate 30/KD not returned, not selectable yet). 407 units spent (matching-terms 17 rows = 357 + one overview 50); workspace usage 130,134 → 130,541. No topic selected (off day). WebPortals publisher read from main @ 8c959db (unchanged since last run). Gemini not used (no article). Drafts waiting for doctor review: 7.",
   "progress": {
-    "phase": "research",
-    "stage": "Research",
-    "stage_index": 0
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }
