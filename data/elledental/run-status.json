@@ -1,16 +1,14 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-28T06:13:58Z",
-  "run_finished_utc": "2026-12-28T06:49:45Z",
-  "articles_written": 1,
-  "prs_opened": [
-    481
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFVq1dXecCSZXfgmmt3",
-  "note": "daily run 2026-12-28 — ed-0020 /saveti/gabichki-v-ustata/ drafted, PR #481. Remarks addressed: 0 (none open). No in-progress row at start. Topic: backlog priority 11 (lowest open row; гъбички в устата 1,600 KD 0). Seeds researched with Ahrefs bg: подута буза (candidate подута буза от зъб 70/KD not returned) + фасети или коронки (candidate 40/0). 294 units spent (matching-terms, 14 rows = 21 units/row); workspace usage 129,086 → 129,380. No overview or SERP call. Brand Gate 94/100 (PASS WITH FIXES); 1,314 words, 8 FAQ, 10 sources (all 200), 13 clinical items, 1 SVG (lint + render OK). Gemini check skipped: HTTP 402 (prepaid credits depleted). No review stamp, no prices (routine rule). WebPortals publisher read from main @ 8c959db4. Drafts waiting for doctor review: 7.",
+  "state": "running",
+  "run_started_utc": "2026-12-29T06:13:42Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFSdUGFfijA5ZcDXAux",
+  "note": "daily run 2026-12-29 (off day: newest draft 2026-12-28; remarks + research only)",
   "progress": {
-    "phase": "done",
-    "stage": null,
-    "stage_index": null
+    "phase": "research",
+    "stage": "Research",
+    "stage_index": 0
   }
 }
