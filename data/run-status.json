@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWJvuNHUDbC4gM79qw",
-  "note": "daily run 2026-12-29 — throttled MAX_PER_RUN=1. Entry reconcile CLEAN: 0 in-progress / 0 HANDOFF / 0 CLAIMED. Monthly SEO review 2026-12 already done (not due). Heartbeat running.",
+  "note": "daily run 2026-12-29 — throttled MAX_PER_RUN=1. Reconcile CLEAN. Monthly SEO review 2026-12 done (not due). Selected vk-0375 Христо Стоичков (research discovery, христо стоичков 12000/kd8 WIN); writing.",
   "progress": {
-    "phase": "selecting",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2026-12-29-hristo-stoichkov",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
