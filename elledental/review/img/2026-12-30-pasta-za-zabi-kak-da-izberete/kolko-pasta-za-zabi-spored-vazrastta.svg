@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1532" viewBox="0 0 1200 1532" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Колко паста за зъби според възрастта</title>
+  <desc id="d">До 3 години: тънък слой, колкото оризово зърно; паста с поне 1000 ppm флуор; зъбите мие родителят. От 3 до 6 години: колкото грахово зърно; паста с 1000 до 1500 ppm флуор; изплюване, без изплакване; мие под наблюдение на възрастен. От 7 години и възрастни: колкото грахово зърно; деца от 7 години: 1350 до 1500 ppm; възрастни: поне 1350 ppm; изплюване, без изплакване. Стойностите за флуор са по NHS; СЗО препоръчва 1000 до 1500 ppm флуор.</desc>
+  <defs>
+    <clipPath id="c0"><rect x="48" y="180" width="1104" height="326" rx="24"/></clipPath>
+    <clipPath id="c1"><rect x="48" y="546" width="1104" height="388" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="48" y="974" width="1104" height="388" rx="24"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1532" fill="#FFFFFF"/>
+  <text x="600" y="96" font-size="52" font-weight="700" text-anchor="middle" fill="#363738">Колко паста за зъби според възрастта</text>
+  <line x1="540" y1="136" x2="660" y2="136" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="180" width="1104" height="326" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="180" width="16" height="326" fill="#986E00" clip-path="url(#c0)"/>
+  <text x="104" y="252" font-size="48" font-weight="700" fill="#986E00">До 3 години</text>
+  <circle cx="116" cy="304" r="7" fill="#986E00"/>
+  <text x="140" y="317" font-size="40" fill="#363738">Тънък слой, колкото оризово зърно</text>
+  <circle cx="116" cy="366" r="7" fill="#986E00"/>
+  <text x="140" y="379" font-size="40" fill="#363738">Паста с поне 1000 ppm флуор</text>
+  <circle cx="116" cy="428" r="7" fill="#986E00"/>
+  <text x="140" y="441" font-size="40" fill="#363738">Зъбите мие родителят</text>
+  <rect x="48" y="546" width="1104" height="388" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="546" width="16" height="388" fill="#363738" clip-path="url(#c1)"/>
+  <text x="104" y="618" font-size="48" font-weight="700" fill="#363738">От 3 до 6 години</text>
+  <circle cx="116" cy="670" r="7" fill="#363738"/>
+  <text x="140" y="683" font-size="40" fill="#363738">Колкото грахово зърно</text>
+  <circle cx="116" cy="732" r="7" fill="#363738"/>
+  <text x="140" y="745" font-size="40" fill="#363738">Паста с 1000 до 1500 ppm флуор</text>
+  <circle cx="116" cy="794" r="7" fill="#363738"/>
+  <text x="140" y="807" font-size="40" fill="#363738">Изплюване, без изплакване</text>
+  <circle cx="116" cy="856" r="7" fill="#363738"/>
+  <text x="140" y="869" font-size="40" fill="#363738">Мие под наблюдение на възрастен</text>
+  <rect x="48" y="974" width="1104" height="388" rx="24" fill="#EEF5F8" stroke="#1F5F7A" stroke-width="3"/>
+  <rect x="48" y="974" width="16" height="388" fill="#1F5F7A" clip-path="url(#c2)"/>
+  <text x="104" y="1046" font-size="48" font-weight="700" fill="#1F5F7A">От 7 години и възрастни</text>
+  <circle cx="116" cy="1098" r="7" fill="#1F5F7A"/>
+  <text x="140" y="1111" font-size="40" fill="#363738">Колкото грахово зърно</text>
+  <circle cx="116" cy="1160" r="7" fill="#1F5F7A"/>
+  <text x="140" y="1173" font-size="40" fill="#363738">Деца от 7 години: 1350 до 1500 ppm</text>
+  <circle cx="116" cy="1222" r="7" fill="#1F5F7A"/>
+  <text x="140" y="1235" font-size="40" fill="#363738">Възрастни: поне 1350 ppm</text>
+  <circle cx="116" cy="1284" r="7" fill="#1F5F7A"/>
+  <text x="140" y="1297" font-size="40" fill="#363738">Изплюване, без изплакване</text>
+  <text x="600" y="1422" font-size="34" text-anchor="middle" fill="#363738">Стойностите за флуор са по NHS.</text>
+  <text x="600" y="1472" font-size="34" text-anchor="middle" fill="#363738">СЗО препоръчва 1000 до 1500 ppm флуор.</text>
+</svg>
