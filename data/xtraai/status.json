@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T05:15:21Z",
+  "generated_utc": "2026-12-30T12:44:26Z",
   "buffer": {
     "count": 15,
     "target": 3,
@@ -8,8 +8,8 @@
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 14,
-    "approved": 1,
+    "drafted": 7,
+    "approved": 8,
     "posted": 17,
     "failed": 0
   },
@@ -628,7 +628,7 @@
     },
     {
       "id": "xa-0024",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/saveti/kakvo-e-brand/",
       "keywords_or_terms": "бранд; брандинг; слоган",
@@ -646,12 +646,12 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
+      "verify_flags": 0,
       "verify_samples": []
     },
     {
       "id": "xa-0025",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/saveti/biznes-plan/",
       "keywords_or_terms": "бизнес план; бизнес план пример",
@@ -669,8 +669,12 @@
         "band": "Strong",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 3,
+      "verify_samples": [
+        "[VERIFY: Business plans can help you get funding or bring on new business partners — https://www.sba.gov/counseling/plan-your-business/]",
+        "[VERIFY: traditional sections list — https://www.sba.gov/counseling/plan-your-business/]",
+        "[VERIFY: lean plan summarises only the most important points, typically one page — https://www.sba.gov/counseling/plan-your-business/]"
+      ]
     },
     {
       "id": "xa-0026",
@@ -697,7 +701,7 @@
     },
     {
       "id": "xa-0027",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/seo-optimizacia/",
       "keywords_or_terms": "seo оптимизация; seo услуги; seo оптимизация на сайт; техническо seo",
@@ -715,12 +719,12 @@
         "band": "Good",
         "winnable": true
       },
-      "verify_flags": null,
+      "verify_flags": 0,
       "verify_samples": []
     },
     {
       "id": "xa-0028",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/reklama/",
       "keywords_or_terms": "реклама в гугъл; гугъл реклама; google реклама; google ads реклама; онлайн реклама; ppc реклама; маркетинг специалист",
@@ -738,12 +742,15 @@
         "band": "Good",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 2,
+      "verify_samples": [
+        "[VERIFY: Google Ads CPC — https://support.google.com/google-ads/answer/6227565?hl=bg]",
+        "[VERIFY: Google Ads placement — https://support.google.com/google-ads/answer/2472742?hl=bg]"
+      ]
     },
     {
       "id": "xa-0029",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/socialni-mrezhi/",
       "keywords_or_terms": "маркетинг в социалните мрежи; управление на социални мрежи; поддръжка на социални мрежи; реклама в социалните мрежи; рекламни визии; криейтиви",
@@ -761,7 +768,7 @@
         "band": "Good",
         "winnable": true
       },
-      "verify_flags": null,
+      "verify_flags": 0,
       "verify_samples": []
     },
     {
@@ -785,7 +792,7 @@
     },
     {
       "id": "xa-0031",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/seo-statii/",
       "keywords_or_terms": "seo копирайтинг; копирайтинг услуги; копирайтинг; seo статии; seo текстове; писане на статии; описания на продукти",
@@ -803,12 +810,15 @@
         "band": "Good",
         "winnable": true
       },
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 2,
+      "verify_samples": [
+        "[VERIFY]",
+        "[DATA NEEDED]"
+      ]
     },
     {
       "id": "xa-0032",
-      "status": "drafted",
+      "status": "approved",
       "type": "new-page",
       "query": "/avtomatizacii/",
       "keywords_or_terms": "автоматизация на бизнес процеси; софтуер за автоматизация; онлайн записване; онлайн резервации; автоматични оферти; автоматизация на документи; автоматично фактуриране; sms напомняне; табло с показатели",
@@ -822,8 +832,10 @@
       "gemini": "human 90",
       "notes": "scheduled run 2026-12-02",
       "opportunity": null,
-      "verify_flags": null,
-      "verify_samples": []
+      "verify_flags": 1,
+      "verify_samples": [
+        "[DATA NEEDED]"
+      ]
     }
   ],
   "backlog": [
