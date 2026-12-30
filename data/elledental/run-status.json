@@ -7,8 +7,24 @@
   "run_url": "https://claude.ai/code/session_01AwuYFSeiQz1JyEewNvgu7d",
   "note": "daily run 2026-12-30",
   "progress": {
-    "phase": "pre-flight",
-    "stage": null,
-    "stage_index": null
+    "phase": "writing",
+    "article_slug": "pasta-za-zabi-kak-da-izberete",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
   }
 }
