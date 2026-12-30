@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-29T23:05:35Z",
+  "generated_utc": "2026-12-30T07:35:02Z",
   "buffer": {
-    "count": 203,
+    "count": 204,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 199,
+    "drafted": 200,
     "approved": 4,
     "posted": 171,
     "failed": 1
@@ -7806,6 +7806,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0376",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Неймар — кариера, рекорди, трофеи и стил на игра",
+      "keywords_or_terms": "неймар, неймар кариера, неймар рекорди, неймар барселона, неймар пари сен жермен",
+      "volume": "8700",
+      "kd": "6",
+      "source": "research",
+      "drafted_date": "2026-12-30",
+      "posted_date": "",
+      "folder": "2026-12-30-neymar-kariera-rekordi-stil",
+      "pr": "#485",
+      "gemini": "skipped",
+      "notes": "daily run 2026-12-30 (throttled MAX_PER_RUN=1); research-bank top candidate (Opportunity 98 Strong, winnable). Ahrefs bg re-verified 2026-12-30: „неймар\" 8700/kd6 informational ↑ WIN (cluster неймар барселона 30, неймар сантос 10 fold-in). Evergreen world-star player profile (guides-only: 0 operator/НАП/affiliate; 0 current stats/standings/transfers/odds/predictions). Sibling of Меси/Роналдо/Мбапе/Модрич/Холанд/Ямал/Салах; distinct primary intent. Dedup CLEAN vs queue (0 неймар/neymar any status) + live sitemap snapshot (241 URL 2026-12-29, 0 neymar slug; sitemap anti-bot-blocked this run). Facts EN Wikipedia „Neymar\" + EN/BG cross-check (ESPN/AP/Reuters): роден 5.02.1992 Можи дас Крузес, 1,75 м; Сантос 179 мача/107 гола + Копа до Бразил 2010 + Копа Либертадорес 2011 (+ MVP) + Пушкаш 2011; Барселона 2013–17 требъл 2014/15 (ШЛ+Ла Лига+Копа дел Рей, трио MSN), 105 гола всички турнири, споделен голмайстор ШЛ; ПСЖ €222M световен рекорден трансфер 2017, 118 гола (4-ти в историята), 3× Лига 1 (2017/18,2019/20,2022/23), финал ШЛ 2020; Ал-Хилал 2023–25 кратко (скъсани кръстни връзки края 2023); Сантос 2025– капитан №10; Бразилия 130 мача/80 гола, 2016 Рио олимпийско злато (решаваща дузпа vs Германия), 2012 сребро, СП 2014 контузия (счупен прешлен 1/4-финал vs Колумбия). CORRECTNESS GUARDRAIL (mirrors Стоичков): рекордът за голмайстор на Бразилия е посочен „по официалните международни мачове\" (надмина 77-те гола на Пеле, 09.2023), с честно уточнение че БФК брои на Пеле повече (вкл. неофициални мачове) — НЕ Версия А/Б структура. Gate PASS 95/100 0-crit. Gemini Step-7 TEXT=GEMINI_ERROR HTTP 402 (credits depleted, recurring 2026-11-10..2026-12-29) → skipped per daily-run; keep-best=initial 05b (0 em-dash, claim-first отваряне €222M, асиметричен финал); gemini=skipped. img:1 (инфографика neymar-kariera-v-chisla.svg, 10 числа 1:1 от 05b, Chromium render clean 0 overlap/clip; AI hero skipped HTTP 402 → ships инфографиката сама; Gemini image review skipped HTTP 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~898 думи проза, 0 surviving flags, 8 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #485 open; review request to owner N/A (owner=author). Research discovery row → used. Autopilot ends cleanly, human owns Step-6. NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: top up Gemini/AI Studio prepayment credits (HTTP 402 blocks Step-7 text + Step-8 image reviews).",
+      "opportunity": {
+        "score": 98,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -13954,9 +13977,9 @@
       "intent": "informational",
       "trend": "up",
       "checked": "ahrefs",
-      "suggestion": "NEW candidate (fresh discovery 2026-12-29, Ahrefs bg): „неймар\" 8700/kd6 informational ↑ (+143% last-3 vs m9-12, surging). Distinct world-star player profile; 0 neymar/неймар in queue+backlog+bank+live sitemap (241 URL 2026-12-29). Sibling of Меси/Роналдо/Мбапе/Модрич/Роналдиньо/Ямал/Холанд/Салах. Winnable (kd6<40), guides-only OK (универсални публични кариерни факти, 0 operator/НАП). PROVENANCE: owner-ският 2026-11-07 note го skip-на на „неймар kd47 (>cap)\"; оттогава KD drift 47→6 (Ahrefs волатилност) → сега winnable. Strong opportunity (висок обем + много нисък kd) — refills empty bank. Write when it tops the writable queue (или owner да го вземе в backlog).",
-      "status": "candidate",
-      "date_researched": "2026-12-29",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-29, Ahrefs bg): „неймар\" 8700/kd6 informational ↑ (+143% last-3 vs m9-12, surging). Distinct world-star player profile; 0 neymar/неймар in queue+backlog+bank+live sitemap (241 URL 2026-12-29). Sibling of Меси/Роналдо/Мбапе/Модрич/Роналдиньо/Ямал/Холанд/Салах. Winnable (kd6<40), guides-only OK (универсални публични кариерни факти, 0 operator/НАП). PROVENANCE: owner-ският 2026-11-07 note го skip-на на „неймар kd47 (>cap)\"; оттогава KD drift 47→6 (Ahrefs волатилност) → сега winnable. Strong opportunity (висок обем + много нисък kd) — refills empty bank. USED 2026-12-30: написан като vk-0376 (PR #485) — research-bank top candidate (opp 98 Strong) този fire; Ahrefs bg re-verified 8700/kd6 informational ↑; Gate PASS 95; Gemini skipped (HTTP 402); img:1 инфографика ръчен integrity PASS; 0 operator/НАП/affiliate; correctness guardrail (рекорд по официални мачове + Пеле нюанс) honoured.",
+      "status": "used",
+      "date_researched": "2026-12-30",
       "opportunity": {
         "score": 98,
         "band": "Strong",
@@ -13977,6 +14000,42 @@
       "date_researched": "2026-12-29",
       "opportunity": {
         "score": 88,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "guide",
+      "query": "Пеле — кариера, рекорди, трофеи и мястото му в историята",
+      "researched_keywords": "пеле, пеле футболист, пеле кариера, пеле рекорди",
+      "volume": "3000",
+      "kd": "0",
+      "intent": "informational",
+      "trend": "flat",
+      "checked": "ahrefs",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-30, Ahrefs bg): „пеле\" 3000/kd0 informational WIN. Replaces the Неймар slot used this fire. Distinct all-time-legend profile; 0 pele standalone profile in queue (any status)+backlog+bank+live sitemap snapshot (241 URL 2026-12-29). Контекст: Неймар (vk-0376) и Стоичков (vk-0375) статиите само го СПОМЕНАВАТ покрай рекорда — standalone профил на Пеле е отделен primary intent, не канибализира. Sibling на Меси/Роналдо-ниво легенди. Winnable (kd0<40), guides-only OK (универсални исторически кариерни факти, 0 operator/НАП). NB: Пеле е покоен (2022) — профилът е исторически/evergreen и строго фактологичен. Strong opportunity. Write when it tops the writable queue (или owner да го вземе в backlog).",
+      "status": "candidate",
+      "date_researched": "2026-12-30",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "guide",
+      "query": "Луис Суарес — кариера, рекорди, трофеи и стил на игра",
+      "researched_keywords": "луис суарес, суарес, суарес кариера, суарес барселона",
+      "volume": "1200",
+      "kd": "1",
+      "intent": "informational",
+      "trend": "flat",
+      "checked": "ahrefs",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-30, Ahrefs bg): „луис суарес\" 1200/kd1 informational WIN. Третият от трио MSN (Меси/Суарес/Неймар): Меси (published) и Неймар (vk-0376) имат профили, Суарес липсва — естествено допълване на клъстера. 0 suarez profile in queue (any status)+backlog+bank+live sitemap snapshot. Winnable (kd1<40), guides-only OK (0 operator/НАП). Good-Strong opportunity. Write when it tops the writable queue (или owner да го вземе в backlog).",
+      "status": "candidate",
+      "date_researched": "2026-12-30",
+      "opportunity": {
+        "score": 100,
         "band": "Strong",
         "winnable": true
       }
@@ -14028,24 +14087,37 @@
     ],
     "bands": {
       "Moderate": 1,
-      "Strong": 2
+      "Strong": 3
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 2,
+        "winnable": 3,
         "pillar": 0,
-        "total": 3
+        "total": 4
       }
     },
     "winnable": [
       {
-        "query": "Неймар — кариера, рекорди, трофеи и стил на игра",
-        "keywords": "неймар, неймар кариера, неймар рекорди, неймар барселона",
-        "volume": "8700",
-        "kd": "6",
+        "query": "Пеле — кариера, рекорди, трофеи и мястото му в историята",
+        "keywords": "пеле, пеле футболист, пеле кариера, пеле рекорди",
+        "volume": "3000",
+        "kd": "0",
         "intent": "informational",
         "band": "Strong",
-        "score": 98,
+        "score": 100,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "candidate",
+        "src": "research"
+      },
+      {
+        "query": "Луис Суарес — кариера, рекорди, трофеи и стил на игра",
+        "keywords": "луис суарес, суарес, суарес кариера, суарес барселона",
+        "volume": "1200",
+        "kd": "1",
+        "intent": "informational",
+        "band": "Strong",
+        "score": 100,
         "winnable": true,
         "cluster": "uncategorised",
         "status": "candidate",
@@ -14109,7 +14181,7 @@
       }
     ],
     "counts": {
-      "winnable": 2,
+      "winnable": 3,
       "pillars": 0
     }
   }
