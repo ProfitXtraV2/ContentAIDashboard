@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-29T06:14:46Z",
+  "generated_utc": "2026-12-30T07:05:01Z",
   "buffer": {
-    "count": 7,
+    "count": 8,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 7,
+    "drafted": 8,
     "approved": 0,
     "posted": 13,
     "failed": 0
@@ -534,6 +534,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0021",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/pasta-za-zabi-kak-da-izberete/",
+      "keywords_or_terms": "паста за зъби, паста за зъби с флуор, детска паста за зъби",
+      "volume": "1500",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2026-12-30",
+      "posted_date": "",
+      "folder": "2026-12-30-pasta-za-zabi-kak-da-izberete",
+      "pr": "#484",
+      "gemini": "skipped",
+      "notes": "Backlog priority 12 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2026-12-30. Brand Gate 93/100 (PASS WITH FIXES, 87 before fixes); Gemini check skipped (API HTTP 402, credits depleted); 1,472 words, 8 FAQ, 16 sources, 25 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: site-wide fluoride wording + children's ppm, child swallowed paste urgent wording, sensitivity „few weeks“ conflict, peroxide in whitening paste; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -745,8 +768,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: паста за зъби 1,500 KD 0 (TP 200); флуор 700 KD 0; избелваща паста за зъби 600 KD 0; детска паста за зъби 300 KD 0.",
-      "status": "open",
-      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: how to choose a toothpaste by fluoride content and age, whitening and sensitivity pastes, how much to use. Use one fluoride wording across the site (see the open note on 1350 vs 1000–1500 ppm). No brand names. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies/.",
+      "status": "written",
+      "notes": "group: Prevention. Owner request 2026-12-11 (high-volume topics). Guide: how to choose a toothpaste by fluoride content and age, whitening and sensitivity pastes, how much to use. Use one fluoride wording across the site (see the open note on 1350 vs 1000–1500 ppm). No brand names. Related: /profilaktika-i-obuchenie/, /lechenie-na-karies/. drafted 2026-12-30, PR #484, awaiting doctor review.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -1414,8 +1437,8 @@
       "intent": "informational (judged; matching-terms returns no intent)",
       "trend": "",
       "checked": "ahrefs",
-      "suggestion": "Small KD 0 everyday-hygiene cluster (60/0; паста за зъби с флуор или без 0). Adult guide: what fluoride does, how much ppm and how much paste, spit-don't-rinse; related /profilaktika-i-obuchenie/, /lechenie-na-karies/. детска паста за зъби с флуор 30 is a fold-in of the existing /saveti/detska-pasta-za-zabi/ candidate, not a new row; the brand row (colgate) is not added.",
-      "status": "candidate",
+      "suggestion": "Small KD 0 everyday-hygiene cluster (60/0; паста за зъби с флуор или без 0). Adult guide: what fluoride does, how much ppm and how much paste, spit-don't-rinse; related /profilaktika-i-obuchenie/, /lechenie-na-karies/. детска паста за зъби с флуор 30 is a fold-in of the existing /saveti/detska-pasta-za-zabi/ candidate, not a new row; the brand row (colgate) is not added. Folded into /saveti/pasta-za-zabi-kak-da-izberete/ (ed-0021, PR #484, 2026-12-30).",
+      "status": "used",
       "date_researched": "2026-12-27",
       "opportunity": {
         "score": 43,
@@ -1486,6 +1509,24 @@
       "status": "candidate",
       "date_researched": "2026-12-29",
       "opportunity": null
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/upoyka-za-zab/",
+      "researched_keywords": "упойка за зъб, местна упойка, упойка за зъб при бременност",
+      "volume": "250",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent; overview for the pregnancy variant: informational + commercial)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Good KD 0 after-treatment cluster (250; fold-in: местна упойка 250/0 (general term, dental use only), упойка за зъб при бременност 10/0). Guide: how dental local anaesthesia works, how long numbness lasts, what to avoid until it wears off (biting the cheek/lip, hot drinks, children), when to call the clinic; no drug names or doses. Not added: спинална / епидурална / пълна упойка rows and „изчистване на организма след упойка“ (non-dental, general or spinal anaesthesia). Related: /lechenie-na-karies/, /hirurgichno-vadene-na-zabi/ (check conversion-links.md).",
+      "status": "candidate",
+      "date_researched": "2026-12-30",
+      "opportunity": {
+        "score": 52,
+        "band": "Good",
+        "winnable": true
+      }
     }
   ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",
