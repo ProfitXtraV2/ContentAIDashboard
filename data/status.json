@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-30T23:05:07Z",
+  "generated_utc": "2026-12-31T07:32:51Z",
   "buffer": {
-    "count": 204,
+    "count": 205,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 200,
+    "drafted": 201,
     "approved": 4,
     "posted": 171,
     "failed": 1
@@ -7829,6 +7829,29 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0377",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Пеле — кариера, рекорди, трофеи и мястото му в историята",
+      "keywords_or_terms": "пеле, пеле футболист, пеле голове, пеле кариера",
+      "volume": "3000",
+      "kd": "0",
+      "source": "research",
+      "drafted_date": "2026-12-31",
+      "posted_date": "",
+      "folder": "2026-12-31-pele-kariera-rekordi-myasto-v-istoriyata",
+      "pr": "#486",
+      "gemini": "skipped",
+      "notes": "daily run 2026-12-31 (throttled MAX_PER_RUN=1); research-bank top candidate (opp 100 Strong, winnable). Ahrefs bg re-verified „пеле\" 3000/kd0 informational ↑ (cluster „пеле футболист\" 70, „пеле голове\" 20 fold-in; „пеле кариера/рекорди/бразилия\" 0-vol fold-in). Evergreen all-time-legend profile (guides-only: 0 operator/НАП/affiliate; strictly factual historical; покоен 2022, без драматизация). Dedup CLEAN vs queue (0 пеле/pele any status)+backlog+bank. Facts EN Wikipedia „Pelé\" + cross-check olympics.com/ESPN/Reuters (2026-12-31): роден 23.10.1940 Трес Корасойс; почина 29.12.2022 Сао Пауло 82г; ръст 1,73м; Сантос 1956–74 643 гола/659 мача; Ню Йорк Космос 1975–77 (титла NASL 1977, прощален мач по полувреме за всеки отбор); хиляден гол 19.11.1969 vs Васко да Гама „Маракана\"; 3 световни титли 1958/1962/1970 (единственият; 1958 на 17г финал 5:2 vs Швеция 2 гола 6 на турнира; 1962 контузия ранен край но шампион; 1970 най-силен отбор); Бразилия 92 мача/77 гола (дълго рекорд, подминат от Неймар 2023); Копа Либертадорес+Междуконтинентална 1962/63; Таса Бразил 1961–65 (5 поредни); ФИФА Футболист на века 2000 (с Марадона); почетна Златна топка 01.2014. CORRECTNESS GUARDRAIL: спорният общ голов актив честно разрешен с едно изречение (643 официални vs ~1281 с контролните, диапазон 1279–1283), НЕ абсолютизиран, НЕ Версия А/Б. Gate PASS 95/100 0-crit. Gemini Step-7 TEXT=HTTP 402 (credits depleted, recurring от 2026-11-10) → skipped per daily-run; keep-best=initial 05b (0 em-dash, claim-first отваряне, асиметричен финал); gemini=skipped. img:1 (инфографика pele-kariera-v-chisla.svg, 10 числа 1:1 от 05b, Chromium render clean 0 overlap/clip; AI hero skipped 402 → инфографиката сама; Gemini image review skipped 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~1013 думи проза, 0 surviving flags, 9 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. PR #486 open; research Пеле row → used; bank refilled +3 (Реал Мадрид 50000/kd3, Дейвид Бекъм 2200/kd0, Зинедин Зидан 1200/kd0). Autopilot ends cleanly; human owns Step-6. NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: top up Gemini/AI Studio prepayment credits.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": 0,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -14013,9 +14036,63 @@
       "intent": "informational",
       "trend": "flat",
       "checked": "ahrefs",
-      "suggestion": "NEW candidate (fresh discovery 2026-12-30, Ahrefs bg): „пеле\" 3000/kd0 informational WIN. Replaces the Неймар slot used this fire. Distinct all-time-legend profile; 0 pele standalone profile in queue (any status)+backlog+bank+live sitemap snapshot (241 URL 2026-12-29). Контекст: Неймар (vk-0376) и Стоичков (vk-0375) статиите само го СПОМЕНАВАТ покрай рекорда — standalone профил на Пеле е отделен primary intent, не канибализира. Sibling на Меси/Роналдо-ниво легенди. Winnable (kd0<40), guides-only OK (универсални исторически кариерни факти, 0 operator/НАП). NB: Пеле е покоен (2022) — профилът е исторически/evergreen и строго фактологичен. Strong opportunity. Write when it tops the writable queue (или owner да го вземе в backlog).",
-      "status": "candidate",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-30, Ahrefs bg): „пеле\" 3000/kd0 informational WIN. Replaces the Неймар slot used this fire. Distinct all-time-legend profile; 0 pele standalone profile in queue (any status)+backlog+bank+live sitemap snapshot (241 URL 2026-12-29). Контекст: Неймар (vk-0376) и Стоичков (vk-0375) статиите само го СПОМЕНАВАТ покрай рекорда — standalone профил на Пеле е отделен primary intent, не канибализира. Sibling на Меси/Роналдо-ниво легенди. Winnable (kd0<40), guides-only OK (универсални исторически кариерни факти, 0 operator/НАП). NB: Пеле е покоен (2022) — профилът е исторически/evergreen и строго фактологичен. Strong opportunity. Write when it tops the writable queue (или owner да го вземе в backlog). USED 2026-12-31: написан като vk-0377 (PR #486) — research-bank top candidate (opp 100 Strong, winnable) този fire; Ahrefs bg re-verified „пеле\" 3000/kd0 informational ↑ (trend history спайк, overview 3000); cluster „пеле футболист\" 70 + „пеле голове\" 20 fold-in, „пеле кариера/рекорди/бразилия\" 0-vol fold-in. Gate PASS 95; Gemini Step-7 HTTP 402 → skipped (keep-best initial 05b); img:1 инфографика ръчен integrity PASS; 0 operator/НАП/affiliate; спорният общ голов актив честно разрешен (643 официални vs ~1281 с контролните).",
+      "status": "used",
       "date_researched": "2026-12-30",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "guide",
+      "query": "Реал Мадрид — история, трофеи, легенди и стадион „Сантяго Бернабеу\"",
+      "researched_keywords": "реал мадрид, реал мадрид история, реал мадрид трофеи, реал мадрид легенди",
+      "volume": "50000",
+      "kd": "3",
+      "intent": "informational,navigational,branded",
+      "trend": "down",
+      "checked": "ahrefs",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-31, Ahrefs bg): „реал мадрид\" 50000/kd3 informational+nav+branded. Club-history profile (sibling на barcelona-istoriya-trofei / napoli-istoriya-trofei), guides-only OK (0 operator/НАП). ОЧЕНЬ висок обем, kd3 winnable; NB: branded/nav интентът означава SERP с клубния сайт — реалната трудност над kd3, но силна pillar възможност. 0 „реал мадрид\" в queue/backlog/bank. Strong opportunity.",
+      "status": "candidate",
+      "date_researched": "2026-12-31",
+      "opportunity": {
+        "score": 99,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "guide",
+      "query": "Дейвид Бекъм — кариера, рекорди, трофеи и стил на игра",
+      "researched_keywords": "дейвид бекъм, бекъм, дейвид бекъм кариера, дейвид бекъм трофеи",
+      "volume": "2200",
+      "kd": "0",
+      "intent": "informational",
+      "trend": "up",
+      "checked": "ahrefs",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-31, Ahrefs bg): „дейвид бекъм\" 2200/kd0 informational ↑ (fold-in „бекъм\" 800/kd0). Distinct world-star player profile (Man Utd/Real/LA Galaxy/PSG era); 0 бекъм в queue/backlog/bank. Winnable (kd0<40), guides-only OK. Strong opportunity.",
+      "status": "candidate",
+      "date_researched": "2026-12-31",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      }
+    },
+    {
+      "type": "guide",
+      "query": "Зинедин Зидан — кариера, рекорди, трофеи и стил на игра",
+      "researched_keywords": "зинедин зидан, зидан, зидан кариера, зидан рекорди",
+      "volume": "1200",
+      "kd": "0",
+      "intent": "informational",
+      "trend": "down",
+      "checked": "ahrefs",
+      "suggestion": "NEW candidate (fresh discovery 2026-12-31, Ahrefs bg): „зинедин зидан\" 1200/kd0 informational (fold-in „зидан\" 600/kd0, „роберто карлос\" 600/kd2 отделен). Distinct legend profile (Juve/Real, финал 2006); 0 зидан в queue/backlog/bank. Winnable, guides-only OK. Strong opportunity.",
+      "status": "candidate",
+      "date_researched": "2026-12-31",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -14087,20 +14164,33 @@
     ],
     "bands": {
       "Moderate": 1,
-      "Strong": 3
+      "Strong": 5
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 3,
+        "winnable": 5,
         "pillar": 0,
-        "total": 4
+        "total": 6
       }
     },
     "winnable": [
       {
-        "query": "Пеле — кариера, рекорди, трофеи и мястото му в историята",
-        "keywords": "пеле, пеле футболист, пеле кариера, пеле рекорди",
-        "volume": "3000",
+        "query": "Дейвид Бекъм — кариера, рекорди, трофеи и стил на игра",
+        "keywords": "дейвид бекъм, бекъм, дейвид бекъм кариера, дейвид бекъм трофеи",
+        "volume": "2200",
+        "kd": "0",
+        "intent": "informational",
+        "band": "Strong",
+        "score": 100,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "candidate",
+        "src": "research"
+      },
+      {
+        "query": "Зинедин Зидан — кариера, рекорди, трофеи и стил на игра",
+        "keywords": "зинедин зидан, зидан, зидан кариера, зидан рекорди",
+        "volume": "1200",
         "kd": "0",
         "intent": "informational",
         "band": "Strong",
@@ -14118,6 +14208,19 @@
         "intent": "informational",
         "band": "Strong",
         "score": 100,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "candidate",
+        "src": "research"
+      },
+      {
+        "query": "Реал Мадрид — история, трофеи, легенди и стадион „Сантяго Бернабеу\"",
+        "keywords": "реал мадрид, реал мадрид история, реал мадрид трофеи, реал мадрид легенди",
+        "volume": "50000",
+        "kd": "3",
+        "intent": "informational,navigational,branded",
+        "band": "Strong",
+        "score": 99,
         "winnable": true,
         "cluster": "uncategorised",
         "status": "candidate",
@@ -14181,7 +14284,7 @@
       }
     ],
     "counts": {
-      "winnable": 3,
+      "winnable": 5,
       "pillars": 0
     }
   }
