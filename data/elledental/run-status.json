@@ -1,14 +1,14 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2026-12-31T06:14:03Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2026-12-31T06:15:13Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFV4hrw1SN5CjaDfFrM",
-  "note": "daily run 2026-12-31 — off day (newest draft ed-0021 on 2026-12-30): remarks + research only",
+  "note": "daily run 2026-12-31 — off day: next article 2027-01-01 (newest draft ed-0021 on 2026-12-30). Remarks addressed: 0 (none open). No in-progress row at start. Seeds researched with Ahrefs bg: бели петна по зъбите (candidate 150/0, на дете 60/0 + 8 zero-volume variants folded in) + ерозия на зъбите (1 row at 10, overview of 3 variants returned only зъбна ерозия 0; below MIN_VOLUME, not added). 310 units spent (matching-terms 11 rows = 260 + one overview 50); workspace usage 131,945 → 132,255. Seed силанти skipped before any call (keyword-map head term of /silanti/). WebPortals publisher main @ 89059b2, unchanged since last run. Gemini not used (no article). Drafts waiting for doctor review: 8.",
   "progress": {
-    "phase": "research",
-    "stage": "Remarks + Research",
+    "phase": "done",
+    "stage": null,
     "stage_index": null
   }
 }

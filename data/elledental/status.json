@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T07:05:01Z",
+  "generated_utc": "2026-12-31T06:15:04Z",
   "buffer": {
     "count": 8,
     "target": 3,
@@ -1524,6 +1524,24 @@
       "date_researched": "2026-12-30",
       "opportunity": {
         "score": 52,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/beli-petna-po-zabite/",
+      "researched_keywords": "бели петна по зъбите, бели петна по зъбите на дете, бели петна по зъбите лечение, как се лекуват бели петна по зъбите, премахване на бели петна по зъбите, бели петна по зъбите при деца",
+      "volume": "150",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Good KD 0 symptoms cluster (150/0; fold-in: бели петна по зъбите на дете 60/0; 8 zero-volume variants: лечение, как се лекуват, премахване, при деца / на децата, на бебе, имам, паста за). Guide: what white spots can mean (early demineralisation, fluorosis, enamel hypomineralisation, after braces), what helps, when to see the dentist; link /saveti/kak-zapochva-kariesat/ (ed-0002 covers white spots only as the first sign of caries: differentiate, do not repeat) and the children's caries / prophylaxis pages. „паста за бели петна“ = product angle, not targeted.",
+      "status": "candidate",
+      "date_researched": "2026-12-31",
+      "opportunity": {
+        "score": 48,
         "band": "Good",
         "winnable": true
       }
