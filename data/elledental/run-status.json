@@ -1,16 +1,14 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-30T06:13:55Z",
-  "run_finished_utc": "2026-12-30T07:05:12Z",
-  "articles_written": 1,
-  "prs_opened": [
-    484
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFSeiQz1JyEewNvgu7d",
-  "note": "daily run 2026-12-30 — article day (newest draft ed-0020 on 2026-12-28). Remarks addressed: 0 (none open). No in-progress row at start. Seeds researched with Ahrefs bg: упойка (candidate упойка за зъб 250/0; местна упойка 250/0 folded in; 8 non-dental rows not added) + зъби по време на бременност (2 rows at 0; overview of 3 variants 10/10/0, below MIN_VOLUME, not added). 353 units spent (matching-terms 12 rows = 260 + one overview of 3 keywords 93); workspace usage 131,189 → 131,542. Topic: backlog row 12 паста за зъби (1,500/KD 0), lowest open priority → ed-0021 /saveti/pasta-za-zabi-kak-da-izberete/, PR #484; research candidate паста за зъби с флуор folded in (used). Brand Gate 93/100 PASS WITH FIXES; 1,472 words, 8 FAQ, 16 sources (all 200), 25 clinical items, 1 SVG (lint + render PASS). Gemini check skipped (API HTTP 402, credits depleted). No review stamp, no prices (routine rule). WebPortals publisher read from main @ 89059b21 (hero-split merged; no rule file changed). Drafts waiting for doctor review: 8.",
+  "state": "running",
+  "run_started_utc": "2026-12-31T06:14:03Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFV4hrw1SN5CjaDfFrM",
+  "note": "daily run 2026-12-31 — off day (newest draft ed-0021 on 2026-12-30): remarks + research only",
   "progress": {
-    "phase": "done",
-    "stage": null,
+    "phase": "research",
+    "stage": "Remarks + Research",
     "stage_index": null
   }
 }
