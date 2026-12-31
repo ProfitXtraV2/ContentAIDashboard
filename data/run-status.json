@@ -1,30 +1,17 @@
 {
-  "state": "idle",
-  "run_started_utc": "2026-12-30T07:14:40Z",
-  "run_finished_utc": "2026-12-30T07:35:31Z",
-  "articles_written": 1,
-  "prs_opened": [
-    485
-  ],
-  "run_url": "https://claude.ai/code/session_01AwuYFUYUgLqQceB6yn1pvG",
-  "note": "daily run 2026-12-30 — throttled MAX_PER_RUN=1. Reconcile CLEAN (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review NOT due (marker 2026-12 == current month). Backlog: all 10 open rows blocked NV-Casino (operator/НАП geo-block, guides-only), already enriched, left untouched. WROTE 1 NEW guide vk-0376 „Неймар — кариера, рекорди, трофеи и стил на игра“ (PR #485): research-bank TOP candidate (Opportunity 98 Strong, winnable). Ahrefs ONLINE (131,542/200,000 used, ~68.5k remaining, reset 2027-01-15) re-verified „неймар“ 8700/kd6 informational ↑ WIN. Evergreen world-star player profile, guides-only (0 operator/НАП/affiliate; 0 current stats/standings/transfers/odds/predictions). Dedup CLEAN vs queue (0 неймар/neymar any status) + live sitemap snapshot (241 URL 2026-12-29, 0 neymar; sitemap anti-bot-blocked this fire). Facts EN Wikipedia „Neymar“ + EN/BG cross-check (ESPN/AP/Reuters): роден 5.02.1992 Можи дас Крузес, 1,75 м; Сантос 179/107 + Либертадорес 2011 (+MVP) + Пушкаш 2011; Барселона 2013–17 требъл 2014/15 (трио MSN), 105 гола; ПСЖ €222M световен рекорден трансфер 2017, 118 гола (4-ти), 3× Лига 1, финал ШЛ 2020; Ал-Хилал 2023–25 кратко (скъсани кръстни края 2023); Сантос 2025– капитан №10; Бразилия 130 мача/80 гола; 2016 Рио олимпийско злато (решаваща дузпа vs Германия), СП 2014 контузия (счупен прешлен vs Колумбия). CORRECTNESS GUARDRAIL (mirrors Стоичков): рекордът за голмайстор на Бразилия е посочен „по официалните международни мачове“ (надмина 77-те гола на Пеле, 09.2023), с честно едноизреченско уточнение, че БФК брои на Пеле повече (вкл. неофициални мачове) — НЕ Версия А/Б структура. Gate PASS 95/100 0-crit. Gemini Step-7 TEXT=HTTP 402 (prepayment credits depleted, recurring 2026-11-10..2026-12-29) → skipped per daily-run; keep-best=initial 05b (0 em-dash, claim-first отваряне €222M, асиметричен финал); gemini=skipped. Step-8 img:1 (инфографика neymar-kariera-v-chisla.svg, 10 числа 1:1 от 05b, Chromium render clean 0 overlap/clip; AI hero skipped HTTP 402 → ships инфографиката сама; Gemini image review skipped HTTP 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~898 думи проза, 0 surviving flags, 8 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. KEYWORD RESEARCH (Ahrefs ONLINE): Неймар row → used; BANK REFILLED 1→3 candidates (real measured vol, no padding) — ПЕЛЕ 3000/kd0 + ЛУИС СУАРЕС 1200/kd1 (трио MSN complete с Меси+Неймар); DROPPED as duplicates МБАПЕ 6500/kd2 (published kilian-mbape), РОНАЛДИНЬО 3600/kd0 (published ronaldinyo), МАРАДОНА (mention vk-0353 Наполи). Bank now 3 (Левски София 6100/kd31, Пеле 3000/kd0, Суарес 1200/kd1). 10 NV-Casino backlog rows untouched (blocked, enriched). Board: content-queue vk-0376 drafted; research +Неймар used +2 candidates; dashboard rebuilt (buffer 204/10). FEED: no NEW approved article (vk-0376 drafted) → index.json timestamp-only refresh, nothing new exposed, no forbidden bio. Autopilot ends cleanly; human owns Step-6 review/approval/merge. NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: (1) top up Gemini/AI Studio prepayment credits (HTTP 402 blocks Step-7 text + Step-8 image reviews every run); (2) consider promoting Левски София/Пеле/Суарес (+ reserved Арсенал) into the human backlog to sustain writable intake.",
+  "state": "running",
+  "run_started_utc": "2026-12-31T07:14:25Z",
+  "run_finished_utc": null,
+  "articles_written": null,
+  "prs_opened": [],
+  "run_url": "https://claude.ai/code/session_01AwuYFTfqfvjwKRKC7gEABv",
+  "note": "daily run 2026-12-31 — throttled MAX_PER_RUN=1; reconcile clean (0 in-progress/HANDOFF/CLAIMED); monthly SEO review not due (marker 2026-12 == current month)",
   "progress": {
-    "phase": "done",
-    "article_index": 1,
-    "article_total": 1,
-    "article_slug": "2026-12-30-neymar-kariera-rekordi-stil",
-    "stages": [
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Humaniser",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Images",
-      "Verification",
-      "PR"
-    ],
+    "phase": "selecting",
+    "article_index": null,
+    "article_total": null,
+    "article_slug": null,
+    "stages": ["Synthesis","Outline","Author","Humaniser","SEO","Brand Gate","Light re-check","Images","Verification","PR"],
     "stage_index": null,
     "stage": null
   }
