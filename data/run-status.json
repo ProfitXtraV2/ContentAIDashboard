@@ -5,12 +5,12 @@
   "articles_written": null,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFSn6RQe6LKYFpYYfa7",
-  "note": "daily run 2027-01-01 — throttled MAX_PER_RUN=1. Reconcile CLEAN (0 in-progress/HANDOFF/CLAIMED). Monthly SEO review DUE (marker 2026-12 != 2027-01) — running before topic selection.",
+  "note": "daily run 2027-01-01 — throttled MAX_PER_RUN=1. Reconcile CLEAN. Monthly SEO review DONE (FULL pass, marker 2027-01; DR 7 flat, org_kw 3->4, 0 pillars graduated to new write, 0 new gaps, bank stays 5). Writing vk-0378 Дейвид Бекъм (research-bank top, opp 100 Strong, 2200/kd0).",
   "progress": {
-    "phase": "reconcile",
-    "article_index": null,
-    "article_total": null,
-    "article_slug": null,
+    "phase": "writing",
+    "article_index": 1,
+    "article_total": 1,
+    "article_slug": "2027-01-01-david-bekam-kariera-rekordi-trofei",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
