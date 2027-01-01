@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2027-01-01T07:14:35Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2027-01-01T07:45:00Z",
+  "articles_written": 1,
+  "prs_opened": [
+    488
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFSn6RQe6LKYFpYYfa7",
-  "note": "daily run 2027-01-01 — throttled MAX_PER_RUN=1. Reconcile CLEAN. Monthly SEO review DONE (FULL pass, marker 2027-01; DR 7 flat, org_kw 3->4, 0 pillars graduated to new write, 0 new gaps, bank stays 5). Writing vk-0378 Дейвид Бекъм (research-bank top, opp 100 Strong, 2200/kd0).",
+  "note": "daily run 2027-01-01 — throttled MAX_PER_RUN=1. Reconcile CLEAN (0 in-progress/HANDOFF/CLAIMED). MONTHLY SEO REVIEW DONE (FULL pass, marker 2026-12 -> 2027-01; ~3.3k Ahrefs units; workspace ~65k / api-key ~27.7k remaining at start, reset 01-15): DR 7 FLAT (+1 over DR-6 cap baseline), org_kw 3->4 (+1, first uptick since the slide), traffic 5 flat — faint stabilisation; cap HELD at 40; 2 deferred Pillars dropped under cap (hacksaw gaming kd74->35, wanted dead or a wild kd58->30) but BOTH already covered (vk-0067, vk-0075) -> 0 new candidates; 0 new competitor-gap (3rd straight, gap closed under guides-only); 0 discovery (казино-стратегия 0-vol/Russian); 8 new TOXIC refdomains -> disavow MANUAL ACTIONS in docs/seo/monthly-review-2027-01.md; site ranks for 4 kw (40 super hot pos10 = first strategic target surfacing). WROTE 1 NEW guide vk-0378 „Дейвид Бекъм — кариера, рекорди, трофеи и стил на игра\" (PR #488): research-bank TOP candidate (Opportunity 100 Strong, winnable; 3-way tie at 100 broken by volume 2200 > Зидан/Суарес 1200). Ahrefs ONLINE, re-verified „дейвид бекъм\" 2200/kd0 informational trend UP (+200%); fold-in „бекъм\" 800/kd0. Evergreen world-star player profile, guides-only (0 operator/НАП/affiliate). Dedup CLEAN vs queue (0 бекъм/beckham)+backlog+241-URL live sitemap. Facts EN Wikipedia „David Beckham\" + FIFA/ESPN (1998 червен картон vs Аржентина) + ESPN/ABC/Olympics (рицарско звание 2025, Windsor 04.11.2025): роден 02.05.1975; Ман Юнайтед №7 265/62, 6 титли, требъл+ШЛ 1999, гол от центъра vs Уимбълдън 1996; Реал Мадрид №23 Ла Лига 2006/07; LA Galaxy 2 купи MLS 2011/2012; ПСЖ 2013 титла; шампион в 4 държави; Англия 115/17, капитан, СП 1998/2002/2006, свободен удар vs Гърция 2001, дузпа vs Аржентина 2002; 2-ри Златна топка 1999, 2-ри ФИФА световен 1999+2001; Интер Маями президент/съсобственик (Меси 2023), OBE 2003. Gate PASS 95/100 0-crit. Gemini Step-7 TEXT=HTTP 402 (prepayment credits depleted, recurring 2026-11-10..) → skipped per daily-run; keep-best=initial 05b; gemini=skipped. Step-8 img:1 (инфографика david-bekam-kariera-v-chisla.svg, 10 числа 1:1 от 05b, Chromium render clean; AI hero skipped HTTP 402 → инфографиката сама; Gemini image review skipped HTTP 402 → ръчен integrity PASS, 0 лога/лица/измислени числа/глорифициране). ~1150 думи, 0 surviving flags, 8 internal links (0 affiliate, 0 оператори) + otgovorna-igra footer. KEYWORD RESEARCH: Бекъм row → used; bank now 4 candidates (Левски София 6100/kd31, Реал Мадрид 50000/kd3, Зинедин Зидан 1200/kd0, Луис Суарес 1200/kd1); no new discovery this fire (monthly pass did it today, 0 new; quality-over-quota, library mature). 10 NV-Casino backlog rows untouched (blocked operator/НАП geo-block, guides-only, already enriched). Board: content-queue vk-0378 drafted; research +Бекъм used; seo-review marker 2027-01; dashboard rebuilt (buffer 206/10). FEED: no NEW approved article (vk-0378 drafted) → index.json timestamp-only refresh, nothing new exposed. Autopilot ends cleanly; human owns Step-6 review/approval/merge. NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: (1) top up Gemini/AI Studio prepayment credits (HTTP 402 blocks Step-7 text + Step-8 image reviews every run since 2026-11-10); (2) append the 8 flagged toxic refdomains to disavow.txt + re-upload to GSC (see monthly-review-2027-01.md MANUAL ACTIONS); (3) consider promoting Реал Мадрид/Левски София/Зидан/Суарес into the human backlog to sustain writable intake.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2027-01-01-david-bekam-kariera-rekordi-trofei",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 0,
-    "stage": "Synthesis"
+    "stage_index": null,
+    "stage": null
   }
 }
