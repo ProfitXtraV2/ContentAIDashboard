@@ -1,30 +1,16 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2027-01-01T06:14:00Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2027-01-01T07:12:20Z",
+  "articles_written": 1,
+  "prs_opened": [
+    487
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFWMvUhkiU3xayhNEce",
-  "note": "daily run 2027-01-01",
+  "note": "daily run 2027-01-01 — article day (newest draft 2026-12-30). Remarks addressed: 0 (none open). No in-progress row at start. Seeds researched with Ahrefs bg: сухота в устата (candidate 450/0; лек при 500/0, нощем 350/0, на нервна почва 250/0, причини 90/0 folded in) + кариес при деца (candidate 30/KD not returned, 4 zero-volume variants). 315 units spent (matching-terms 15 rows); workspace usage 134,213 → 134,528. Topic: backlog row 13 афти в устата (1,500/KD 0, lowest open priority) → ed-0022 drafted, PR #487. Brand Gate 93/100 PASS WITH FIXES; 1,465 words, 8 FAQ, 14 sources (all 200), 23 clinical items, 1 SVG. Gemini check skipped (API HTTP 402, credits depleted). WebPortals main 89059b2 → c58b4978 (breketi-ili-alajneri publish only; no rule change). Drafts waiting for doctor review: 9.",
   "progress": {
-    "phase": "writing",
-    "article_slug": "afti-v-ustata",
-    "stages": [
-      "Research",
-      "Brief",
-      "Synthesis",
-      "Outline",
-      "Author",
-      "Professional edit",
-      "SEO",
-      "Brand Gate",
-      "Light re-check",
-      "Infographics",
-      "Verification",
-      "Gemini",
-      "PR"
-    ],
-    "stage_index": 12,
-    "stage": "PR"
+    "phase": "done",
+    "stage": null,
+    "stage_index": null
   }
 }

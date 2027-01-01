@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-31T06:15:04Z",
+  "generated_utc": "2027-01-01T07:12:20Z",
   "buffer": {
-    "count": 8,
+    "count": 9,
     "target": 3,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 8,
+    "drafted": 9,
     "approved": 0,
     "posted": 13,
     "failed": 0
@@ -557,6 +557,29 @@
       },
       "verify_flags": null,
       "verify_samples": []
+    },
+    {
+      "id": "ed-0022",
+      "status": "drafted",
+      "type": "blog-article",
+      "query": "/saveti/afti-v-ustata/",
+      "keywords_or_terms": "афти в устата, афти, ранички в устата",
+      "volume": "1500",
+      "kd": "0",
+      "source": "backlog",
+      "drafted_date": "2027-01-01",
+      "posted_date": "",
+      "folder": "2027-01-01-afti-v-ustata",
+      "pr": "#487",
+      "gemini": "skipped",
+      "notes": "Backlog priority 13 (owner request 2026-12-11, high-volume topics). Scheduled daily run 2027-01-01. Brand Gate 93/100 (PASS WITH FIXES, 91 before fixes); Gemini check skipped (API HTTP 402, credits depleted); 1,465 words, 8 FAQ, 14 sources, 23 clinical items, 1 SVG. AI draft, not medically reviewed; no review stamp and no prices (routine rule, see PR); open: two vs three weeks healing threshold [CONFLICT], difficulty swallowing → 112, herpes cross-link needs conversion-links row; waits for doctor review.",
+      "opportunity": {
+        "score": 100,
+        "band": "Strong",
+        "winnable": true
+      },
+      "verify_flags": null,
+      "verify_samples": []
     }
   ],
   "backlog": [
@@ -786,8 +809,8 @@
       "intent": "informational",
       "checked": "ahrefs",
       "ahrefs_note": "Ahrefs bg 2026-12-11: афти в устата 1,500 KD 0 (TP 1,600); афти 800 KD 0 (TP 1,900); стоматит 500 KD 0.",
-      "status": "open",
-      "notes": "group: none. Owner request 2026-12-11 (high-volume topics). Guide: what mouth ulcers are, how long they last, what eases them, when an ulcer that does not heal in about 3 weeks must be examined. No medicine names or doses. Related: /profilaktichni-pregledi/.",
+      "status": "written",
+      "notes": "drafted 2027-01-01, PR #487, awaiting doctor review. group: none. Owner request 2026-12-11 (high-volume topics). Guide: what mouth ulcers are, how long they last, what eases them, when an ulcer that does not heal in about 3 weeks must be examined. No medicine names or doses. Related: /profilaktichni-pregledi/.",
       "opportunity": {
         "score": 100,
         "band": "Strong",
@@ -1270,7 +1293,7 @@
       "trend": "",
       "checked": "ahrefs",
       "suggestion": "Strong KD 0 symptoms cluster (1,500; fold-in: афти в устата лечение 500/0, упорити афти в устата 200/0, афти в устата причини 150/0, снимки на афти в устата 300/KD not returned → describe appearance, no photos). Distinct from ed-0016 /saveti/herpes-na-ustata/ (that article names aphthae only as a differential; cross-link both ways). Not a keyword-map main term; related pages /profilaktichni-pregledi/, /diagnostika-i-lechenie-na-gingivit-i-parodontit/. Write as recognise / when it heals / when to see a dentist or doctor (ulcer > 2–3 weeks); no medication or dose advice. Not folded in: ефикасно лекарство за афти в устата 600/0, лекарство за афти в устата 250/0 (medication advice); бабини рецепти за афти в устата 1,200/0, канела при афти в устата 400/0 (home remedies: at most a sourced caution, never a recommendation).",
-      "status": "candidate",
+      "status": "used",
       "date_researched": "2026-12-21",
       "opportunity": {
         "score": 100,
@@ -1545,6 +1568,38 @@
         "band": "Good",
         "winnable": true
       }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/suhota-v-ustata/",
+      "researched_keywords": "сухота в устата, лек при сухота в устата, сухота в устата нощем, сухота в устата на нервна почва, сухота в устата причини",
+      "volume": "450",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 symptoms cluster (сухота в устата 450/0; fold-in: лек при сухота в устата 500/0, сухота в устата нощем 350/0, сухота в устата на нервна почва 250/0, сухота в устата причини 90/0, сухота и горчив вкус в устата 200/0 → cross-link backlog row 27 горчив вкус). Guide: causes, why saliva matters for teeth (caries risk), everyday measures, when to see the dentist and when the GP. Not targeted: често уриниране и сухота в устата 300/0 and щитовидна жлеза и сухота в устата 200/KD not returned (non-dental illness: mention only as „обсъдете с личния лекар“), лекарства против сухота в устата 200/0 (medication advice), сухота в устата бг мама 150 (navigational). Related: /profilaktichni-pregledi/.",
+      "status": "candidate",
+      "date_researched": "2027-01-01",
+      "opportunity": {
+        "score": 62,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/karies-pri-deca/",
+      "researched_keywords": "кариес при деца, кариес при малки деца, лечение на кариес при малки деца, профилактика на кариес при деца, хранителна профилактика на зъбния кариес при деца",
+      "volume": "30",
+      "kd": "",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Small children's-teeth cluster (кариес при деца 30, KD not returned; 4 zero-volume variants folded in). Not selectable until KD is measured; near ed-0002 /saveti/kak-zapochva-kariesat/ and /saveti/parvo-poseshtenie-na-deteto-pri-zabolekar/, so better as a fold-in to those than a new article.",
+      "status": "candidate",
+      "date_researched": "2027-01-01",
+      "opportunity": null
     }
   ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",
