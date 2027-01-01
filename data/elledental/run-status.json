@@ -6,5 +6,25 @@
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFWMvUhkiU3xayhNEce",
   "note": "daily run 2027-01-01",
-  "progress": {"phase": "research", "stage": null, "stage_index": null}
+  "progress": {
+    "phase": "writing",
+    "article_slug": "afti-v-ustata",
+    "stages": [
+      "Research",
+      "Brief",
+      "Synthesis",
+      "Outline",
+      "Author",
+      "Professional edit",
+      "SEO",
+      "Brand Gate",
+      "Light re-check",
+      "Infographics",
+      "Verification",
+      "Gemini",
+      "PR"
+    ],
+    "stage_index": 1,
+    "stage": "Brief"
+  }
 }
