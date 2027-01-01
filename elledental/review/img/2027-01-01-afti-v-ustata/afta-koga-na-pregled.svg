@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1440" viewBox="0 0 1200 1440" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title id="t">Афта: кога е обичайно и кога на преглед</title>
+  <desc id="d">Малка афта: грижа у дома, обикновено заздравява за около седмица до две. Запишете час: раничката не е заздравяла до две седмици, чести или големи афти. Веднага 112: подуване на бузата, лицето или гърлото, затруднено дишане или преглъщане, висока температура.</desc>
+  <defs>
+    <clipPath id="c0"><rect x="48" y="236" width="1104" height="326" rx="24"/></clipPath>
+    <clipPath id="c1"><rect x="48" y="602" width="1104" height="326" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="48" y="968" width="1104" height="388" rx="24"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="1440" fill="#FFFFFF"/>
+  <text x="600" y="92" font-size="52" font-weight="700" text-anchor="middle" fill="#363738">Афта: кога е обичайно</text>
+  <text x="600" y="156" font-size="52" font-weight="700" text-anchor="middle" fill="#363738">и кога на преглед</text>
+  <line x1="540" y1="196" x2="660" y2="196" stroke="#986E00" stroke-width="6" stroke-linecap="round"/>
+  <rect x="48" y="236" width="1104" height="326" rx="24" fill="#F7F2E9" stroke="#E4D9C3" stroke-width="3"/>
+  <rect x="48" y="236" width="16" height="326" fill="#986E00" clip-path="url(#c0)"/>
+  <text x="104" y="308" font-size="48" font-weight="700" fill="#986E00">Малка афта</text>
+  <circle cx="116" cy="360" r="7" fill="#986E00"/>
+  <text x="140" y="373" font-size="40" fill="#363738">Грижа у дома</text>
+  <circle cx="116" cy="422" r="7" fill="#986E00"/>
+  <text x="140" y="435" font-size="40" fill="#363738">Обикновено заздравява</text>
+  <text x="140" y="489" font-size="40" fill="#363738">за около седмица до две</text>
+  <rect x="48" y="602" width="1104" height="326" rx="24" fill="#FFFFFF" stroke="#363738" stroke-width="3"/>
+  <rect x="48" y="602" width="16" height="326" fill="#363738" clip-path="url(#c1)"/>
+  <text x="104" y="674" font-size="48" font-weight="700" fill="#363738">Запишете час</text>
+  <circle cx="116" cy="726" r="7" fill="#363738"/>
+  <text x="140" y="739" font-size="40" fill="#363738">Не е заздравяла до две седмици</text>
+  <circle cx="116" cy="788" r="7" fill="#363738"/>
+  <text x="140" y="801" font-size="40" fill="#363738">Чести афти</text>
+  <circle cx="116" cy="850" r="7" fill="#363738"/>
+  <text x="140" y="863" font-size="40" fill="#363738">Големи афти</text>
+  <rect x="48" y="968" width="1104" height="388" rx="24" fill="#FBEDEC" stroke="#A3302B" stroke-width="3"/>
+  <rect x="48" y="968" width="16" height="388" fill="#A3302B" clip-path="url(#c2)"/>
+  <text x="104" y="1040" font-size="48" font-weight="700" fill="#A3302B">Веднага 112</text>
+  <circle cx="116" cy="1092" r="7" fill="#A3302B"/>
+  <text x="140" y="1105" font-size="40" fill="#363738">Подуване на бузата, лицето или гърлото</text>
+  <circle cx="116" cy="1154" r="7" fill="#A3302B"/>
+  <text x="140" y="1167" font-size="40" fill="#363738">Затруднено дишане</text>
+  <text x="140" y="1221" font-size="40" fill="#363738">или преглъщане</text>
+  <circle cx="116" cy="1270" r="7" fill="#A3302B"/>
+  <text x="140" y="1283" font-size="40" fill="#363738">Висока температура</text>
+</svg>
