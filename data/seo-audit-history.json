@@ -427,5 +427,149 @@
         }
       ]
     }
+  },
+  {
+    "month": "2027-01",
+    "date": "2027-01-01",
+    "authority": {
+      "dr": 7.0,
+      "organic_keywords": 4,
+      "organic_traffic": 5,
+      "refdomains": 100
+    },
+    "search": {
+      "impressions_90d": 19651,
+      "clicks_90d": 452,
+      "avg_position": 18.6,
+      "pages_indexed": 215,
+      "striking_distance": 30,
+      "impressions_28d": 7353,
+      "clicks_28d": 150
+    },
+    "cwv": {
+      "mobile_score": 78,
+      "mobile_lcp_s": 0.9,
+      "desktop_score": 77,
+      "desktop_cls": 0.436
+    },
+    "indexation": {
+      "sitemap_urls": 241,
+      "pages_with_impressions": 215
+    },
+    "top_queries": [
+      {
+        "q": "лицензирани онлайн казина в българия",
+        "imp": 701,
+        "pos": 11.0
+      },
+      {
+        "q": "kazina",
+        "imp": 488,
+        "pos": 14.4
+      },
+      {
+        "q": "завъртания",
+        "imp": 103,
+        "pos": 21.4
+      },
+      {
+        "q": "kazinna",
+        "imp": 59,
+        "pos": 7.8
+      },
+      {
+        "q": "безплатни завъртания",
+        "imp": 70,
+        "pos": 20.9
+      },
+      {
+        "q": "всички казина",
+        "imp": 52,
+        "pos": 12.5
+      },
+      {
+        "q": "каззина",
+        "imp": 140,
+        "pos": 6.8
+      },
+      {
+        "q": "тото комбинации 6 от 49 цени",
+        "imp": 149,
+        "pos": 10.9
+      },
+      {
+        "q": "шанс за печалба от тото джокер",
+        "imp": 21,
+        "pos": 8.3
+      },
+      {
+        "q": "сезам верификация",
+        "imp": 3,
+        "pos": 41.3
+      }
+    ],
+    "tracking_score": 59,
+    "score_formula": "rankings45% (pos-based) + authority30% (DR·8) + indexation15% + CWV10% (lab, noisy)",
+    "ga4": {
+      "period": "2026-12",
+      "sessions": 475,
+      "users": 394,
+      "engagement_rate": 67.6,
+      "organic_sessions": 263,
+      "ai_sessions": 72,
+      "direct_sessions": 100,
+      "channels": {
+        "Organic Search": 263,
+        "Direct": 100,
+        "AI Assistant": 72,
+        "Organic Video": 32,
+        "Organic Social": 4,
+        "Referral": 4
+      },
+      "affiliate_clicks": 131,
+      "ruletka_starts": 13,
+      "top_organic_landing": [
+        {
+          "page": "/",
+          "sessions": 113
+        },
+        {
+          "page": "/bonusi/bez-depozit",
+          "sessions": 48
+        },
+        {
+          "page": "/blog/toto-dzhoker",
+          "sessions": 13
+        },
+        {
+          "page": "/blog/toto-sistemi-kombinacii",
+          "sessions": 13
+        },
+        {
+          "page": "/blog/tabla-pravila",
+          "sessions": 5
+        },
+        {
+          "page": "/blog/vtori-toto-shans",
+          "sessions": 5
+        },
+        {
+          "page": "/zhalbi",
+          "sessions": 5
+        },
+        {
+          "page": "(not set)",
+          "sessions": 4
+        },
+        {
+          "page": "/blog/belot-pravila",
+          "sessions": 4
+        },
+        {
+          "page": "/blog/proverka-licenz-kazino",
+          "sessions": 4
+        }
+      ]
+    }
   }
 ]
