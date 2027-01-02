@@ -1,13 +1,13 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2027-01-02T06:14:01Z",
-  "run_finished_utc": null,
-  "articles_written": null,
+  "run_finished_utc": "2027-01-02T06:15:11Z",
+  "articles_written": 0,
   "prs_opened": [],
   "run_url": "https://claude.ai/code/session_01AwuYFS3oi1cR4Q2WRZ7Fm6",
-  "note": "daily run 2027-01-02 — off day (newest draft 2027-01-01): remarks + keyword research only",
+  "note": "daily run 2027-01-02 — off day: next article 2027-01-03 (newest draft 2027-01-01). Remarks addressed: 0 (none open). No in-progress row at start. Seeds researched with Ahrefs bg: след вадене на зъб (candidate инструкции след вадене на зъб 150/0; инфекция … симптоми 700/0 folded in; overlap with the dry-socket draft flagged) + избелваща паста за зъби (candidate 600/0; 5 variants folded in; overlap with ed-0021 flagged). 420 units spent (matching-terms 20 rows); workspace usage 138,307 → 138,727. No topic selected (off day). Gemini not run (no article). WebPortals main 6ddf102: no ELLE publisher change since c58b4978. Drafts waiting for doctor review: 9.",
   "progress": {
-    "phase": "research",
+    "phase": "done",
     "stage": null,
     "stage_index": null
   }

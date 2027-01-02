@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T07:12:20Z",
+  "generated_utc": "2027-01-02T06:15:02Z",
   "buffer": {
     "count": 9,
     "target": 3,
@@ -11,7 +11,9 @@
     "drafted": 9,
     "approved": 0,
     "posted": 13,
-    "failed": 0
+    "failed": 0,
+    "rewrite": 0,
+    "dropped": 0
   },
   "rows": [
     {
@@ -1600,6 +1602,42 @@
       "status": "candidate",
       "date_researched": "2027-01-01",
       "opportunity": null
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/sled-vadene-na-zab-instrukcii/",
+      "researched_keywords": "инструкции след вадене на зъб, след вадене на зъб, инфекция след вадене на зъб симптоми, побелял венец след вадене на зъб, кръвен съсирек след вадене на зъб",
+      "volume": "150",
+      "kd": "0",
+      "intent": "informational (judged; matching-terms returns no intent)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "KD 0 aftercare cluster: инструкции след вадене на зъб 150/0 (fold-in: след вадене на зъб 150/0, инфекция след вадене на зъб симптоми 700/0, побелял венец след вадене на зъб 100/0, кръвен съсирек след вадене на зъб 100/KD not returned). OVERLAP CHECK before selecting: the draft /saveti/suha-alveola-sled-vadene-na-zab/ (dry socket) and the aftercare section of /precizni-intervencii-s-minimalen-diskomfort/ (keyword-map main term „вадене на зъб“); the article must be a first-days care guide that links both, never target „вадене на зъб“. Not added: антибиотик след вадене на зъб (medication), смърт след вадене на зъб (sensational/unsafe), болка … бг мама and пушене … мнения (navigational/forum), жабурене със смрадлика 200/0 (home remedy; may be mentioned only as a sourced caution). Related: /precizni-intervencii-s-minimalen-diskomfort/, /saveti/suha-alveola-sled-vadene-na-zab/.",
+      "status": "candidate",
+      "date_researched": "2027-01-02",
+      "opportunity": {
+        "score": 48,
+        "band": "Good",
+        "winnable": true
+      }
+    },
+    {
+      "type": "blog-article",
+      "query": "/saveti/izbelvashta-pasta-za-zabi/",
+      "researched_keywords": "избелваща паста за зъби, най добрата избелваща паста за зъби, паста за зъби избелваща, професионална избелваща паста за зъби, силно избелваща паста за зъби",
+      "volume": "600",
+      "kd": "0",
+      "intent": "informational / commercial investigation (judged)",
+      "trend": "",
+      "checked": "ahrefs",
+      "suggestion": "Strong KD 0 cluster (600; fold-in: най добрата избелваща паста за зъби 150/0, паста за зъби избелваща 100/KD not returned, професионална избелваща паста за зъби 90/0, силно избелваща паста за зъби 50/KD not returned, избелваща паста за зъби лилава 30/KD not returned). Guide: what whitening paste can and cannot do (surface stains vs natural colour), abrasivity, sensitivity, when clinical whitening is the answer; no product recommendations. OVERLAP CHECK before selecting: draft ed-0021 /saveti/pasta-za-zabi-kak-da-izberete/ (PR #484) already has a whitening-paste FAQ and paragraph; a dedicated article must go deeper and link it, else fold in. Not added: мнения (reviews), marvis / тианде (brands). Related: /izbelvane-na-zabi/ (main term „избелване на зъби“ not targeted), /profilaktika-i-obuchenie/.",
+      "status": "candidate",
+      "date_researched": "2027-01-02",
+      "opportunity": {
+        "score": 70,
+        "band": "Strong",
+        "winnable": true
+      }
     }
   ],
   "articles_base_url": "https://github.com/ProfitXtraV2/AIContent/tree/main/ElleDental/articles/",
