@@ -2556,10 +2556,10 @@
 "trend": "down"
 },
 "bg|бакара": {
-"fetched": "2026-11-16",
+"fetched": "2027-01-02",
 "row": {
 "cpc": 3,
-"difficulty": 3,
+"difficulty": 0,
 "intents": {
 "branded": false,
 "commercial": false,
@@ -2571,7 +2571,7 @@
 "keyword": "бакара",
 "volume": 350
 },
-"trend": "down"
+"trend": "flat"
 },
 "bg|бакара правила": {
 "fetched": "2026-10-31",
@@ -2697,6 +2697,24 @@
 "volume": 0
 }
 },
+"bg|бинго": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": 40,
+"difficulty": 0,
+"intents": {
+"branded": false,
+"commercial": true,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": true
+},
+"keyword": "бинго",
+"volume": 300
+},
+"trend": "up"
+},
 "bg|бинго онлайн правила": {
 "fetched": "2026-11-27",
 "row": {}
@@ -2723,11 +2741,15 @@
 "fetched": "2026-10-27",
 "row": {}
 },
+"bg|блекджек основна стратегия": {
+"fetched": "2027-01-02",
+"row": {}
+},
 "bg|блекджек правила": {
-"fetched": "2026-10-24",
+"fetched": "2027-01-02",
 "row": {
 "cpc": 3,
-"difficulty": 32,
+"difficulty": 5,
 "intents": {
 "branded": false,
 "commercial": false,
@@ -2762,6 +2784,24 @@
 "bg|блекджек суич": {
 "fetched": "2026-10-27",
 "row": {}
+},
+"bg|блокиране на хазартни сайтове": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": null,
+"difficulty": null,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "блокиране на хазартни сайтове",
+"volume": 20
+},
+"trend": "down"
 },
 "bg|бонус бай слот": {
 "fetched": "2026-10-30",
@@ -2900,6 +2940,24 @@
 "keyword": "видео покер правила",
 "volume": 0
 }
+},
+"bg|видове залози": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": null,
+"difficulty": null,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "видове залози",
+"volume": 10
+},
+"trend": "down"
 },
 "bg|виртуални спортове": {
 "fetched": "2026-10-11",
@@ -3250,6 +3308,10 @@
 "volume": 0
 }
 },
+"bg|забрана на хазартната реклама": {
+"fetched": "2027-01-02",
+"row": {}
+},
 "bg|игрално казино": {
 "fetched": "2026-10-18",
 "row": {}
@@ -3399,6 +3461,10 @@
 "volume": 300
 },
 "trend": "flat"
+},
+"bg|казино не изплаща печалба": {
+"fetched": "2027-01-02",
+"row": {}
 },
 "bg|казино приложение": {
 "fetched": "2026-10-26",
@@ -4218,6 +4284,22 @@
 },
 "trend": "down"
 },
+"bg|незаконно онлайн казино": {
+"fetched": "2027-01-02",
+"row": {}
+},
+"bg|нелицензиран хазартен сайт": {
+"fetched": "2027-01-02",
+"row": {}
+},
+"bg|нелицензирано казино": {
+"fetched": "2027-01-02",
+"row": {}
+},
+"bg|нелицензирано казино не изплаща": {
+"fetched": "2027-01-02",
+"row": {}
+},
 "bg|нетент": {
 "fetched": "2026-11-26",
 "row": {
@@ -4311,6 +4393,16 @@
 "bg|плинко как се играе": {
 "fetched": "2026-11-26",
 "row": {}
+},
+"bg|покер вероятности": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": null,
+"difficulty": null,
+"intents": {},
+"keyword": "покер вероятности",
+"volume": 0
+}
 },
 "bg|покер за начинаещи": {
 "fetched": "2026-10-19",
@@ -4579,6 +4671,42 @@
 },
 "trend": "flat"
 },
+"bg|рулетка": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": 5,
+"difficulty": 3,
+"intents": {
+"branded": false,
+"commercial": true,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "рулетка",
+"volume": 900
+},
+"trend": "flat"
+},
+"bg|рулетка правила": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": 60,
+"difficulty": 12,
+"intents": {
+"branded": false,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "рулетка правила",
+"volume": 150
+},
+"trend": "down"
+},
 "bg|рулетка стратегия": {
 "fetched": "2026-10-24",
 "row": {
@@ -4648,6 +4776,24 @@
 },
 "keyword": "серия а",
 "volume": 15000
+},
+"trend": "down"
+},
+"bg|сигнал до нап": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": null,
+"difficulty": null,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": true
+},
+"keyword": "сигнал до нап",
+"volume": 70
 },
 "trend": "down"
 },
@@ -4856,6 +5002,23 @@
 "bg|хоулд енд уин": {
 "fetched": "2026-10-27",
 "row": {}
+},
+"bg|черен списък нап": {
+"fetched": "2027-01-02",
+"row": {
+"cpc": null,
+"difficulty": null,
+"intents": {
+"branded": true,
+"commercial": false,
+"informational": true,
+"local": false,
+"navigational": false,
+"transactional": false
+},
+"keyword": "черен списък нап",
+"volume": 0
+}
 },
 "bg|шампионска лига": {
 "fetched": "2026-12-12",

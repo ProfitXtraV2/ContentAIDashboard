@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2027-01-01T23:06:42Z",
+  "generated_utc": "2027-01-02T07:38:41Z",
   "buffer": {
-    "count": 60,
+    "count": 61,
     "target": 10,
     "deficit": 0,
     "ok": true
   },
   "counts": {
     "in-progress": 0,
-    "drafted": 60,
+    "drafted": 61,
     "approved": 0,
     "posted": 174,
     "failed": 0,
@@ -7877,6 +7877,28 @@
       },
       "verify_flags": 0,
       "verify_samples": []
+    },
+    {
+      "id": "vk-0379",
+      "status": "drafted",
+      "type": "guide",
+      "query": "Нелицензиран хазартен сайт не изплаща печалба: какви са възможностите на играча",
+      "keywords_or_terms": "нелицензирано казино не изплаща, казино не изплаща печалба, сигнал до НАП, нелицензиран хазартен сайт",
+      "volume": "70",
+      "kd": "",
+      "source": "backlog",
+      "drafted_date": "2027-01-02",
+      "posted_date": "",
+      "folder": "2027-01-02-nelicenziran-hazarten-sait-ne-izplashta",
+      "pr": "#490",
+      "gemini": "skipped",
+      "notes": "topic: zakon-i-regulacii; backlog P6 (rescoped from NV Casino payout queries, ЗХ чл.10); consumer-protection guide, NO operator names — what a licence protects, why disputes with an unlicensed site rarely succeed, сигнал до НАП (НАП спира достъпа, чл.17 ал.6/чл.97а ал.4 ЗХ, 01.08.2026, 24ч), chargeback само при дефект (60–120 дни); DISTINCT from vk-0232 (chargeback) + vk-0265 (ЗХ overview). Ahrefs 2027-01-02: „сигнал до нап\" 70/kd— transactional trend down; primary pain-point phrases no-measurable-vol (consumer-help intent; written per backlog commitment). Gate PASS 93/100 0-crit (stage-5 + final 05b); Gemini Step-7 HTTP 402→skipped, keep-best=initial; img:1 (инфографика nelicenziran-sait-opcii-na-igracha.svg, всички числа 1:1 от 05b, Chromium render clean; AI hero 402→skip; Gemini image review 402→manual integrity PASS). 2 surviving [VERIFY] (НАП signal channel; list section name — nra.bg geo-block). ~950 думи, 3 internal links (0 affiliate/operator). dedup queue CLEAN (live sitemap password-gated 403 this run)",
+      "opportunity": null,
+      "verify_flags": 2,
+      "verify_samples": [
+        "[VERIFY: точният канал за сигнал и разпоредбата, която го урежда]",
+        "[VERIFY: точното наименование на рубриката на сайта на НАП]"
+      ]
     }
   ],
   "backlog": [
@@ -10015,13 +10037,13 @@
       "type": "guide",
       "query": "Нелицензиран хазартен сайт не изплаща печалба: какви са възможностите на играча",
       "keywords_or_terms": "нелицензирано казино не изплаща, казино не изплаща печалба, сигнал до НАП, нелицензиран хазартен сайт",
-      "volume": "",
+      "volume": "70",
       "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "",
-      "status": "open",
-      "notes": "rescoped from: NV Casino изплаща ли? / NV Casino не ми изплаща печалбата (2027-01-01, ЗХ чл. 10). Consumer-protection angle, NO operator names: what a licence protects, why disputes with an unlicensed site rarely succeed, сигнал до НАП (единен онлайн формуляр, чл. 10, ал. 11), chargeback limits (link vk-0232 if published). Dedup vs vk-0232/vk-0265 at selection. topic: zakon-i-regulacii",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "„сигнал до нап\" 70/kd— transactional, trend down (Ahrefs bg 2027-01-02); primary pain-point phrases (не изплаща / нелицензиран сайт) без измерим обем — consumer-help интент, пишем по ангажимента от backlog, не за трафик",
+      "status": "written",
+      "notes": "rescoped from: NV Casino изплаща ли? / NV Casino не ми изплаща печалбата (2027-01-01, ЗХ чл. 10). Consumer-protection angle, NO operator names: what a licence protects, why disputes with an unlicensed site rarely succeed, сигнал до НАП, chargeback limits. Dedup vs vk-0232/vk-0265 at selection. topic: zakon-i-regulacii · WRITTEN 2027-01-02 → vk-0379, PR #490 (gate PASS, Gemini 402→skipped, img:1 infographic; 2 [VERIFY] НАП signal channel + list section kept; linked /zakonno-li-e/ /zhalbi/ /otgovorna-igra/; NOT vk-0232/vk-0265 — distinct pillar)",
       "opportunity": null
     },
     {
@@ -10031,9 +10053,9 @@
       "keywords_or_terms": "нелицензирано казино, как да проверя лиценз, незаконно онлайн казино, регистър на НАП лицензи",
       "volume": "",
       "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "„нелицензирано казино“ без измерим обем (Ahrefs bg 2027-01-02); consumer/how-to интент; пробвай дълга опашка „как да проверя лиценз“ / „регистър на НАП лицензи“; web-проверка предстои",
       "status": "open",
       "notes": "rescoped from: NV Casino измама ли е? / мнения и отзиви / Казина като NV Casino (2027-01-01, ЗХ чл. 10). Checklist-style guide on checking the НАП register and warning signs, NO operator names, no list of „safe“ operators. Dedup vs vk-0265/vk-0063 at selection. topic: zakon-i-regulacii",
       "opportunity": null
@@ -10043,11 +10065,11 @@
       "type": "news",
       "query": "Черният списък на НАП: как се блокират нелицензирани хазартни сайтове",
       "keywords_or_terms": "блокиране на хазартни сайтове, черен списък НАП, нелицензирани сайтове, блокиране на плащания",
-      "volume": "",
+      "volume": "20",
       "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "„черен списък нап“ 0; „блокиране на хазартни сайтове“ 20/kd— informational, down (Ahrefs bg 2027-01-02); обемът е на variant-а",
       "status": "open",
       "notes": "rescoped from: Защо NV Casino не работи (2027-01-01, ЗХ чл. 10). Law/news: the register of blocked sites, ЗХ чл. 10з (payment blocking, in force 01.08.2026), what it means for users. NEVER name or link mirror domains or operators. topic: zakon-i-regulacii",
       "opportunity": null
@@ -10059,9 +10081,9 @@
       "keywords_or_terms": "забрана на хазартната реклама, закон за хазарта 2027, реклама на хазарт, чл. 10 закон за хазарта",
       "volume": "",
       "kd": "",
-      "intent": "",
-      "checked": "none",
-      "ahrefs_note": "",
+      "intent": "informational",
+      "checked": "ahrefs",
+      "ahrefs_note": "„забрана на хазартната реклама“ без измерим обем (Ahrefs bg 2027-01-02); news-значимост, не трафик; web-проверка предстои",
       "status": "open",
       "notes": "NEW 2027-01-01 from the ЗХ amendments (ДВ бр. 69/2026). Neutral news on what the ad ban covers and what it means for consumers. NB: naming the banned practices (бонуси, безплатни залози) fails the compliance gate unless the OWNER adds a reviewed override in VsichkiKazina/pipeline/compliance/overrides.json; without one, write it without those words. Decision 2027-01-01 (owner away, agent call): write it WITHOUT naming the banned practices as words (no „бонус“, „безплатни залози“ etc.; describe them as „стимули за участие“ and cite чл. 10, ал. 1, т. 11); no override is needed. topic: zakon-i-regulacii",
       "opportunity": null
@@ -10323,14 +10345,18 @@
       "type": "guide",
       "query": "Бакара: предимство на казиното при всеки залог",
       "keywords_or_terms": "бакара предимство на казиното, бакара банкер играч равенство, бакара комисионна",
-      "volume": "",
-      "kd": "",
+      "volume": "350",
+      "kd": "0",
       "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "checked": "ahrefs",
+      "ahrefs_note": "„бакара“ 350/kd0 informational, flat (Ahrefs bg 2027-01-02); добър maths-pillar избор",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder (reviewer R-pass). Maths only: house edge per bet (банкер/играч/равенство), commission, worked example; no titles, no operators. topic: bakara; section: matematika (site tab „Математика и шансове“)",
-      "opportunity": null
+      "opportunity": {
+        "score": 58,
+        "band": "Good",
+        "winnable": true
+      }
     },
     {
       "priority": "7",
@@ -10340,8 +10366,8 @@
       "volume": "",
       "kd": "",
       "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "checked": "ahrefs",
+      "ahrefs_note": "„блекджек основна стратегия“ без измерим обем за точната фраза; главата „блекджек“ носи; дедуп срещу съществуващи блекджек статии при избор",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. How basic strategy lowers the house edge, rule variations that change it; no operators, no invitation to play. Dedup vs vk-0009 (rewrite) at selection. topic: blekdzhek; section: matematika (site tab „Математика и шансове“)",
       "opportunity": null
@@ -10351,25 +10377,29 @@
       "type": "guide",
       "query": "Рулетка: очаквана стойност и предимство на казиното при всеки залог",
       "keywords_or_terms": "рулетка очаквана стойност, рулетка предимство на казиното, рулетка вероятност, рулетка предимство нула",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "volume": "900",
+      "kd": "3",
+      "intent": "commercial",
+      "checked": "ahrefs",
+      "ahrefs_note": "„рулетка“ 900/kd3, но broad/commercial (Ahrefs bg 2027-01-02); EV-ъгълът е тесен — дедуп срещу съществуващите рулетка статии при избор",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. Expected value of each bet type on single/double zero wheels, worked in €; no systems sold as wins. topic: ruletka; section: matematika (site tab „Математика и шансове“)",
-      "opportunity": null
+      "opportunity": {
+        "score": 84,
+        "band": "Strong",
+        "winnable": true
+      }
     },
     {
       "priority": "7",
       "type": "guide",
       "query": "Покер: вероятности на ръцете и шансове при теглене",
       "keywords_or_terms": "покер вероятности, вероятности на ръцете, покер шансове теглене, аутове покер",
-      "volume": "",
+      "volume": "0",
       "kd": "",
       "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "checked": "ahrefs",
+      "ahrefs_note": "„покер вероятности“ 0 за фразата (Ahrefs bg 2027-01-02); търси дълга опашка („покер ръце подредба“ / „аути и шансове“)",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. Maths: hand frequencies, outs and draw odds as probabilities (rule of 2 and 4), worked examples; no rooms, no operators, no invitation to play. topic: poker; section: matematika (site tab)",
       "opportunity": null
@@ -10379,25 +10409,29 @@
       "type": "guide",
       "query": "Бинго: шансът за печалба според броя карти и играчи",
       "keywords_or_terms": "бинго шансове, бинго вероятност, бинго брой карти, бинго брой играчи",
-      "volume": "",
-      "kd": "",
-      "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "volume": "300",
+      "kd": "0",
+      "intent": "transactional",
+      "checked": "ahrefs",
+      "ahrefs_note": "„бинго“ 300/kd0, trend up (Ahrefs bg 2027-01-02); обемът е на главата, не на точния ъгъл",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. Maths: how the chance to win changes with cards held and players in the room; expected value; no operators, no halls by name. topic: bingo; section: matematika (site tab)",
-      "opportunity": null
+      "opportunity": {
+        "score": 55,
+        "band": "Good",
+        "winnable": true
+      }
     },
     {
       "priority": "7",
       "type": "guide",
       "query": "Спортни залози: видове залози и как е устроен маржът",
       "keywords_or_terms": "видове спортни залози, марж на букмейкъра, какво е марж, коефициент вероятност",
-      "volume": "",
+      "volume": "10",
       "kd": "",
       "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "checked": "ahrefs",
+      "ahrefs_note": "„видове залози“ 10/kd— informational, down (Ahrefs bg 2027-01-02); нисък обем, educational стойност",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. Educational: bet types and how the margin is built into odds, with invented numbers only; NO real fixtures, teams, current odds, tips or operators. topic: sportni-zalozi; section: pravila + matematika (site tab)",
       "opportunity": null
@@ -10407,28 +10441,36 @@
       "type": "guide",
       "query": "Рулетка: правила на играта",
       "keywords_or_terms": "рулетка правила, как се играе рулетка, видове залози рулетка",
-      "volume": "",
-      "kd": "",
+      "volume": "150",
+      "kd": "12",
       "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "checked": "ahrefs",
+      "ahrefs_note": "„рулетка правила“ 150/kd12 informational, down (Ahrefs bg 2027-01-02); дедуп срещу vk-0024 (rewrite) при избор",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. Rules only: wheel types, bet types, payouts; no systems sold as wins. Dedup vs vk-0024 (rewrite, „Рулетка: правила и популярни стратегии“) at selection. topic: ruletka; section: pravila (site tab)",
-      "opportunity": null
+      "opportunity": {
+        "score": 43,
+        "band": "Moderate",
+        "winnable": true
+      }
     },
     {
       "priority": "7",
       "type": "guide",
       "query": "Блекджек: правила на играта",
       "keywords_or_terms": "блекджек правила, как се играе блекджек, блекджек дилър правила",
-      "volume": "",
-      "kd": "",
+      "volume": "60",
+      "kd": "5",
       "intent": "informational",
-      "checked": "none",
-      "ahrefs_note": "",
+      "checked": "ahrefs",
+      "ahrefs_note": "„блекджек правила“ 60/kd5 informational, flat (Ahrefs bg 2027-01-02); дедуп срещу vk-0009 (rewrite) при избор",
       "status": "open",
       "notes": "added 2027-01-01 from the WebPortals builder. Rules only: card values, dealer rules, split/double/insurance; no operators. Dedup vs vk-0009 (rewrite) at selection. topic: blekdzhek; section: pravila (site tab)",
-      "opportunity": null
+      "opportunity": {
+        "score": 41,
+        "band": "Moderate",
+        "winnable": true
+      }
     }
   ],
   "research": [
@@ -14615,13 +14657,15 @@
       }
     ],
     "bands": {
-      "Strong": 4
+      "Good": 2,
+      "Strong": 5,
+      "Moderate": 2
     },
     "clusters": {
       "uncategorised": {
-        "winnable": 4,
+        "winnable": 9,
         "pillar": 0,
-        "total": 4
+        "total": 9
       }
     },
     "winnable": [
@@ -14676,6 +14720,71 @@
         "cluster": "uncategorised",
         "status": "candidate",
         "src": "research"
+      },
+      {
+        "query": "Рулетка: очаквана стойност и предимство на казиното при всеки залог",
+        "keywords": "рулетка очаквана стойност, рулетка предимство на казиното, рулетка вероятност, рулетка предимство нула",
+        "volume": "900",
+        "kd": "3",
+        "intent": "commercial",
+        "band": "Strong",
+        "score": 84,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
+      },
+      {
+        "query": "Бакара: предимство на казиното при всеки залог",
+        "keywords": "бакара предимство на казиното, бакара банкер играч равенство, бакара комисионна",
+        "volume": "350",
+        "kd": "0",
+        "intent": "informational",
+        "band": "Good",
+        "score": 58,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
+      },
+      {
+        "query": "Бинго: шансът за печалба според броя карти и играчи",
+        "keywords": "бинго шансове, бинго вероятност, бинго брой карти, бинго брой играчи",
+        "volume": "300",
+        "kd": "0",
+        "intent": "transactional",
+        "band": "Good",
+        "score": 55,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
+      },
+      {
+        "query": "Рулетка: правила на играта",
+        "keywords": "рулетка правила, как се играе рулетка, видове залози рулетка",
+        "volume": "150",
+        "kd": "12",
+        "intent": "informational",
+        "band": "Moderate",
+        "score": 43,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
+      },
+      {
+        "query": "Блекджек: правила на играта",
+        "keywords": "блекджек правила, как се играе блекджек, блекджек дилър правила",
+        "volume": "60",
+        "kd": "5",
+        "intent": "informational",
+        "band": "Moderate",
+        "score": 41,
+        "winnable": true,
+        "cluster": "uncategorised",
+        "status": "open",
+        "src": "backlog"
       }
     ],
     "pillars": [],
@@ -14732,7 +14841,7 @@
       }
     ],
     "counts": {
-      "winnable": 4,
+      "winnable": 9,
       "pillars": 0
     }
   }
