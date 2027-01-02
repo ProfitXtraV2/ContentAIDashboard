@@ -7,10 +7,10 @@
   "run_url": "https://claude.ai/code/session_01AwuYFUi2u4eJEs9GtpTdGc",
   "note": "daily run 2027-01-02 — throttled MAX_PER_RUN=1. Reconcile: 0 in-progress/HANDOFF/CLAIMED/rewrite rows (CLEAN). Monthly SEO review already done for 2027-01 (idempotent no-op). Selecting up to 1 new guide topic after dedup+filter.",
   "progress": {
-    "phase": "reconcile",
-    "article_index": 0,
+    "phase": "writing",
+    "article_index": 1,
     "article_total": 1,
-    "article_slug": null,
+    "article_slug": "2027-01-02-nelicenziran-hazarten-sait-ne-izplashta",
     "stages": [
       "Synthesis",
       "Outline",
@@ -23,7 +23,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": null,
-    "stage": null
+    "stage_index": 0,
+    "stage": "Synthesis"
   }
 }
