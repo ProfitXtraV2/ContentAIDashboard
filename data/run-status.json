@@ -1,13 +1,15 @@
 {
-  "state": "running",
+  "state": "idle",
   "run_started_utc": "2027-01-02T07:13:52Z",
-  "run_finished_utc": null,
-  "articles_written": null,
-  "prs_opened": [],
+  "run_finished_utc": "2027-01-02T07:39:30Z",
+  "articles_written": 1,
+  "prs_opened": [
+    490
+  ],
   "run_url": "https://claude.ai/code/session_01AwuYFUi2u4eJEs9GtpTdGc",
-  "note": "daily run 2027-01-02 — throttled MAX_PER_RUN=1. Reconcile: 0 in-progress/HANDOFF/CLAIMED/rewrite rows (CLEAN). Monthly SEO review already done for 2027-01 (idempotent no-op). Selecting up to 1 new guide topic after dedup+filter.",
+  "note": "daily run 2027-01-02 — throttled MAX_PER_RUN=1. Reconcile CLEAN (0 in-progress/HANDOFF/CLAIMED/rewrite rows). Monthly SEO review already done for 2027-01 (idempotent no-op; marker unchanged). WROTE 1 NEW guide vk-0379 „Нелицензиран хазартен сайт не изплаща печалба: какви са възможностите на играча\" (PR #490): top open human-backlog row (P6, rescoped from NV Casino payout queries under ЗХ чл.10). Consumer-protection pillar, hub zakon-i-regulacii, byline Георги Тодоров, editorial voice, ~950 думи. Topic filter ALLOWED. Dedup CLEAN vs queue (distinct from vk-0232 chargeback + vk-0265 ЗХ overview — links the cluster, not duplicates); live sitemap unreachable (password-gated 403, closed/rebuilding site). Facts: лиценз от НАП = надзор/ред за жалби; нелицензиран офшорен сайт = няма регулатор у нас, спорът рядко успява; chargeback само при дефект на плащането (60–120 дни); сигнал до НАП спира достъпа (по решение на изп. директор, доставчиците до 24 часа от публикуването, в сила 01.08.2026, чл.17 ал.6 ЗХ; санкция за доставчик чл.97а ал.4 ЗХ) но НЕ връща парите; истинската защита е проверка на лиценза преди депозита. 3 internal links (/zakonno-li-e/, /zhalbi/, /otgovorna-igra/), 0 operator/affiliate. 2 surviving [VERIFY] kept in text (точен канал за сигнал до НАП; точно наименование на рубриката със списъка) — nra.bg geo-blocked this run. Deterministic compliance gate PASS twice (stage-5 text + final 05b with image), Brand Gate 93/100 0-crit. Gemini Step-7 TEXT=HTTP 402 (prepayment credits depleted, recurring since 2026-11-10) → skipped per daily-run; keep-best=initial 05b; gemini=skipped. Step-8 img:1 (инфографика nelicenziran-sait-opcii-na-igracha.svg — 'recourse comparison'; всички числа/факти 1:1 от 05b; Chromium render clean, 0 overlap/clip; AI hero skipped HTTP 402; Gemini image review HTTP 402 → ръчен integrity PASS: 0 лога/имена/лица/измислени числа/глорифициране, 18+ marker). KEYWORD RESEARCH: Ahrefs ONLINE (bg). vk-0379 cluster: „сигнал до нап\" 70/transactional/down; primary pain-point phrases no-measurable-vol (consumer-help intent, written per backlog commitment). Backlog P6 → written (PR #490 noted). Enriched 11 open backlog rows with fresh Ahrefs metrics (бакара 350/kd0, рулетка 900/kd3, рулетка правила 150/kd12, блекджек правила 60/kd5, бинго 300/kd0, черен списък→„блокиране на хазартни сайтове\" 20, видове залози 10; покер вероятности 0, черен списък нап 0, нелицензирано казино/блекджек основна стратегия/забрана на реклама no-vol for exact phrase). No new discovery (monthly pass did it 2027-01-01, 0 new; library mature, throttled intake). Research bank unchanged (5 candidates). Board: content-queue vk-0379 drafted; backlog P6 written + 11 rows enriched; seo-review marker unchanged (2027-01); dashboard rebuilt (buffer 61/10). FEED: no NEW approved article (vk-0379 drafted) → index.json timestamp-only refresh (count 0, nothing exposed). Review could not be requested from GTodorov9 (session's GitHub identity IS the PR author, same as prior content PRs #488); maintainer reviews as author — PR #490 open for human review. Autopilot ends cleanly; human owns Step-6 review/approval/merge. NO flags resolved, nothing posted/merged/fabricated. HUMAN ACTION: (1) top up Gemini/AI Studio prepayment credits (HTTP 402 blocks Step-7 text + Step-8 image reviews every run since 2026-11-10); (2) resolve the 2 [VERIFY] flags in vk-0379 (НАП signal channel + list-section name) from a BG-reachable НАП source.",
   "progress": {
-    "phase": "writing",
+    "phase": "done",
     "article_index": 1,
     "article_total": 1,
     "article_slug": "2027-01-02-nelicenziran-hazarten-sait-ne-izplashta",
@@ -23,7 +25,7 @@
       "Verification",
       "PR"
     ],
-    "stage_index": 9,
-    "stage": "PR"
+    "stage_index": null,
+    "stage": null
   }
 }
